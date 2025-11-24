@@ -1,0 +1,2021 @@
+{
+    "code": "SUCCESS",
+    "data": {
+        "id": 53853,
+        "testVariant": {
+            "clazz": "TestVariant$HibernateProxy$V8uiberP",
+            "id": 59635,
+            "createTime": "2025-07-04T04:03:21.903+00:00",
+            "updateTime": "2025-11-14T09:22:09.802+00:00",
+            "attemptCount": 2,
+            "meta": {
+                "name": "Đề 2",
+                "totalScore": 10.00,
+                "totalQA": 40,
+                "unlockPoint": 40
+            },
+            "sortIndex": 1,
+            "sections": [
+                {
+                    "id": 70080,
+                    "sortIndex": 0,
+                    "meta": {
+                        "name": "",
+                        "totalQA": 0,
+                        "totalScore": 0.00
+                    },
+                    "qaList": [
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178473
+                            },
+                            "qa": {
+                                "id": 2178473,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án đầu tư được lập ra mà không xem xét đến các quy luật phát triển xã hội và định hướng kinh tế của quốc gia. Điều này cho thấy dự án đã bỏ qua ________ quan trọng của môn học.",
+                                    "options": [
+                                        {
+                                            "content": "cơ sở phương pháp luận"
+                                        },
+                                        {
+                                            "content": "nhiệm vụ nghiên cứu"
+                                        },
+                                        {
+                                            "content": "cơ sở lý luận"
+                                        },
+                                        {
+                                            "content": "đối tượng nghiên cứu"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Cơ sở lý luận của môn học bao gồm đường lối chính sách của Đảng và các quy luật phát triển xã hội. Việc bỏ qua các yếu tố này cho thấy sự thiếu sót trong việc vận dụng nền tảng lý luận khi xem xét dự án."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 12,
+                            "qaIndex": 13,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178474
+                            },
+                            "qa": {
+                                "id": 2178474,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Tại sao môn học Kinh tế đầu tư lại cần đến kiến thức từ môn \"Thống kê đầu tư\"?",
+                                    "options": [
+                                        {
+                                            "content": "Để thiết kế các công trình xây dựng một cách khoa học."
+                                        },
+                                        {
+                                            "content": "Để ghi chép các giao dịch tài chính hàng ngày của dự án."
+                                        },
+                                        {
+                                            "content": "Để có cơ sở dữ liệu và phân tích quy luật, giúp hoạch định chính sách và lập kế hoạch cho các thời kỳ sau."
+                                        },
+                                        {
+                                            "content": "Để lựa chọn công nghệ và máy móc thi công phù hợp."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Thống kê cung cấp phương pháp và dữ liệu để nghiên cứu mặt lượng của các hiện tượng, từ đó rút ra các quy luật và xu hướng, làm cơ sở quan trọng cho việc ra quyết định và hoạch định chính sách đầu tư trong tương lai."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 13,
+                            "qaIndex": 14,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178475
+                            },
+                            "qa": {
+                                "id": 2178475,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một công ty đa quốc gia đầu tư xây dựng một trung tâm R&D tại Việt Nam. Hoạt động này không chỉ làm tăng tài sản vật chất mà còn có tác động quan trọng nào sau đây?",
+                                    "options": [
+                                        {
+                                            "content": "Làm tăng tài sản tài chính cho chính phủ Việt Nam."
+                                        },
+                                        {
+                                            "content": "Góp phần nâng cao trình độ khoa học kỹ thuật và chất lượng nguồn nhân lực quốc gia."
+                                        },
+                                        {
+                                            "content": "Chỉ giải quyết được vấn đề việc làm cho lao động phổ thông."
+                                        },
+                                        {
+                                            "content": "Làm giảm sự cạnh tranh của các doanh nghiệp trong nước."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Việc xây dựng trung tâm R&D là một hình thức đầu tư phát triển, đặc biệt là đầu tư vào tài sản trí tuệ. Nó không chỉ tạo ra công trình vật chất mà còn thúc đẩy chuyển giao công nghệ, nâng cao trình độ khoa học và nguồn nhân lực."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 14,
+                            "qaIndex": 15,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178476
+                            },
+                            "qa": {
+                                "id": 2178476,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Đâu là điểm chung cốt lõi của cả ba loại hình: đầu tư phát triển, đầu tư tài chính và đầu tư thương mại?",
+                                    "options": [
+                                        {
+                                            "content": "Đều trực tiếp tạo ra tài sản vật chất mới cho nền kinh tế."
+                                        },
+                                        {
+                                            "content": "Đều là sự hy sinh nguồn lực ở hiện tại để thu về kết quả lớn hơn trong tương lai."
+                                        },
+                                        {
+                                            "content": "Đều do nhà nước độc quyền thực hiện và quản lý."
+                                        },
+                                        {
+                                            "content": "Đều có thời gian thu hồi vốn rất dài, trên 10 năm."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đây là bản chất chung nhất của \"đầu tư\" nói chung, được nêu ở ngay phần đầu của chương. Dù là loại hình nào, tất cả đều bao hàm sự hy sinh nguồn lực ở hiện tại với kỳ vọng vào kết quả tốt hơn trong tương lai."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 15,
+                            "qaIndex": 16,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178477
+                            },
+                            "qa": {
+                                "id": 2178477,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một báo cáo thẩm định dự án chỉ ra rằng dự án có hiệu quả kinh tế - xã hội cao nhưng hiệu quả tài chính cho chủ đầu tư lại thấp. Trong trường hợp này, vai trò của Nhà nước nên là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Hủy bỏ dự án ngay lập tức vì không có lợi nhuận."
+                                        },
+                                        {
+                                            "content": "Buộc chủ đầu tư phải thực hiện dự án bằng mọi giá."
+                                        },
+                                        {
+                                            "content": "Cân nhắc sử dụng các chính sách hỗ trợ (ưu đãi thuế, trợ giá...) để hài hòa lợi ích, khuyến khích đầu tư."
+                                        },
+                                        {
+                                            "content": "Yêu cầu chủ đầu tư phải tự tìm cách nâng cao hiệu quả tài chính."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Đây là tình huống điển hình của các dự án công ích hoặc có tác động xã hội lớn. Vì lợi ích chung của nền kinh tế, Nhà nước có thể can thiệp bằng các chính sách để dự án trở nên khả thi về mặt tài chính cho nhà đầu tư, qua đó thu hút được nguồn lực tư nhân vào các lĩnh vực cần thiết."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 16,
+                            "qaIndex": 17,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178478
+                            },
+                            "qa": {
+                                "id": 2178478,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Vấn đề trang bị các kiến thức về kinh tế đầu tư chỉ mới được chú ý trong những năm gần đây\". Nhận định này trong giáo trình ngụ ý điều gì?",
+                                    "options": [
+                                        {
+                                            "content": "Trước đây, các hoạt động đầu tư ở Việt Nam luôn đạt hiệu quả rất cao."
+                                        },
+                                        {
+                                            "content": "Quản lý đầu tư trong quá khứ có thể đã tồn tại nhiều bất cập do thiếu nền tảng lý luận hệ thống."
+                                        },
+                                        {
+                                            "content": "Các trường đại học kinh tế trước đây không có chuyên ngành liên quan đến đầu tư."
+                                        },
+                                        {
+                                            "content": "Nhu cầu đầu tư trong nước trước đây rất thấp."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Việc nhấn mạnh rằng kiến thức này \"chỉ mới được chú ý\" và liên hệ nó với \"những hạn chế, thất thoát\" ngụ ý rằng giai đoạn trước đó đã có một khoảng trống trong quản lý do thiếu sự trang bị kiến thức bài bản, dẫn đến hiệu quả chưa cao."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 17,
+                            "qaIndex": 18,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178479
+                            },
+                            "qa": {
+                                "id": 2178479,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Điều gì phân biệt \"kết quả\" và \"hiệu quả\" của hoạt động đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Kết quả là những gì đạt được, còn hiệu quả là sự so sánh giữa kết quả đạt được và chi phí bỏ ra."
+                                        },
+                                        {
+                                            "content": "Kết quả chỉ đo lường bằng tiền, còn hiệu quả đo lường bằng các chỉ tiêu xã hội."
+                                        },
+                                        {
+                                            "content": "Hai thuật ngữ này là đồng nghĩa và có thể sử dụng thay thế cho nhau."
+                                        },
+                                        {
+                                            "content": "Kết quả là lợi ích của chủ đầu tư, hiệu quả là lợi ích của toàn xã hội."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Kết quả là đầu ra của dự án (ví dụ: xây xong một cây cầu). Hiệu quả là một khái niệm so sánh, đối chiếu giữa kết quả đó với nguồn lực/chi phí đã bỏ ra để xem có \"đáng\" hay không. Việc \"đánh giá kết quả và hiệu quả\" là một nhiệm vụ quan trọng của môn học."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 18,
+                            "qaIndex": 19,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178480
+                            },
+                            "qa": {
+                                "id": 2178480,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một nhà đầu tư sử dụng lợi nhuận từ việc kinh doanh bất động sản (đầu tư tài chính) để xây dựng một trường học tư thục chất lượng cao (đầu tư phát triển). Tình huống này minh họa cho điều gì?",
+                                    "options": [
+                                        {
+                                            "content": "Sự mâu thuẫn không thể dung hòa giữa các loại hình đầu tư."
+                                        },
+                                        {
+                                            "content": "Mối quan hệ tương hỗ, khi đầu tư tài chính tạo ra nguồn vốn cho đầu tư phát triển."
+                                        },
+                                        {
+                                            "content": "Đầu tư phát triển luôn kém hấp dẫn hơn đầu tư tài chính."
+                                        },
+                                        {
+                                            "content": "Sự can thiệp của nhà nước vào hoạt động đầu tư tư nhân."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Giáo trình nêu rõ mối quan hệ tương hỗ: đầu tư tài chính và thương mại hỗ trợ và tạo điều kiện để tăng cường đầu tư phát triển. Tình huống này là một ví dụ điển hình khi lợi nhuận từ lĩnh vực này trở thành nguồn vốn cho lĩnh vực kia."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 19,
+                            "qaIndex": 20,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178461
+                            },
+                            "qa": {
+                                "id": 2178461,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia trong một thời gian dài tập trung nguồn lực chủ yếu vào các hoạt động mua bán, sáp nhập doanh nghiệp và kinh doanh chênh lệch giá trên các thị trường tài sản. Dựa trên lý luận của môn học, hệ quả kinh tế dài hạn có khả năng xảy ra nhất là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Năng lực sản xuất vật chất và hạ tầng của nền kinh tế không được cải thiện tương xứng, tiềm ẩn nguy cơ tăng trưởng không bền vững."
+                                        },
+                                        {
+                                            "content": "Nền kinh tế sẽ đạt được mức tăng trưởng cao và bền vững nhờ sự lưu thông vốn hiệu quả."
+                                        },
+                                        {
+                                            "content": "Hoạt động đầu tư phát triển sẽ tự động được thúc đẩy mạnh mẽ theo sau."
+                                        },
+                                        {
+                                            "content": "Thất nghiệp sẽ được giải quyết triệt để nhờ sự sôi động của thị trường tài chính."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Giáo trình nhấn mạnh đầu tư phát triển mới là yếu tố quyết định trực tiếp sự phát triển của nền sản xuất. Việc quá tập trung vào đầu tư tài chính/thương mại mà bỏ qua đầu tư phát triển có thể tạo ra tăng trưởng \"nóng\" nhưng không bền vững vì không tạo ra năng lực sản xuất cốt lõi."
+                                },
+                                "createTime": "2025-07-04T04:03:33.129+00:00",
+                                "updateTime": "2025-07-04T04:03:33.129+00:00"
+                            },
+                            "sortIndex": 0,
+                            "qaIndex": 1,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178462
+                            },
+                            "qa": {
+                                "id": 2178462,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc một dự án đầu tư được đánh giá là hiệu quả về mặt tài chính (mang lại lợi nhuận cao cho chủ đầu tư) nhưng lại gây ra ô nhiễm môi trường nghiêm trọng cho thấy sự xung đột giữa lợi ích của người đầu tư và lợi ích của ________.",
+                                    "options": [
+                                        {
+                                            "content": "các nhà thầu xây dựng"
+                                        },
+                                        {
+                                            "content": "nền kinh tế xã hội"
+                                        },
+                                        {
+                                            "content": "các tổ chức tín dụng"
+                                        },
+                                        {
+                                            "content": "các cổ đông của dự án"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Lợi ích của người đầu tư là lợi nhuận, trong khi lợi ích của nền kinh tế xã hội bao gồm nhiều yếu tố khác như môi trường, việc làm, an sinh xã hội. Trường hợp này cho thấy kết quả đầu tư có thể mang lại lợi ích cho cá nhân nhưng lại gây hại cho toàn xã hội."
+                                },
+                                "createTime": "2025-07-04T04:03:33.129+00:00",
+                                "updateTime": "2025-07-04T04:03:33.129+00:00"
+                            },
+                            "sortIndex": 1,
+                            "qaIndex": 2,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178463
+                            },
+                            "qa": {
+                                "id": 2178463,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một nhà phân tích đầu tư áp dụng \"chủ nghĩa duy vật biện chứng\" làm cơ sở phương pháp luận. Cách tiếp cận của nhà phân tích này sẽ có đặc điểm gì nổi bật?",
+                                    "options": [
+                                        {
+                                            "content": "Chỉ tập trung vào các con số tài chính và bỏ qua các yếu tố xã hội."
+                                        },
+                                        {
+                                            "content": "Xem xét dự án đầu tư một cách tĩnh, tại một thời điểm duy nhất."
+                                        },
+                                        {
+                                            "content": "Coi dự án là một hệ thống độc lập, không bị ảnh hưởng bởi các yếu tố bên ngoài."
+                                        },
+                                        {
+                                            "content": "Nhìn nhận dự án trong sự vận động, phát triển và trong mối liên hệ tương tác với các yếu tố kinh tế - xã hội khác."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Chủ nghĩa duy vật biện chứng xem xét sự vật, hiện tượng (trong trường hợp này là dự án đầu tư) trong sự vận động, phát triển liên tục và trong các mối liên hệ phổ biến, chứ không phải một cách cô lập và tĩnh tại."
+                                },
+                                "createTime": "2025-07-04T04:03:33.129+00:00",
+                                "updateTime": "2025-07-04T04:03:33.129+00:00"
+                            },
+                            "sortIndex": 2,
+                            "qaIndex": 3,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178464
+                            },
+                            "qa": {
+                                "id": 2178464,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Nhiệm vụ \"làm rõ cơ sở khoa học của các vấn đề về tổ chức và quản lý đấu thầu\" của môn Kinh tế đầu tư nhằm mục đích chính là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Giúp các nhà thầu xây dựng tối đa hóa lợi nhuận khi tham gia đấu thầu."
+                                        },
+                                        {
+                                            "content": "Đảm bảo tính cạnh tranh, công bằng, minh bạch và hiệu quả kinh tế trong việc lựa chọn đối tác thực hiện dự án."
+                                        },
+                                        {
+                                            "content": "Đơn giản hóa các thủ tục hành chính trong quá trình mời thầu."
+                                        },
+                                        {
+                                            "content": "Giúp chủ đầu tư lựa chọn được nhà thầu có giá bỏ thầu thấp nhất bằng mọi giá."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Việc nghiên cứu và làm rõ cơ sở khoa học của đấu thầu nhằm xây dựng một cơ chế lựa chọn nhà thầu hiệu quả, không chỉ dựa vào giá thấp nhất mà còn dựa trên năng lực, kinh nghiệm, đảm bảo sự cạnh tranh lành mạnh và mang lại hiệu quả tổng thể cho dự án."
+                                },
+                                "createTime": "2025-07-04T04:03:33.129+00:00",
+                                "updateTime": "2025-07-04T04:03:33.129+00:00"
+                            },
+                            "sortIndex": 3,
+                            "qaIndex": 4,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178465
+                            },
+                            "qa": {
+                                "id": 2178465,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án xây dựng cầu vượt bị chậm tiến độ và đội vốn nghiêm trọng do công tác tổ chức thi công tại công trường yếu kém. Thiếu sót này phản ánh sự yếu kém trong việc vận dụng kiến thức của môn học nào nhất?",
+                                    "options": [
+                                        {
+                                            "content": "Kinh tế đầu tư"
+                                        },
+                                        {
+                                            "content": "Thống kê đầu tư"
+                                        },
+                                        {
+                                            "content": "Tổ chức và kế hoạch hoá thi công"
+                                        },
+                                        {
+                                            "content": "Hạch toán kế toán đầu tư"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Môn \"Tổ chức và kế hoạch hoá thi công\" trực tiếp xem xét các vấn đề về nguyên tắc, biện pháp tổ chức, quản lý và kế hoạch hoá thi công nhằm đẩy nhanh tiến độ và hạ giá thành. Các vấn đề tại công trường thuộc phạm vi cốt lõi của môn này."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 4,
+                            "qaIndex": 5,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178466
+                            },
+                            "qa": {
+                                "id": 2178466,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc nâng cao trình độ văn hoá, chuyên môn, quản lý cho người lao động được xem là một \"kết quả\" của hoạt động đầu tư. Kết quả này thuộc loại tài sản nào?",
+                                    "options": [
+                                        {
+                                            "content": "Tài sản tài chính"
+                                        },
+                                        {
+                                            "content": "Tài sản hữu hình"
+                                        },
+                                        {
+                                            "content": "Tài sản vật chất"
+                                        },
+                                        {
+                                            "content": "Tài sản trí tuệ"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Trình độ văn hóa, chuyên môn, và kỹ năng quản lý là những tài sản vô hình, thuộc về trí tuệ và nguồn nhân lực, là kết quả quan trọng của đầu tư phát triển con người."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 5,
+                            "qaIndex": 6,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178467
+                            },
+                            "qa": {
+                                "id": 2178467,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Đâu là sự khác biệt tinh tế nhất giữa mục tiêu của \"đầu tư phát triển\" và \"đầu tư tài chính\"?",
+                                    "options": [
+                                        {
+                                            "content": "Đầu tư tài chính chỉ có ở các nước phát triển, còn đầu tư phát triển có ở mọi quốc gia."
+                                        },
+                                        {
+                                            "content": "Đầu tư phát triển tạo ra giá trị mới cho nền kinh tế, trong khi đầu tư tài chính chủ yếu phân phối lại các giá trị đã có."
+                                        },
+                                        {
+                                            "content": "Đầu tư phát triển luôn có rủi ro thấp hơn đầu tư tài chính."
+                                        },
+                                        {
+                                            "content": "Đầu tư phát triển do nhà nước thực hiện, còn đầu tư tài chính do tư nhân thực hiện."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đầu tư phát triển (xây nhà máy, hạ tầng) tạo ra năng lực sản xuất mới, làm \"chiếc bánh kinh tế\" lớn hơn. Đầu tư tài chính (mua bán cổ phiếu) chủ yếu là sự chuyển dịch quyền sở hữu tài sản, phân phối lại \"chiếc bánh\" đó."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 6,
+                            "qaIndex": 7,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178468
+                            },
+                            "qa": {
+                                "id": 2178468,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi một nhà quản lý dự án sử dụng các mô hình toán học để tối ưu hóa việc phân bổ vốn và tiến độ dự án, họ đang kết hợp kiến thức của Kinh tế đầu tư với môn học nào?",
+                                    "options": [
+                                        {
+                                            "content": "Kinh tế xây dựng"
+                                        },
+                                        {
+                                            "content": "Kỹ thuật xây dựng"
+                                        },
+                                        {
+                                            "content": "Hạch toán kế toán"
+                                        },
+                                        {
+                                            "content": "Toán kinh tế"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Môn học Toán kinh tế trang bị các công cụ toán học (mô hình, phương pháp tối ưu) để Kinh tế đầu tư vận dụng vào việc giải quyết các bài toán cụ thể như lập kế hoạch, phân tích hiệu quả."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 7,
+                            "qaIndex": 8,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178469
+                            },
+                            "qa": {
+                                "id": 2178469,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Nhận định nào sau đây thể hiện đúng nhất vai trò của môn học Kinh tế đầu tư đối với các môn học khác trong lĩnh vực đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Kinh tế đầu tư là môn học thay thế cho tất cả các môn học khác."
+                                        },
+                                        {
+                                            "content": "Kinh tế đầu tư cung cấp phương pháp luận và bức tranh tổng quan, làm nền tảng để các môn học khác đi sâu vào từng lĩnh vực cụ thể."
+                                        },
+                                        {
+                                            "content": "Kinh tế đầu tư chỉ là môn học bổ trợ, cung cấp các số liệu cho các môn học khác phân tích."
+                                        },
+                                        {
+                                            "content": "Kinh tế đầu tư chỉ tập trung vào giai đoạn cuối cùng là đánh giá hiệu quả, trong khi các môn khác lo các giai đoạn đầu."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Kinh tế đầu tư cung cấp các kiến thức mang tính tổng quan, nền tảng về khái niệm, quy luật, nguyên tắc quản lý... trên phạm vi toàn bộ nền kinh tế, tạo cơ sở cho các môn chuyên ngành hẹp hơn như Kinh tế xây dựng hay Tổ chức thi công vận dụng."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 8,
+                            "qaIndex": 9,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178470
+                            },
+                            "qa": {
+                                "id": 2178470,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Theo tinh thần của giáo trình, thất thoát và hiệu quả đầu tư thấp ở nhiều công trình là minh chứng cho điều gì?",
+                                    "options": [
+                                        {
+                                            "content": "Sự cần thiết phải trang bị kiến thức kinh tế đầu tư một cách bài bản, hệ thống."
+                                        },
+                                        {
+                                            "content": "Sự thiếu hụt nguồn vốn đầu tư trong toàn xã hội."
+                                        },
+                                        {
+                                            "content": "Sự lạc hậu của công nghệ thi công xây dựng."
+                                        },
+                                        {
+                                            "content": "Sự phức tạp của các quy định pháp luật về đầu tư."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Giáo trình nêu rõ rằng những hạn chế, thất thoát trong đầu tư cho thấy năng lực quản lý hoạt động đầu tư chưa đáp ứng được đòi hỏi, từ đó nhấn mạnh sự bức xúc của việc phải trang bị kiến thức kinh tế đầu tư một cách hệ thống."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 9,
+                            "qaIndex": 10,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178471
+                            },
+                            "qa": {
+                                "id": 2178471,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc một công ty phát hành thêm cổ phiếu để huy động vốn cho việc xây dựng một nhà máy mới bao gồm những loại hình đầu tư nào?",
+                                    "options": [
+                                        {
+                                            "content": "Chỉ là hoạt động đầu tư thương mại."
+                                        },
+                                        {
+                                            "content": "Đối với công ty là đầu tư phát triển, đối với người mua cổ phiếu là đầu tư tài chính."
+                                        },
+                                        {
+                                            "content": "Chỉ là hoạt động đầu tư phát triển."
+                                        },
+                                        {
+                                            "content": "Chỉ là hoạt động đầu tư tài chính."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Xét từ phía công ty, họ huy động vốn để xây nhà máy (tạo tài sản vật chất mới), đây là đầu tư phát triển. Xét từ phía nhà đầu tư mua cổ phiếu, họ bỏ tiền để sở hữu một tài sản tài chính (cổ phiếu) với kỳ vọng sinh lời, đây là đầu tư tài chính."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 10,
+                            "qaIndex": 11,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178472
+                            },
+                            "qa": {
+                                "id": 2178472,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Lợi ích trực tiếp do sự hoạt động của một nhà máy mới đem lại cho người đầu tư là lợi nhuận\". Vậy lợi ích chính mà nhà máy đó đem lại cho nền kinh tế là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Làm tăng uy tín của chủ đầu tư trên thương trường."
+                                        },
+                                        {
+                                            "content": "Sự thỏa mãn nhu cầu tiêu dùng tăng thêm, đóng góp ngân sách, và giải quyết việc làm."
+                                        },
+                                        {
+                                            "content": "Làm tăng lợi nhuận cho các ngân hàng đã cho vay vốn."
+                                        },
+                                        {
+                                            "content": "Sự gia tăng giá trị của khu đất nơi nhà máy được xây dựng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Giáo trình phân biệt rõ lợi ích cho chủ đầu tư (lợi nhuận) và lợi ích cho nền kinh tế (đáp ứng nhu cầu xã hội, nộp thuế, tạo việc làm). Đây là những tác động lan tỏa tích cực ra toàn xã hội."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 11,
+                            "qaIndex": 12,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178481
+                            },
+                            "qa": {
+                                "id": 2178481,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc một dự án chỉ tập trung vào các giải pháp kỹ thuật xây dựng tiên tiến nhất mà không xem xét đến khả năng huy động vốn và hiệu quả kinh tế tổng thể là thiếu sót trong việc vận dụng kiến thức của môn học nào?",
+                                    "options": [
+                                        {
+                                            "content": "Kỹ thuật xây dựng"
+                                        },
+                                        {
+                                            "content": "Kinh tế đầu tư"
+                                        },
+                                        {
+                                            "content": "Toán kinh tế"
+                                        },
+                                        {
+                                            "content": "Tổ chức thi công"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Kinh tế đầu tư có vai trò xem xét dự án một cách tổng thể, cân đối giữa các yếu tố kỹ thuật, công nghệ với các yếu tố kinh tế như nguồn vốn, chi phí, lợi ích, hiệu quả. Việc chỉ tập trung vào kỹ thuật là một cách nhìn phiến diện, thiếu tư duy kinh tế đầu tư."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 20,
+                            "qaIndex": 21,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178482
+                            },
+                            "qa": {
+                                "id": 2178482,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Vì sao giáo trình lại giới hạn phạm vi nghiên cứu chủ yếu vào \"đầu tư phát triển\"?",
+                                    "options": [
+                                        {
+                                            "content": "Vì đây là loại hình đầu tư duy nhất có ở Việt Nam."
+                                        },
+                                        {
+                                            "content": "Vì đầu tư tài chính và thương mại quá phức tạp để nghiên cứu."
+                                        },
+                                        {
+                                            "content": "Vì đây là loại hình đầu tư quyết định trực tiếp sự phát triển dài hạn của nền sản xuất xã hội và là điều kiện tiên quyết cho mọi cơ sở kinh doanh."
+                                        },
+                                        {
+                                            "content": "Vì đây là loại hình đầu tư mang lại lợi nhuận cao nhất và nhanh nhất."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Giáo trình đã lý giải rất rõ việc lựa chọn tập trung vào đầu tư phát triển vì vai trò \"quyết định trực tiếp\", \"là chìa khóa của sự tăng trưởng\", và \"là điều kiện tiên quyết\" cho sự tồn tại, phát triển của các cơ sở sản xuất."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 21,
+                            "qaIndex": 22,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178483
+                            },
+                            "qa": {
+                                "id": 2178483,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một kế toán viên đang thực hiện bút toán ghi nhận giá trị một tài sản cố định mới được mua sắm. Công việc của người này liên quan đến môn học nào được đề cập trong chương?",
+                                    "options": [
+                                        {
+                                            "content": "Kinh tế xây dựng"
+                                        },
+                                        {
+                                            "content": "Tổ chức và kế hoạch hoá thi công"
+                                        },
+                                        {
+                                            "content": "Hạch toán kế toán đầu tư và xây dựng cơ bản"
+                                        },
+                                        {
+                                            "content": "Thống kê đầu tư và xây dựng"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Môn hạch toán kế toán đầu tư và xây dựng cơ bản có nhiệm vụ \"ghi chép và cung cấp các số liệu ban đầu về thu chi trong hoạt động đầu tư, về tài sản do đầu tư tạo ra\". Ghi nhận tài sản cố định là một phần của công việc này."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 22,
+                            "qaIndex": 23,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178484
+                            },
+                            "qa": {
+                                "id": 2178484,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc phân loại các hoạt động đầu tư nhằm mục đích gì?",
+                                    "options": [
+                                        {
+                                            "content": "Để làm phức tạp thêm quá trình quản lý nhà nước."
+                                        },
+                                        {
+                                            "content": "Để đáp ứng các yêu cầu của quản lý và nghiên cứu kinh tế."
+                                        },
+                                        {
+                                            "content": "Chỉ nhằm mục đích phục vụ công tác giảng dạy trong trường đại học."
+                                        },
+                                        {
+                                            "content": "Để xác định loại hình đầu tư nào nên bị cấm hoàn toàn."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Cuối đoạn 1 của phần I.1, giáo trình nêu rõ việc phân loại các hoạt động đầu tư là \"nhằm đáp ứng các yêu cầu của quản lý và nghiên cứu kinh tế\"."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 23,
+                            "qaIndex": 24,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178485
+                            },
+                            "qa": {
+                                "id": 2178485,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một sinh viên sau khi học xong môn Kinh tế đầu tư được kỳ vọng sẽ có năng lực gì?",
+                                    "options": [
+                                        {
+                                            "content": "Chỉ có khả năng thiết kế kỹ thuật các công trình xây dựng."
+                                        },
+                                        {
+                                            "content": "Đánh giá được kết quả và hiệu quả đầu tư, lập và thẩm định dự án, hiểu biết về đấu thầu và quan hệ quốc tế trong đầu tư."
+                                        },
+                                        {
+                                            "content": "Chỉ có khả năng huy động vốn từ các ngân hàng thương mại."
+                                        },
+                                        {
+                                            "content": "Có khả năng trực tiếp điều hành thi công tại một công trường."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Các nhiệm vụ và nội dung nghiên cứu của môn học được trình bày trong giáo trình đều hướng tới việc trang bị cho người học những năng lực này một cách có hệ thống."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 24,
+                            "qaIndex": 25,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178486
+                            },
+                            "qa": {
+                                "id": 2178486,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc nhà nước đầu tư vào hệ thống đường cao tốc quốc gia thể hiện vai trò nào của đầu tư phát triển?",
+                                    "options": [
+                                        {
+                                            "content": "Chỉ làm tăng tài sản của các công ty xây dựng."
+                                        },
+                                        {
+                                            "content": "Tạo tiền đề hạ tầng cho các hoạt động kinh tế khác phát triển, thúc đẩy giao thương."
+                                        },
+                                        {
+                                            "content": "Làm tăng lợi nhuận trực tiếp cho ngân sách nhà nước thông qua thu phí."
+                                        },
+                                        {
+                                            "content": "Chỉ giải quyết vấn đề việc làm trong ngành xây dựng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đầu tư vào hạ tầng như đường sá là một ví dụ điển hình của đầu tư phát triển. Nó không chỉ tạo ra tài sản vật chất mà còn tạo ra tiền đề, nền tảng để các hoạt động sản xuất, kinh doanh, dịch vụ khác phát triển thuận lợi hơn."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 25,
+                            "qaIndex": 26,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178487
+                            },
+                            "qa": {
+                                "id": 2178487,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi môn học Kinh tế đầu tư sử dụng các quy luật kinh tế của Kinh tế chính trị Mác-Lênin, nó đang dựa trên:",
+                                    "options": [
+                                        {
+                                            "content": "cơ sở phương pháp luận."
+                                        },
+                                        {
+                                            "content": "đối tượng nghiên cứu."
+                                        },
+                                        {
+                                            "content": "cơ sở lý luận."
+                                        },
+                                        {
+                                            "content": "nhiệm vụ nghiên cứu."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Giáo trình xác định rõ Kinh tế chính trị học Mác-Lênin, cùng với đường lối của Đảng và kinh tế học hiện đại, là \"cơ sở lý luận\" của môn học."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 26,
+                            "qaIndex": 27,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178488
+                            },
+                            "qa": {
+                                "id": 2178488,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một nhà đầu tư chỉ quan tâm đến việc hoàn thành xây dựng nhà máy (kết quả) mà không quan tâm đến việc nhà máy hoạt động có lãi hay không (hiệu quả). Đây là một tư duy:",
+                                    "options": [
+                                        {
+                                            "content": "Toàn diện và phù hợp với nguyên tắc kinh tế đầu tư."
+                                        },
+                                        {
+                                            "content": "Phiến diện, chỉ chú trọng giai đoạn thực hiện đầu tư mà bỏ qua mục tiêu cuối cùng của đầu tư."
+                                        },
+                                        {
+                                            "content": "Phù hợp với môn học Kinh tế xây dựng."
+                                        },
+                                        {
+                                            "content": "Hợp lý đối với các dự án đầu tư công."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Mục tiêu cuối cùng của mọi công cuộc đầu tư là thu về kết quả lớn hơn nguồn lực bỏ ra (tức là phải có hiệu quả). Việc chỉ quan tâm đến xây xong (kết quả) mà không tính đến hiệu quả là một tư duy thiếu sót, đi ngược lại bản chất của đầu tư."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 27,
+                            "qaIndex": 28,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178489
+                            },
+                            "qa": {
+                                "id": 2178489,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Nội dung \"xem xét các nguồn vốn và các giải pháp huy động các nguồn vốn đó cho đầu tư\" thuộc về phần nghiên cứu nào của môn học?",
+                                    "options": [
+                                        {
+                                            "content": "Đánh giá hiệu quả đầu tư."
+                                        },
+                                        {
+                                            "content": "Một trong những vấn đề lý luận chung về đầu tư."
+                                        },
+                                        {
+                                            "content": "Lập và thẩm định dự án đầu tư."
+                                        },
+                                        {
+                                            "content": "Tổ chức đấu thầu."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Trong phần nhiệm vụ nghiên cứu, giáo trình nêu rõ môn học sẽ \"xem xét các nguồn vốn và các giải pháp huy động các nguồn vốn đó cho đầu tư\" như một trong những vấn đề lý luận chung cơ bản."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 28,
+                            "qaIndex": 29,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178490
+                            },
+                            "qa": {
+                                "id": 2178490,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Giả sử một quốc gia có hệ thống pháp luật về đầu tư rất hoàn thiện nhưng năng lực thẩm định dự án và đánh giá hiệu quả của đội ngũ cán bộ lại yếu kém. Tình hình này sẽ dẫn đến điều gì?",
+                                    "options": [
+                                        {
+                                            "content": "Mọi hoạt động đầu tư sẽ tự động trở nên hiệu quả."
+                                        },
+                                        {
+                                            "content": "Hiệu quả đầu tư chung của nền kinh tế vẫn có thể thấp do các quyết định đầu tư sai lầm không được ngăn chặn."
+                                        },
+                                        {
+                                            "content": "Sẽ không có thất thoát, lãng phí trong đầu tư."
+                                        },
+                                        {
+                                            "content": "Sẽ không có dự án nào được phê duyệt."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đây là bài tập tình huống suy luận. Pháp luật là điều kiện cần nhưng chưa đủ. Con người (đội ngũ cán bộ) với năng lực chuyên môn (thẩm định, đánh giá) là yếu tố quyết định để vận hành hệ thống đó hiệu quả. Năng lực yếu sẽ dẫn đến các quyết định sai lầm dù luật có tốt, gây ảnh hưởng đến hiệu quả đầu tư chung."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 29,
+                            "qaIndex": 30,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178491
+                            },
+                            "qa": {
+                                "id": 2178491,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Đường lối chính sách của Đảng\" được xem là một bộ phận của cơ sở lý luận môn học Kinh tế đầu tư. Điều này có ý nghĩa gì đối với người làm công tác đầu tư tại Việt Nam?",
+                                    "options": [
+                                        {
+                                            "content": "Phải ưu tiên các dự án mang lại lợi ích chính trị hơn là lợi ích kinh tế."
+                                        },
+                                        {
+                                            "content": "Mọi hoạt động đầu tư phải phù hợp với định hướng phát triển kinh tế - xã hội của đất nước trong từng thời kỳ."
+                                        },
+                                        {
+                                            "content": "Có thể bỏ qua các quy luật kinh tế thị trường khi ra quyết định đầu tư."
+                                        },
+                                        {
+                                            "content": "Chỉ các đảng viên mới được phép tham gia vào hoạt động đầu tư."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Việc xem đường lối, chính sách của Đảng là cơ sở lý luận có nghĩa là các hoạt động đầu tư cần được xem xét trong bối cảnh chung, phải phù hợp và phục vụ cho các mục tiêu phát triển lớn của quốc gia mà Đảng đã đề ra."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 30,
+                            "qaIndex": 31,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178492
+                            },
+                            "qa": {
+                                "id": 2178492,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một công ty xây dựng áp dụng thành công các biện pháp tổ chức thi công tiên tiến, giúp rút ngắn 30% thời gian xây dựng một tòa nhà. Thành công này đóng góp trực tiếp vào việc nâng cao ________ của dự án đầu tư.",
+                                    "options": [
+                                        {
+                                            "content": "kết quả"
+                                        },
+                                        {
+                                            "content": "hiệu quả"
+                                        },
+                                        {
+                                            "content": "cơ sở lý luận"
+                                        },
+                                        {
+                                            "content": "đối tượng"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Rút ngắn thời gian thi công giúp tiết kiệm chi phí (chi phí quản lý, chi phí cơ hội của vốn...), từ đó làm tăng hiệu quả của dự án (kết quả không đổi hoặc tốt hơn, nhưng chi phí bỏ ra thấp hơn). Đây là đóng góp của môn Tổ chức thi công vào hiệu quả chung của đầu tư."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 31,
+                            "qaIndex": 32,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178493
+                            },
+                            "qa": {
+                                "id": 2178493,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Môn học nào cung cấp công cụ để Kinh tế đầu tư \"lượng hóa\" các hiện tượng kinh tế trong lĩnh vực đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Thống kê học và Toán kinh tế"
+                                        },
+                                        {
+                                            "content": "Kinh tế chính trị học"
+                                        },
+                                        {
+                                            "content": "Chủ nghĩa duy vật lịch sử"
+                                        },
+                                        {
+                                            "content": "Kỹ thuật xây dựng"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Thống kê và Toán kinh tế là hai môn học cung cấp các phương pháp và công cụ định lượng, giúp các nhà kinh tế đầu tư đo lường, phân tích các vấn đề một cách cụ thể, chính xác dựa trên số liệu."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 32,
+                            "qaIndex": 33,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178494
+                            },
+                            "qa": {
+                                "id": 2178494,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Sự hy sinh các nguồn lực ở hiện tại\" trong định nghĩa về đầu tư có thể được hiểu là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Chỉ bao gồm các chi phí bằng tiền mặt."
+                                        },
+                                        {
+                                            "content": "Chỉ bao gồm sự hao mòn của máy móc thiết bị."
+                                        },
+                                        {
+                                            "content": "Bao gồm cả chi phí trực tiếp (tiền, tài nguyên) và chi phí cơ hội (lợi ích bị bỏ qua khi không dùng nguồn lực vào việc khác)."
+                                        },
+                                        {
+                                            "content": "Chỉ bao gồm công sức lao động của công nhân."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Mặc dù giáo trình không dùng từ \"chi phí cơ hội\", nhưng khái niệm \"hy sinh các nguồn lực\" mang hàm ý rộng, bao gồm tất cả những gì phải từ bỏ ở hiện tại để thực hiện đầu tư, trong đó chi phí cơ hội là một phần quan trọng theo lý thuyết kinh tế hiện đại (một trong các cơ sở lý luận của môn học)."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 33,
+                            "qaIndex": 34,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178495
+                            },
+                            "qa": {
+                                "id": 2178495,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Sự cần thiết phải trang bị kiến thức Kinh tế đầu tư một cách có hệ thống xuất phát từ đặc điểm nào của hoạt động đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Quy mô vốn đầu tư thường rất lớn và thời gian hoạt động của kết quả đầu tư rất dài."
+                                        },
+                                        {
+                                            "content": "Hoạt động đầu tư luôn mang lại lợi nhuận cao và chắc chắn."
+                                        },
+                                        {
+                                            "content": "Hoạt động đầu tư có tính kỹ thuật đơn giản, dễ quản lý."
+                                        },
+                                        {
+                                            "content": "Hoạt động đầu tư chỉ diễn ra trong một thời gian ngắn."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Giáo trình nêu rõ: \"Nguồn lực chi phí cho một công cuộc đầu tư là rất lớn, thời gian cần hoạt động của các kết quả đầu tư... cũng rất lâu\". Chính những đặc điểm này đòi hỏi phải có sự quản lý chặt chẽ, khoa học dựa trên kiến thức hệ thống để tránh rủi ro và lãng phí."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 34,
+                            "qaIndex": 35,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178496
+                            },
+                            "qa": {
+                                "id": 2178496,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc nghiên cứu \"các vấn đề cơ bản về đấu thầu\" và \"quan hệ quốc tế trong đầu tư\" cho thấy môn học Kinh tế đầu tư có tính:",
+                                    "options": [
+                                        {
+                                            "content": "Lý thuyết thuần túy, xa rời thực tiễn."
+                                        },
+                                        {
+                                            "content": "Vĩ mô và liên ngành, gắn liền với thực tiễn quản lý."
+                                        },
+                                        {
+                                            "content": "Chỉ tập trung vào các vấn đề nội bộ của doanh nghiệp."
+                                        },
+                                        {
+                                            "content": "Lịch sử, chỉ xem xét các vấn đề trong quá khứ."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đấu thầu và quan hệ quốc tế là những vấn đề mang tính ứng dụng cao, liên quan đến cả kinh tế, luật pháp, quản lý và có phạm vi vĩ mô. Việc đưa các nội dung này vào chương trình cho thấy tính thực tiễn và liên ngành của môn học."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 35,
+                            "qaIndex": 36,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178497
+                            },
+                            "qa": {
+                                "id": 2178497,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Nếu một nhà đầu tư chỉ dựa vào kiến thức của môn \"Hạch toán kế toán đầu tư\" để ra quyết định, họ có thể bỏ qua yếu tố quan trọng nào?",
+                                    "options": [
+                                        {
+                                            "content": "Các số liệu về chi phí và tài sản của dự án."
+                                        },
+                                        {
+                                            "content": "Tình hình tài chính trong quá khứ của dự án."
+                                        },
+                                        {
+                                            "content": "Các dự báo về xu hướng thị trường và hiệu quả kinh tế - xã hội trong tương lai."
+                                        },
+                                        {
+                                            "content": "Việc ghi chép các giao dịch phát sinh."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Kế toán chủ yếu ghi chép các sự kiện đã xảy ra (quá khứ và hiện tại). Kinh tế đầu tư có tầm nhìn rộng hơn, bao gồm việc phân tích, dự báo các yếu tố trong tương lai và đánh giá các tác động kinh tế - xã hội, những điều mà số liệu kế toán đơn thuần không thể hiện hết."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 36,
+                            "qaIndex": 37,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178498
+                            },
+                            "qa": {
+                                "id": 2178498,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Điều gì sẽ xảy ra nếu đầu tư phát triển tạo ra sản phẩm nhưng hệ thống đầu tư thương mại không phát triển tương xứng?",
+                                    "options": [
+                                        {
+                                            "content": "Sản phẩm làm ra không được tiêu thụ hiệu quả, gây ứ đọng và lãng phí."
+                                        },
+                                        {
+                                            "content": "Nền kinh tế sẽ tăng trưởng nóng và mất kiểm soát."
+                                        },
+                                        {
+                                            "content": "Giá cả hàng hóa sẽ giảm mạnh, có lợi cho người tiêu dùng."
+                                        },
+                                        {
+                                            "content": "Tất cả các sản phẩm sẽ được xuất khẩu ra nước ngoài."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Tình huống này cho thấy sự thiếu tương hỗ giữa các loại hình đầu tư. Đầu tư phát triển tạo ra \"cung\", còn đầu tư thương mại tạo ra hệ thống lưu thông, phân phối, giúp \"cầu\" gặp \"cung\". Nếu hệ thống phân phối yếu kém, sản phẩm sẽ không đến được tay người tiêu dùng, gây lãng phí cho xã hội."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 37,
+                            "qaIndex": 38,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178499
+                            },
+                            "qa": {
+                                "id": 2178499,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án được phê duyệt chỉ dựa trên một báo cáo kinh tế kỹ thuật sơ sài. Đây là biểu hiện của việc bỏ qua nhiệm vụ nào trong công tác quản lý đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Thanh lý tài sản sau khi dự án kết thúc."
+                                        },
+                                        {
+                                            "content": "Tổ chức thi công công trình."
+                                        },
+                                        {
+                                            "content": "Lập và thẩm định dự án đầu tư một cách khoa học."
+                                        },
+                                        {
+                                            "content": "Kế toán và kiểm toán dự án."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Việc lập và thẩm định dự án là một bước cực kỳ quan trọng để xem xét tính khả thi và hiệu quả của dự án trước khi quyết định đầu tư. Phê duyệt một dự án với báo cáo sơ sài là bỏ qua khâu \"gác cổng\" quan trọng này, tiềm ẩn rủi ro rất lớn."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 38,
+                            "qaIndex": 39,
+                            "score": 0.25,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70080,
+                                "qaId": 2178500
+                            },
+                            "qa": {
+                                "id": 2178500,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Theo logic của giáo trình, tại sao việc nâng cao trình độ chuyên môn cho người lao động lại góp phần nâng cao trình độ công nghệ của quốc gia?",
+                                    "options": [
+                                        {
+                                            "content": "Vì người lao động có trình độ cao sẽ yêu cầu mức lương cao hơn."
+                                        },
+                                        {
+                                            "content": "Vì nguồn nhân lực có kỹ thuật cao mới có khả năng tiếp nhận và vận hành các công nghệ ngày càng hiện đại."
+                                        },
+                                        {
+                                            "content": "Vì người có trình độ cao sẽ chỉ muốn làm việc cho các công ty nước ngoài."
+                                        },
+                                        {
+                                            "content": "Vì nhà nước sẽ có thêm nguồn thu thuế thu nhập cá nhân."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Giáo trình nêu rõ, nguồn nhân lực có kỹ thuật cao là điều kiện để \"có thể tiếp nhận công nghệ ngày càng hiện đại, góp phần nâng cao dần trình độ công nghệ và kỹ thuật của nền sản xuất quốc gia\". Công nghệ hiện đại cần có con người tương xứng để vận hành."
+                                },
+                                "createTime": "2025-07-04T04:03:33.130+00:00",
+                                "updateTime": "2025-07-04T04:03:33.130+00:00"
+                            },
+                            "sortIndex": 39,
+                            "qaIndex": 40,
+                            "score": 0.25,
+                            "refQAIds": []
+                        }
+                    ]
+                }
+            ]
+        },
+        "testTemplate": {
+            "clazz": "TestTemplate$HibernateProxy$fSYDxadZ",
+            "id": 29256,
+            "createTime": "2025-07-04T03:57:00.357+00:00",
+            "updateTime": "2025-10-16T08:26:04.314+00:00",
+            "attemptCount": 11,
+            "meta": {
+                "name": "Trắc nghiệm ôn tập kiến thức chương 1 - Kinh tế đầu tư NEU",
+                "slug": "trac-nghiem-on-tap-kien-thuc-chuong-1-kinh-te-da",
+                "description": "<p>Luyện tập bộ câu hỏi trắc nghiệm ôn tập Chương 1 môn Kinh tế đầu tư theo giáo trình chuẩn của Đại học Kinh tế Quốc dân (NEU). Đề thi bao quát các kiến thức trọng tâm về khái niệm và vai trò của đầu tư phát triển, đối tượng và nhiệm vụ nghiên cứu của môn học, cùng mối quan hệ với các môn học khác. Hệ thống câu hỏi có đáp án chi tiết giúp sinh viên tự kiểm tra, củng cố kiến thức và chuẩn bị tốt nhất cho các bài thi giữa kỳ và cuối kỳ.</p>",
+                "timeInSecond": 3600,
+                "totalQAVariants": [
+                    40
+                ],
+                "totalQA": 80,
+                "totalVariant": 2,
+                "userLabels": [
+                    "trắc nghiệm kinh tế đầu tư",
+                    " câu hỏi kinh tế đầu tư",
+                    " kinh tế đầu tư NEU",
+                    " ôn thi kinh tế đầu tư",
+                    " đề thi kinh tế đầu tư",
+                    " kinh tế đầu tư chương 1",
+                    " câu hỏi trắc nghiệm có đáp án",
+                    " kinh tế quốc dân",
+                    " đầu tư phát triển",
+                    " đối tượng nghiên cứu kinh tế đầu tư"
+                ],
+                "unlockPoint": 80
+            },
+            "variantType": "FIXED",
+            "thumbnailPath": "/api/public/file/course/100/427ad446fb9a588c458c0659f996aece.png",
+            "labels": [
+                {
+                    "id": 30,
+                    "slug": "grade_neu",
+                    "title": "Đại học Kinh tế Quốc dân NEU"
+                },
+                {
+                    "id": 260,
+                    "slug": "subject_kinh-te-dau-tu",
+                    "title": "Kinh tế đầu tư"
+                }
+            ],
+            "labelIds": [
+                30,
+                260
+            ],
+            "viewCount": 160,
+            "attemptCount7Day": 8,
+            "conquestCount": 4,
+            "verified": true,
+            "explained": true,
+            "evaluateType": "SCORE",
+            "variants": [
+                {
+                    "clazz": "TestVariant",
+                    "id": 59634,
+                    "createTime": "2025-07-04T03:57:00.428+00:00",
+                    "updateTime": "2025-11-14T09:22:09.802+00:00",
+                    "attemptCount": 9,
+                    "meta": {
+                        "name": "Đề 1",
+                        "totalScore": 10.00,
+                        "totalQA": 40,
+                        "unlockPoint": 40
+                    }
+                },
+                {
+                    "clazz": "TestVariant$HibernateProxy$V8uiberP",
+                    "id": 59635,
+                    "createTime": "2025-07-04T04:03:21.903+00:00",
+                    "updateTime": "2025-11-14T09:22:09.802+00:00",
+                    "attemptCount": 2,
+                    "meta": {
+                        "name": "Đề 2",
+                        "totalScore": 10.00,
+                        "totalQA": 40,
+                        "unlockPoint": 40
+                    },
+                    "sortIndex": 1
+                }
+            ],
+            "personalizeData": {
+                "conquering": false,
+                "percentage": 0,
+                "totalQA": 0,
+                "totalCorrectQA": 0,
+                "totalIncorrectQA": 0,
+                "totalPendingQA": 0,
+                "unlockVariantIds": [
+                    59634,
+                    59635
+                ],
+                "testAttemptResult": {
+                    "59634": {
+                        "classificationFactorScores": "",
+                        "attemptCount": 3,
+                        "scorePercent": 0,
+                        "lastAttempt": "2025-11-24T09:45:22.822+00:00",
+                        "testTemplateId": 29256,
+                        "testVariantId": 59634,
+                        "score": 0.00
+                    },
+                    "59635": {
+                        "classificationFactorScores": "",
+                        "attemptCount": 1,
+                        "scorePercent": 0,
+                        "lastAttempt": "2025-11-24T09:46:55.450+00:00",
+                        "testTemplateId": 29256,
+                        "testVariantId": 59635,
+                        "score": 0.00
+                    }
+                }
+            }
+        },
+        "score": 0.00,
+        "scorePercent": 0,
+        "startTime": "2025-11-24T09:46:55.448+00:00",
+        "submitTime": "2025-11-24T09:47:01.202+00:00",
+        "endTime": "2025-11-24T10:46:55.448+00:00",
+        "status": "FINISHED",
+        "createTime": "2025-11-24T09:46:55.450+00:00",
+        "updateTime": "2025-11-24T09:47:01.204+00:00",
+        "progress": {
+            "mapQAAnswer": {}
+        },
+        "similarTests": [
+            {
+                "clazz": "TestTemplate",
+                "id": 29035,
+                "createTime": "2025-05-23T02:36:18.663+00:00",
+                "updateTime": "2025-09-18T10:59:44.829+00:00",
+                "attemptCount": 41,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức chương 1 - Kinh tế vĩ mô FTU",
+                    "slug": "trac-nghiem-on-tap-chuong-1-kinh-te-vi-mo-dh-ngo",
+                    "description": "<p>Kiểm tra kiến thức Kinh tế vĩ mô Chương 1 với bộ trắc nghiệm tổng hợp từ ĐH Ngoại Thương. Làm bài để ôn tập các khái niệm, lý thuyết và công cụ quan trọng, chuẩn bị cho bài thi.</p>",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "Trắc nghiệm kinh tế vĩ mô",
+                        " Đại học Ngoại Thương",
+                        " Kinh tế vĩ mô Chương 1",
+                        " ôn tập kinh tế vĩ mô",
+                        " bài tập trắc nghiệm"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/75/5de73cd36638bdb6c861d517144fe75b.png",
+                "labels": [],
+                "labelIds": [
+                    43,
+                    158
+                ],
+                "viewCount": 346,
+                "attemptCount7Day": 4,
+                "conquestCount": 6,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29276,
+                "createTime": "2025-07-09T09:54:52.525+00:00",
+                "updateTime": "2025-11-13T03:57:54.953+00:00",
+                "attemptCount": 140,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức chương 1 - Kinh tế vi mô UEB",
+                    "slug": "trac-nghiem-on-tap-chuong-1-dai-hoc-kinh-te-ueb-",
+                    "description": "Tóm tắt nội dung Chương 1 “Giới thiệu chung về Kinh tế học” bao gồm khái niệm hoạt động kinh tế, vấn đề khan hiếm – lựa chọn, quy trình sản xuất – phân phối – trao đổi – tiêu dùng, đường giới hạn khả năng sản xuất và chi phí cơ hội, các hệ thống kinh tế, cũng như phân biệt phân tích thực chứng và chuẩn tắc trong kinh tế học. Phù hợp cho sinh viên và người tự học kinh tế vi mô. :contentReference[oaicite:0]{index=0}",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "kinh tế học vi mô",
+                        " hoạt động kinh tế",
+                        " khan hiếm",
+                        " chi phí cơ hội",
+                        " PPF",
+                        " phân phối",
+                        " tiêu dùng",
+                        " hệ thống kinh tế",
+                        " phân tích thực chứng",
+                        " phân tích chuẩn tắc"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/102/bf3a11d6c622a99a036b7383143658a3.png",
+                "labels": [],
+                "labelIds": [
+                    42,
+                    163
+                ],
+                "viewCount": 688,
+                "attemptCount7Day": 8,
+                "conquestCount": 47,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 32017,
+                "createTime": "2025-10-01T02:28:00.896+00:00",
+                "updateTime": "2025-10-17T01:48:53.183+00:00",
+                "attemptCount": 1,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 1 - Văn hóa kinh doanh (NEU)",
+                    "slug": "trac-nghiem-on-tap-chuong-1-van-hoa-kinh-doanh-",
+                    "description": "Ôn tập và kiểm tra kiến thức chương 1 môn Văn hóa kinh doanh (giáo trình NEU) với bộ 40 câu hỏi trắc nghiệm chuyên sâu. Nội dung bao quát các khái niệm, đặc trưng, vai trò của văn hóa và văn hóa kinh doanh (VHKD). Bài tập giúp sinh viên củng cố kiến thức, luyện tập tư duy phản biện qua các tình huống thực tế và chuẩn bị tốt cho kỳ thi. Mỗi câu hỏi đều có đáp án và giải thích chi tiết.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 120,
+                    "totalVariant": 3,
+                    "userLabels": [
+                        "văn hóa kinh doanh",
+                        " vhkd",
+                        " trắc nghiệm văn hóa kinh doanh",
+                        " ôn tập văn hóa kinh doanh",
+                        " neu",
+                        " đại học kinh tế quốc dân",
+                        " câu hỏi vhkd",
+                        " trắc nghiệm chương 1 vhkd",
+                        " tổng quan về văn hóa",
+                        " tổng quan về văn hóa kinh doanh",
+                        " trắc nghiệm có đáp án",
+                        " ôn thi vhkd"
+                    ],
+                    "unlockPoint": 120
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/test-template/32061/da887dc5879cf1d4ccb3929f141080f1.png",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    407
+                ],
+                "viewCount": 42,
+                "attemptCount7Day": 1,
+                "conquestCount": 0,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29259,
+                "createTime": "2025-07-04T04:59:36.281+00:00",
+                "updateTime": "2025-10-28T15:04:25.657+00:00",
+                "attemptCount": 31,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 1 - Marketing căn bản (NEU)",
+                    "slug": "trac-nghiem-on-tap-chuong-1",
+                    "description": "Thử sức với bộ trắc nghiệm online Chương 1 Marketing Căn Bản (NEU): 20 câu hỏi đa lựa chọn kèm đáp án giải thích chi tiết, giúp sinh viên ôn tập kiến thức nền tảng marketing, nắm vững khái niệm nhu cầu-mong muốn-cầu, sản phẩm cung ứng và vai trò marketing trong doanh nghiệp.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "trắc nghiệm online",
+                        " ôn tập Marketing",
+                        " Marketing căn bản",
+                        " NEU",
+                        " trắc nghiệm Chương 1",
+                        " kiến thức marketing",
+                        " câu hỏi trắc nghiệm",
+                        " học marketing"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/101/634ce7084cfc26beeef24fbb30291680.png",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    60
+                ],
+                "viewCount": 271,
+                "attemptCount7Day": 1,
+                "conquestCount": 9,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29501,
+                "createTime": "2025-09-17T07:47:51.169+00:00",
+                "updateTime": "2025-10-16T07:45:44.593+00:00",
+                "attemptCount": 0,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 1 Luật chứng khoán - Đại học Vinh",
+                    "slug": "trac-nghiem-on-tap-chuong-1-luat-chung-khoan-dai",
+                    "description": "Củng cố kiến thức chương 1 môn Luật Chứng khoán với bộ câu hỏi trắc nghiệm online đầy đủ nhất! Bài test bao quát toàn bộ nội dung nhập môn: khái niệm, đặc điểm, phân loại chứng khoán (cổ phiếu, trái phiếu), và tổng quan về thị trường chứng khoán. Mỗi câu hỏi đều có đáp án và giải thích chi tiết, giúp sinh viên Đại học Vinh và các trường khối ngành kinh tế, luật ôn thi giữa kỳ, cuối kỳ hiệu quả.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 120,
+                    "totalVariant": 3,
+                    "userLabels": [
+                        "trắc nghiệm luật chứng khoán",
+                        " luật chứng khoán chương 1",
+                        " câu hỏi luật chứng khoán có đáp án",
+                        " ôn tập luật chứng khoán",
+                        " khái niệm chứng khoán",
+                        " thị trường chứng khoán",
+                        " cổ phiếu",
+                        " trái phiếu",
+                        " sinh viên luật",
+                        " đại học vinh",
+                        " tài chính chứng khoán"
+                    ]
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/120/016618767e08dbb4e8de805f6bacce09.png",
+                "labels": [],
+                "labelIds": [
+                    230
+                ],
+                "viewCount": 39,
+                "attemptCount7Day": 0,
+                "conquestCount": 0,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            }
+        ],
+        "relateCourseList": [
+            {
+                "id": 100,
+                "meta": {
+                    "name": "Kinh tế đầu tư - Giáo trình Đại học Kinh tế Quốc dân NEU",
+                    "slug": "kinh-te-dau-tu-giao-trinh-dai-hoc-kinh-te-quoc-dan-neu",
+                    "description": "<p>N&#x1eaf;m v&#x1eef;ng to&#xe0;n b&#x1ed9; ki&#x1ebf;n th&#x1ee9;c v&#x1ec1; kinh t&#x1ebf; &#x111;&#x1ea7;u t&#x1b0; t&#x1eeb; c&#x1a1; b&#x1ea3;n &#x111;&#x1ebf;n chuy&#xea;n s&#xe2;u v&#x1edb;i kh&#xf3;a h&#x1ecd;c online &#x111;&#x1b0;&#x1ee3;c x&#xe2;y d&#x1ef1;ng b&#xe1;m s&#xe1;t theo gi&#xe1;o tr&#xec;nh chu&#x1ea9;n c&#x1ee7;a &#x110;&#x1ea1;i h&#x1ecd;c Kinh t&#x1ebf; Qu&#x1ed1;c d&#xe2;n. Kh&#xf3;a h&#x1ecd;c s&#x1ebd; trang b&#x1ecb; cho b&#x1ea1;n h&#x1ec7; th&#x1ed1;ng ki&#x1ebf;n th&#x1ee9;c to&#xe0;n di&#x1ec7;n, bao g&#x1ed3;m: nh&#x1eef;ng v&#x1ea5;n &#x111;&#x1ec1; l&#xfd; lu&#x1ead;n chung v&#x1ec1; &#x111;&#x1ea7;u t&#x1b0; v&#xe0; &#x111;&#x1ea7;u t&#x1b0; ph&#xe1;t tri&#x1ec3;n, c&#xe1;c ngu&#x1ed3;n v&#x1ed1;n v&#xe0; c&#xe1;ch huy &#x111;&#x1ed9;ng v&#x1ed1;n, t&#x1ed5; ch&#x1ee9;c qu&#x1ea3;n l&#xfd; v&#xe0; k&#x1ebf; ho&#x1ea1;ch h&#xf3;a ho&#x1ea1;t &#x111;&#x1ed9;ng &#x111;&#x1ea7;u t&#x1b0;, ph&#x1b0;&#x1a1;ng ph&#xe1;p &#x111;&#xe1;nh gi&#xe1; hi&#x1ec7;u qu&#x1ea3;, c&#xe1;ch l&#x1ead;p v&#xe0; th&#x1ea9;m &#x111;&#x1ecb;nh d&#x1ef1; &#xe1;n &#x111;&#x1ea7;u t&#x1b0; chuy&#xea;n nghi&#x1ec7;p, c&#xe1;c v&#x1ea5;n &#x111;&#x1ec1; v&#x1ec1; &#x111;&#x1ea5;u th&#x1ea7;u v&#xe0; quan h&#x1ec7; qu&#x1ed1;c t&#x1ebf; trong &#x111;&#x1ea7;u t&#x1b0;.&#xa0;</p>",
+                    "thumbnailPath": "/api/public/file/course/100/427ad446fb9a588c458c0659f996aece.png",
+                    "keywords": [
+                        "Kinh tế đầu tư",
+                        " Đầu tư phát triển",
+                        " NEU",
+                        " Đại học Kinh tế Quốc dân",
+                        " Quản lý đầu tư",
+                        " Lập dự án đầu tư",
+                        " Thẩm định dự án",
+                        " Hiệu quả đầu tư",
+                        " Phân tích đầu tư",
+                        " Đấu thầu",
+                        " Giáo trình kinh tế đầu tư",
+                        " Khóa học đầu tư",
+                        " Đầu tư tài chính",
+                        " Đầu tư là gì"
+                    ],
+                    "totalSection": 10,
+                    "totalItem": 10,
+                    "totalTest": 10,
+                    "totalKnowledge": 9,
+                    "totalPresentation": 9,
+                    "totalQA": 770,
+                    "totalMaterial": 28
+                },
+                "publishStatus": "PUBLISHED",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    260
+                ],
+                "createTime": "2025-07-04T03:33:00.754+00:00",
+                "updateTime": "2025-11-24T04:58:26.495+00:00",
+                "attemptCount": 0,
+                "viewCount": 368,
+                "verified": false
+            }
+        ]
+    }
+}

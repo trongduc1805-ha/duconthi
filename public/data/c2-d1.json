@@ -1,0 +1,2008 @@
+{
+    "code": "SUCCESS",
+    "data": {
+        "id": 53854,
+        "testVariant": {
+            "clazz": "TestVariant$HibernateProxy$V8uiberP",
+            "id": 59636,
+            "createTime": "2025-07-04T04:27:10.123+00:00",
+            "updateTime": "2025-10-16T08:26:04.322+00:00",
+            "attemptCount": 0,
+            "meta": {
+                "name": "Đề 1",
+                "totalScore": 40.00,
+                "totalQA": 40,
+                "unlockPoint": 40
+            },
+            "sections": [
+                {
+                    "id": 70081,
+                    "sortIndex": 0,
+                    "meta": {
+                        "name": "",
+                        "totalQA": 0,
+                        "totalScore": 0
+                    },
+                    "qaList": [
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178501
+                            },
+                            "qa": {
+                                "id": 2178501,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Đặc điểm nào sau đây thể hiện rõ nhất \"độ trễ thời gian\" trong đầu tư phát triển?",
+                                    "options": [
+                                        {
+                                            "content": "Vốn đầu tư thường rất lớn và cần được huy động từ nhiều nguồn khác nhau."
+                                        },
+                                        {
+                                            "content": "Một dự án thủy điện mất 10 năm để xây dựng và bắt đầu tạo ra điện trong những năm tiếp theo."
+                                        },
+                                        {
+                                            "content": "Việc xây dựng một nhà máy xi măng phải tuân thủ các quy định về môi trường của địa phương."
+                                        },
+                                        {
+                                            "content": "Một dự án phần mềm có thể gặp rủi ro về thay đổi công nghệ nhanh chóng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Độ trễ thời gian là sự không trùng khớp giữa thời gian bỏ vốn đầu tư và thời gian vận hành, thu được kết quả. Việc xây dựng một dự án kéo dài nhiều năm và chỉ phát huy tác dụng sau đó là ví dụ điển hình nhất cho đặc điểm này."
+                                },
+                                "createTime": "2025-07-04T04:27:40.119+00:00",
+                                "updateTime": "2025-07-04T04:27:40.119+00:00"
+                            },
+                            "sortIndex": 0,
+                            "qaIndex": 1,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178502
+                            },
+                            "qa": {
+                                "id": 2178502,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Theo lý thuyết gia tốc đầu tư, yếu tố nào là động lực chính thúc đẩy sự gia tăng của đầu tư ròng?",
+                                    "options": [
+                                        {
+                                            "content": "Lợi nhuận kỳ vọng của doanh nghiệp."
+                                        },
+                                        {
+                                            "content": "Sự gia tăng của sản lượng đầu ra."
+                                        },
+                                        {
+                                            "content": "Mức lãi suất cho vay trên thị trường."
+                                        },
+                                        {
+                                            "content": "Nguồn vốn nội bộ của doanh nghiệp."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Lý thuyết gia tốc đầu tư cho rằng đầu tư ròng là một hàm của sự gia tăng sản lượng đầu ra. Khi sản lượng tăng, doanh nghiệp cần mở rộng năng lực sản xuất, do đó làm tăng đầu tư. Công thức cơ bản là <script type=\"math/tex\">I_{ròng} = x \\cdot \\Delta Y</script>."
+                                },
+                                "createTime": "2025-07-04T04:27:40.119+00:00",
+                                "updateTime": "2025-07-04T04:27:40.141+00:00"
+                            },
+                            "sortIndex": 1,
+                            "qaIndex": 2,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178503
+                            },
+                            "qa": {
+                                "id": 2178503,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Trong một nền kinh tế, giả sử tỷ lệ tiết kiệm (s) là 30% và hệ số ICOR là 5. Theo mô hình Harrod-Domar, tốc độ tăng trưởng kinh tế (g) dự kiến là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "15%"
+                                        },
+                                        {
+                                            "content": "1.67%"
+                                        },
+                                        {
+                                            "content": "6%"
+                                        },
+                                        {
+                                            "content": "25%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<p>Theo m&#xf4; h&#xec;nh Harrod-Domar, t&#x1ed1;c &#x111;&#x1ed9; t&#x103;ng tr&#x1b0;&#x1edf;ng kinh t&#x1ebf; (g) &#x111;&#x1b0;&#x1ee3;c t&#xed;nh b&#x1eb1;ng c&#xf4;ng th&#x1ee9;c&#xa0;<script type=\"math/tex\">g = \\frac{s}{ICOR}</script>.&#xa0;</p><p>B&#x1b0;&#x1edb;c 1: X&#xe1;c &#x111;&#x1ecb;nh c&#xe1;c gi&#xe1; tr&#x1ecb;. s = 30% = 0.3 ICOR = 5&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: Thay s&#x1ed1; v&#xe0;o c&#xf4;ng th&#x1ee9;c.&#xa0;<script type=\"math/tex\">g = \\frac{0.3}{5} = 0.06</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: Chuy&#x1ec3;n &#x111;&#x1ed5;i sang ph&#x1ea7;n tr&#x103;m. g = 6%.</p>"
+                                },
+                                "createTime": "2025-07-04T04:27:40.119+00:00",
+                                "updateTime": "2025-07-04T07:44:14.142+00:00"
+                            },
+                            "sortIndex": 2,
+                            "qaIndex": 3,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178504
+                            },
+                            "qa": {
+                                "id": 2178504,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Hoạt động nào sau đây thuộc về \"đầu tư phát triển tài sản vô hình\"?",
+                                    "options": [
+                                        {
+                                            "content": "Xây dựng thêm một nhà xưởng mới."
+                                        },
+                                        {
+                                            "content": "Mua thêm một lô nguyên vật liệu cho sản xuất."
+                                        },
+                                        {
+                                            "content": "Mở một chiến dịch quảng cáo lớn để xây dựng thương hiệu."
+                                        },
+                                        {
+                                            "content": "Nhập khẩu một dây chuyền máy móc hiện đại."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Đầu tư phát triển tài sản vô hình bao gồm các hoạt động như đầu tư nâng cao chất lượng nguồn nhân lực, nghiên cứu khoa học, và đầu tư cho marketing, xây dựng thương hiệu, quảng cáo... Xây dựng nhà xưởng và nhập khẩu máy móc là đầu tư tài sản vật chất. Mua nguyên vật liệu là đầu tư hàng tồn trữ."
+                                },
+                                "createTime": "2025-07-04T04:27:40.119+00:00",
+                                "updateTime": "2025-07-04T04:27:40.145+00:00"
+                            },
+                            "sortIndex": 3,
+                            "qaIndex": 4,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178505
+                            },
+                            "qa": {
+                                "id": 2178505,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Yếu tố nào sau đây KHÔNG phải là một trong những đặc điểm cơ bản của vốn đầu tư phát triển?",
+                                    "options": [
+                                        {
+                                            "content": "Vốn phải gắn với một chủ sở hữu nhất định."
+                                        },
+                                        {
+                                            "content": "Vốn luôn được biểu hiện dưới hình thái tiền tệ và không thay đổi hình thái."
+                                        },
+                                        {
+                                            "content": "Vốn cần được tích tụ, tập trung đến một mức nhất định để phát huy tác dụng."
+                                        },
+                                        {
+                                            "content": "Vốn phải có khả năng vận động và sinh lời."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Vốn có thể biểu hiện ban đầu bằng tiền, nhưng để trở thành vốn đầu tư, nó phải vận động và thay đổi hình thái biểu hiện (ví dụ từ tiền thành máy móc, nhà xưởng) để tạo ra giá trị và sinh lời. Do đó, việc vốn không thay đổi hình thái là không chính xác."
+                                },
+                                "createTime": "2025-07-04T04:27:40.119+00:00",
+                                "updateTime": "2025-07-04T04:27:40.146+00:00"
+                            },
+                            "sortIndex": 4,
+                            "qaIndex": 5,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178506
+                            },
+                            "qa": {
+                                "id": 2178506,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi đầu tư gia tăng, nó tác động trực tiếp đến tổng cầu của nền kinh tế trong ngắn hạn như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Làm giảm tổng cầu do tăng tiết kiệm."
+                                        },
+                                        {
+                                            "content": "Làm dịch chuyển đường tổng cầu sang trái."
+                                        },
+                                        {
+                                            "content": "Làm dịch chuyển đường tổng cung sang phải."
+                                        },
+                                        {
+                                            "content": "Làm dịch chuyển đường tổng cầu sang phải."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Đầu tư (I) là một thành phần của tổng cầu (<script type=\"math/tex\">AD = C + I + G + X - M</script>). Khi các yếu tố khác không đổi, một sự gia tăng trong đầu tư sẽ làm tăng tổng cầu, dẫn đến dịch chuyển đường tổng cầu sang phải trên đồ thị."
+                                },
+                                "createTime": "2025-07-04T04:27:40.119+00:00",
+                                "updateTime": "2025-07-04T04:27:40.148+00:00"
+                            },
+                            "sortIndex": 5,
+                            "qaIndex": 6,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178507
+                            },
+                            "qa": {
+                                "id": 2178507,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Theo lý thuyết quỹ nội bộ của đầu tư, một doanh nghiệp sẽ ưu tiên sử dụng nguồn vốn nào sau đây để tài trợ cho một dự án mới?",
+                                    "options": [
+                                        {
+                                            "content": "Phát hành thêm cổ phiếu để huy động vốn từ công chúng."
+                                        },
+                                        {
+                                            "content": "Vay vốn từ các ngân hàng thương mại với lãi suất thị trường."
+                                        },
+                                        {
+                                            "content": "Lợi nhuận giữ lại và tiền trích khấu hao tài sản cố định."
+                                        },
+                                        {
+                                            "content": "Phát hành trái phiếu doanh nghiệp."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Lý thuyết quỹ nội bộ cho rằng doanh nghiệp ưu tiên tài trợ cho đầu tư từ các nguồn vốn bên trong (quỹ nội bộ) như lợi nhuận giữ lại và khấu hao, vì các nguồn này ít rủi ro và tốn kém hơn so với việc huy động vốn từ bên ngoài như đi vay hay phát hành chứng khoán."
+                                },
+                                "createTime": "2025-07-04T04:27:40.119+00:00",
+                                "updateTime": "2025-07-04T04:27:40.149+00:00"
+                            },
+                            "sortIndex": 6,
+                            "qaIndex": 7,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178508
+                            },
+                            "qa": {
+                                "id": 2178508,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một nền kinh tế có khuynh hướng tiêu dùng biên (MPC) là 0.8. Nếu chính phủ tăng chi tiêu đầu tư thêm 100 tỷ đồng, sản lượng của nền kinh tế sẽ gia tăng tối đa bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "80 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "125 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "400 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "500 tỷ đồng"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "<p>M&#x1ee9;c gia t&#x103;ng s&#x1ea3;n l&#x1b0;&#x1ee3;ng &#x111;&#x1b0;&#x1ee3;c t&#xed;nh b&#x1eb1;ng t&#xe1;c &#x111;&#x1ed9;ng c&#x1ee7;a s&#x1ed1; nh&#xe2;n &#x111;&#x1ea7;u t&#x1b0;.&#xa0;</p><p>B&#x1b0;&#x1edb;c 1: T&#xed;nh s&#x1ed1; nh&#xe2;n &#x111;&#x1ea7;u t&#x1b0; (k).&#xa0;<script type=\"math/tex\">k = \\frac{1}{1 - MPC} = \\frac{1}{1 - 0.8} = \\frac{1}{0.2} = 5</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh m&#x1ee9;c gia t&#x103;ng s&#x1ea3;n l&#x1b0;&#x1ee3;ng (<script type=\"math/tex\">\\Delta Y</script>).&#xa0;<script type=\"math/tex\">\\Delta Y = k \\cdot \\Delta I = 5 \\cdot 100 = 500</script>&#xa0;t&#x1ef7; &#x111;&#x1ed3;ng.</p>"
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T07:45:15.508+00:00"
+                            },
+                            "sortIndex": 7,
+                            "qaIndex": 8,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178509
+                            },
+                            "qa": {
+                                "id": 2178509,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Sự khác biệt cơ bản nhất giữa \"đầu tư phát triển\" và \"đầu tư tài chính\" là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Đầu tư phát triển luôn có rủi ro cao hơn đầu tư tài chính."
+                                        },
+                                        {
+                                            "content": "Đầu tư phát triển không trực tiếp làm tăng tài sản thực cho nền kinh tế, trong khi đầu tư tài chính thì có."
+                                        },
+                                        {
+                                            "content": "Đầu tư phát triển trực tiếp làm tăng tài sản vật chất hoặc trí tuệ cho nền kinh tế, trong khi đầu tư tài chính chủ yếu là sự dịch chuyển quyền sở hữu hoặc sử dụng vốn."
+                                        },
+                                        {
+                                            "content": "Đầu tư phát triển chỉ do nhà nước thực hiện, còn đầu tư tài chính do tư nhân thực hiện."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Đầu tư phát triển là việc bỏ vốn để tạo ra các tài sản mới (nhà xưởng, máy móc, tri thức...), làm gia tăng năng lực sản xuất của xã hội. Trong khi đó, đầu tư tài chính (mua cổ phiếu, trái phiếu...) về bản chất là sự chuyển quyền sở hữu hoặc quyền sử dụng các tài sản tài chính, không trực tiếp tạo ra tài sản thực mới cho nền kinh tế."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.152+00:00"
+                            },
+                            "sortIndex": 8,
+                            "qaIndex": 9,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178510
+                            },
+                            "qa": {
+                                "id": 2178510,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc phân loại dự án đầu tư thành dự án quan trọng quốc gia, dự án nhóm A, B, C dựa trên tiêu thức nào?",
+                                    "options": [
+                                        {
+                                            "content": "Nguồn vốn sử dụng cho dự án."
+                                        },
+                                        {
+                                            "content": "Lĩnh vực hoạt động của dự án."
+                                        },
+                                        {
+                                            "content": "Thời gian thực hiện dự án."
+                                        },
+                                        {
+                                            "content": "Phân cấp quản lý dựa trên tính chất và quy mô."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Việc phân loại dự án thành các nhóm A, B, C và dự án quan trọng quốc gia là dựa trên tiêu thức phân cấp quản lý, căn cứ vào tính chất, quy mô vốn và mức độ ảnh hưởng của dự án để xác định cấp có thẩm quyền quyết định đầu tư."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.154+00:00"
+                            },
+                            "sortIndex": 9,
+                            "qaIndex": 10,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178511
+                            },
+                            "qa": {
+                                "id": 2178511,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Hệ số ICOR của một quốc gia có xu hướng tăng lên. Điều này có thể được giải thích là do:",
+                                    "options": [
+                                        {
+                                            "content": "Nền kinh tế sử dụng vốn ngày càng hiệu quả hơn."
+                                        },
+                                        {
+                                            "content": "Nền kinh tế đang chuyển dịch sang các ngành thâm dụng lao động, công nghệ giản đơn."
+                                        },
+                                        {
+                                            "content": "Nền kinh tế đang trong giai đoạn đầu tư nhiều vào cơ sở hạ tầng và các ngành công nghiệp nặng."
+                                        },
+                                        {
+                                            "content": "Tốc độ tăng trưởng GDP tăng nhanh hơn tốc độ tăng vốn đầu tư."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "ICOR cao có nghĩa là cần nhiều vốn hơn để tạo ra một đơn vị sản lượng tăng thêm. Điều này thường xảy ra khi nền kinh tế đầu tư vào các ngành có suất đầu tư lớn, thời gian thu hồi vốn dài như cơ sở hạ tầng, công nghiệp nặng, hoặc khi hiệu quả sử dụng vốn kém đi."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.155+00:00"
+                            },
+                            "sortIndex": 10,
+                            "qaIndex": 11,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178512
+                            },
+                            "qa": {
+                                "id": 2178512,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Theo lý thuyết tân cổ điển về tăng trưởng, trong trạng thái \"thời đại hoàng kim\" (tăng trưởng cân bằng), tốc độ tăng trưởng thu nhập bình quân đầu người dài hạn phụ thuộc vào yếu tố nào?",
+                                    "options": [
+                                        {
+                                            "content": "Tỷ lệ tiết kiệm của nền kinh tế."
+                                        },
+                                        {
+                                            "content": "Tỷ lệ tăng trưởng dân số."
+                                        },
+                                        {
+                                            "content": "Tiến bộ công nghệ."
+                                        },
+                                        {
+                                            "content": "Tỷ lệ đầu tư trong GDP."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Theo lý thuyết tân cổ điển, trong dài hạn, tăng trưởng kinh tế phụ thuộc vào tăng trưởng dân số và tiến bộ công nghệ (<script type=\"math/tex\">g = \\frac{r}{1-\\alpha} + n</script>). Tăng trưởng thu nhập bình quân đầu người (<script type=\"math/tex\">g - n</script>) chỉ có thể xảy ra khi có tiến bộ công nghệ (<script type=\"math/tex\">r > 0</script>). Tỷ lệ tiết kiệm và đầu tư chỉ ảnh hưởng đến mức thu nhập bình quân đầu người, không ảnh hưởng đến tốc độ tăng trưởng dài hạn của nó."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.157+00:00"
+                            },
+                            "sortIndex": 11,
+                            "qaIndex": 12,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178513
+                            },
+                            "qa": {
+                                "id": 2178513,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một công ty sản xuất quyết định chi một khoản tiền lớn để đào tạo lại toàn bộ đội ngũ kỹ sư vận hành theo công nghệ mới. Hoạt động này được phân loại là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Đầu tư Xây dựng cơ bản."
+                                        },
+                                        {
+                                            "content": "Đầu tư phát triển nguồn nhân lực."
+                                        },
+                                        {
+                                            "content": "Đầu tư bổ sung hàng tồn trữ."
+                                        },
+                                        {
+                                            "content": "Đầu tư vận hành."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đầu tư phát triển nguồn nhân lực bao gồm các hoạt động đầu tư cho đào tạo, bồi dưỡng nghiệp vụ, chăm sóc sức khỏe, cải thiện điều kiện làm việc... nhằm nâng cao chất lượng và kỹ năng của người lao động."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.158+00:00"
+                            },
+                            "sortIndex": 12,
+                            "qaIndex": 13,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178514
+                            },
+                            "qa": {
+                                "id": 2178514,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Trong dài hạn, tác động của đầu tư phát triển đến tổng cung của nền kinh tế là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Làm giảm tổng cung do cạn kiệt nguồn lực."
+                                        },
+                                        {
+                                            "content": "Không ảnh hưởng đến tổng cung."
+                                        },
+                                        {
+                                            "content": "Làm dịch chuyển đường tổng cung sang phải, tăng sản lượng tiềm năng."
+                                        },
+                                        {
+                                            "content": "Làm dịch chuyển đường tổng cung sang trái do chi phí sản xuất tăng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Trong dài hạn, các khoản đầu tư phát huy tác dụng, làm tăng vốn, cải tiến công nghệ, nâng cao chất lượng lao động. Điều này làm gia tăng năng lực sản xuất của nền kinh tế, dẫn đến đường tổng cung dài hạn dịch chuyển sang phải và sản lượng tiềm năng tăng lên."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.160+00:00"
+                            },
+                            "sortIndex": 13,
+                            "qaIndex": 14,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178515
+                            },
+                            "qa": {
+                                "id": 2178515,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Giả sử để sản xuất 1 sản phẩm cần 4 đơn vị vốn. Nếu sản lượng năm nay dự kiến tăng thêm 500 sản phẩm so với năm ngoái, theo lý thuyết gia tốc đầu tư đơn giản, mức đầu tư ròng cần thiết là bao nhiêu đơn vị?",
+                                    "options": [
+                                        {
+                                            "content": "125"
+                                        },
+                                        {
+                                            "content": "500"
+                                        },
+                                        {
+                                            "content": "400"
+                                        },
+                                        {
+                                            "content": "2000"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "<p>Theo l&#xfd; thuy&#x1ebf;t gia t&#x1ed1;c &#x111;&#x1ea7;u t&#x1b0;, &#x111;&#x1ea7;u t&#x1b0; r&#xf2;ng (<script type=\"math/tex\">I_{ròng}</script>) b&#x1eb1;ng h&#x1ec7; s&#x1ed1; gia t&#x1ed1;c (x) nh&#xe2;n v&#x1edb;i m&#x1ee9;c gia t&#x103;ng s&#x1ea3;n l&#x1b0;&#x1ee3;ng (<script type=\"math/tex\">\\Delta Y</script>).&#xa0;</p><p>B&#x1b0;&#x1edb;c 1: X&#xe1;c &#x111;&#x1ecb;nh c&#xe1;c gi&#xe1; tr&#x1ecb;. H&#x1ec7; s&#x1ed1; gia t&#x1ed1;c x = 4. M&#x1ee9;c gia t&#x103;ng s&#x1ea3;n l&#x1b0;&#x1ee3;ng&#xa0;<script type=\"math/tex\">\\Delta Y</script>&#xa0;= 500.&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh &#x111;&#x1ea7;u t&#x1b0; r&#xf2;ng.&#xa0;<script type=\"math/tex\">I_{ròng} = x \\cdot \\Delta Y = 4 \\cdot 500 = 2000</script>&#xa0;&#x111;&#x1a1;n v&#x1ecb;.</p>"
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T07:45:29.104+00:00"
+                            },
+                            "sortIndex": 14,
+                            "qaIndex": 15,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178516
+                            },
+                            "qa": {
+                                "id": 2178516,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Đầu tư cơ bản\" khác với \"Đầu tư vận hành\" ở điểm nào?",
+                                    "options": [
+                                        {
+                                            "content": "Đầu tư cơ bản nhằm tạo ra tài sản lưu động, còn đầu tư vận hành nhằm tạo ra tài sản cố định."
+                                        },
+                                        {
+                                            "content": "Đầu tư cơ bản có thời gian thu hồi vốn nhanh hơn đầu tư vận hành."
+                                        },
+                                        {
+                                            "content": "Đầu tư cơ bản nhằm tái sản xuất tài sản cố định, còn đầu tư vận hành nhằm tạo ra tài sản lưu động để duy trì hoạt động."
+                                        },
+                                        {
+                                            "content": "Đầu tư cơ bản luôn do nhà nước thực hiện, còn đầu tư vận hành do doanh nghiệp thực hiện."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Đầu tư cơ bản là hoạt động đầu tư nhằm tái tạo, tạo mới các tài sản cố định (nhà xưởng, máy móc...). Trong khi đó, đầu tư vận hành là đầu tư vào các tài sản lưu động (nguyên vật liệu, sản phẩm dở dang...) cần thiết để các tài sản cố định đó có thể đi vào hoạt động sản xuất kinh doanh."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.167+00:00"
+                            },
+                            "sortIndex": 15,
+                            "qaIndex": 16,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178517
+                            },
+                            "qa": {
+                                "id": 2178517,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc một quốc gia tập trung vốn đầu tư vào các vùng kinh tế trọng điểm để tạo sức lan tỏa, thúc đẩy các vùng khác cùng phát triển thể hiện tác động của đầu tư đến yếu tố nào?",
+                                    "options": [
+                                        {
+                                            "content": "Chuyển dịch cơ cấu lao động."
+                                        },
+                                        {
+                                            "content": "Chuyển dịch cơ cấu lãnh thổ."
+                                        },
+                                        {
+                                            "content": "Tăng năng suất nhân tố tổng hợp (TFP)."
+                                        },
+                                        {
+                                            "content": "Chuyển dịch cơ cấu thành phần kinh tế."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đầu tư vào các vùng lãnh thổ khác nhau với mục tiêu phát huy lợi thế so sánh của từng vùng, giải quyết mất cân đối và tạo sự liên kết phát triển giữa các vùng là tác động của đầu tư đến chuyển dịch cơ cấu kinh tế theo lãnh thổ."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.169+00:00"
+                            },
+                            "sortIndex": 16,
+                            "qaIndex": 17,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178518
+                            },
+                            "qa": {
+                                "id": 2178518,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một trong những nhược điểm của việc sử dụng hệ số ICOR để đánh giá hiệu quả đầu tư là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Nó không tính đến quy mô vốn đầu tư đã bỏ ra."
+                                        },
+                                        {
+                                            "content": "Nó bỏ qua ảnh hưởng của các yếu tố sản xuất khác như lao động, công nghệ và các yếu tố ngoại ứng."
+                                        },
+                                        {
+                                            "content": "Nó chỉ áp dụng được cho các nền kinh tế phát triển, không áp dụng cho các nước đang phát triển."
+                                        },
+                                        {
+                                            "content": "Nó quá phức tạp để tính toán và thu thập số liệu."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Hệ số ICOR chỉ phản ánh mối quan hệ giữa vốn đầu tư tăng thêm và sản lượng tăng thêm. Nó chưa tính đến sự đóng góp của các yếu tố khác như lao động, khoa học công nghệ, cơ chế chính sách... vào việc tạo ra sản lượng tăng thêm, cũng như bỏ qua yếu tố độ trễ thời gian."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.171+00:00"
+                            },
+                            "sortIndex": 17,
+                            "qaIndex": 18,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178519
+                            },
+                            "qa": {
+                                "id": 2178519,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi phân loại đầu tư theo \"quan hệ quản lý của chủ đầu tư\", hình thức nào có đặc điểm người bỏ vốn không trực tiếp tham gia điều hành, quản lý quá trình đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Đầu tư trực tiếp."
+                                        },
+                                        {
+                                            "content": "Đầu tư Xây dựng cơ bản."
+                                        },
+                                        {
+                                            "content": "Đầu tư theo chiều sâu."
+                                        },
+                                        {
+                                            "content": "Đầu tư gián tiếp."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Trong đầu tư gián tiếp, người có vốn (nhà đầu tư) bỏ vốn thông qua các trung gian tài chính (mua cổ phiếu, trái phiếu, cho vay qua quỹ...) và không trực tiếp tham gia vào việc quản lý, điều hành hoạt động của dự án hay doanh nghiệp nhận đầu tư."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.173+00:00"
+                            },
+                            "sortIndex": 18,
+                            "qaIndex": 19,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178520
+                            },
+                            "qa": {
+                                "id": 2178520,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Giả sử tổng cầu ban đầu của nền kinh tế là <script type=\"math/tex\">AD = -0.5P + 100</script>. Nếu có một khoản đầu tư mới làm tăng cầu thêm 20 đơn vị ở mọi mức giá, phương trình đường cầu mới sẽ là gì?",
+                                    "options": [
+                                        {
+                                            "content": "<script type=\"math/tex\">AD' = -0.5P + 80</script>"
+                                        },
+                                        {
+                                            "content": "<script type=\"math/tex\">AD' = -0.5P + 120</script>"
+                                        },
+                                        {
+                                            "content": "<script type=\"math/tex\">AD' = -0.5P + 20</script>"
+                                        },
+                                        {
+                                            "content": "<script type=\"math/tex\">AD' = 20(-0.5P + 100)</script>"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>Gia t&#x103;ng &#x111;&#x1ea7;u t&#x1b0; l&#xe0; m&#x1ed9;t c&#xfa; s&#x1ed1;c c&#x1ea7;u, l&#xe0;m t&#x103;ng l&#x1b0;&#x1ee3;ng c&#x1ea7;u &#x1edf; m&#x1ecd;i m&#x1ee9;c gi&#xe1;. Do &#x111;&#xf3;, h&#xe0;m t&#x1ed5;ng c&#x1ea7;u s&#x1ebd; &#x111;&#x1b0;&#x1ee3;c c&#x1ed9;ng th&#xea;m v&#x1edb;i l&#x1b0;&#x1ee3;ng gia t&#x103;ng.&#xa0;</p><p>H&#xe0;m c&#x1ea7;u ban &#x111;&#x1ea7;u:&#xa0;<script type=\"math/tex\">AD = -0.5P + 100</script>&#xa0;</p><p>L&#x1b0;&#x1ee3;ng c&#x1ea7;u t&#x103;ng th&#xea;m do &#x111;&#x1ea7;u t&#x1b0;: 20&#xa0;</p><p>H&#xe0;m c&#x1ea7;u m&#x1edb;i:&#xa0;<script type=\"math/tex\">AD' = (-0.5P + 100) + 20 = -0.5P + 120</script>.</p>"
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T07:46:04.057+00:00"
+                            },
+                            "sortIndex": 19,
+                            "qaIndex": 20,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178521
+                            },
+                            "qa": {
+                                "id": 2178521,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Lý do chính khiến hoạt động đầu tư phát triển có độ rủi ro cao là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Lợi nhuận thu được thường không ổn định."
+                                        },
+                                        {
+                                            "content": "Sự kết hợp của quy mô vốn lớn, thời gian đầu tư và thời gian vận hành kéo dài."
+                                        },
+                                        {
+                                            "content": "Sự cạnh tranh gay gắt từ các đối thủ trên thị trường."
+                                        },
+                                        {
+                                            "content": "Sự thiếu minh bạch trong các quy định pháp luật của nhà nước."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Hoạt động đầu tư phát triển có độ rủi ro cao do các đặc điểm nội tại của nó: quy mô vốn đầu tư lớn, thời gian đầu tư kéo dài, và thời gian vận hành kết quả cũng kéo dài. Chuỗi thời gian dài này làm cho dự án phải đối mặt với nhiều yếu tố bất định và thay đổi không lường trước được của môi trường kinh tế, xã hội, công nghệ."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.186+00:00"
+                            },
+                            "sortIndex": 20,
+                            "qaIndex": 21,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178522
+                            },
+                            "qa": {
+                                "id": 2178522,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một doanh nghiệp quyết định chi tiền mua lại toàn bộ cổ phần của một công ty khác đang niêm yết trên sàn chứng khoán. Xét trên phạm vi toàn nền kinh tế, hoạt động này được xem là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Đầu tư phát triển làm gia tăng tài sản thực của nền kinh tế."
+                                        },
+                                        {
+                                            "content": "Đầu tư trực tiếp nước ngoài."
+                                        },
+                                        {
+                                            "content": "Một hình thức đầu tư dịch chuyển, chỉ làm thay đổi quyền sở hữu."
+                                        },
+                                        {
+                                            "content": "Đầu tư xây dựng cơ bản."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Trên phương diện nền kinh tế, việc mua bán cổ phiếu giữa các đơn vị chỉ là sự chuyển giao quyền sở hữu tài sản tài chính từ bên này sang bên khác. Nó không tạo ra tài sản vật chất hay năng lực sản xuất mới cho toàn xã hội, do đó không được tính là đầu tư phát triển tăng thêm mà là một hoạt động đầu tư dịch chuyển."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.188+00:00"
+                            },
+                            "sortIndex": 21,
+                            "qaIndex": 22,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178523
+                            },
+                            "qa": {
+                                "id": 2178523,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Theo mô hình Harrod-Domar, để đạt được một tốc độ tăng trưởng kinh tế mục tiêu trong khi hệ số ICOR không đổi, quốc gia cần phải làm gì?",
+                                    "options": [
+                                        {
+                                            "content": "Tăng thuế để có thêm nguồn thu cho chính phủ."
+                                        },
+                                        {
+                                            "content": "Giảm lãi suất để khuyến khích tiêu dùng."
+                                        },
+                                        {
+                                            "content": "Duy trì một tỷ lệ tiết kiệm (và đầu tư) tương ứng trong GDP."
+                                        },
+                                        {
+                                            "content": "Tăng cường nhập khẩu hàng hóa công nghệ cao."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Từ công thức <script type=\"math/tex\">g = s / ICOR</script>, ta có thể suy ra <script type=\"math/tex\">s = g \\cdot ICOR</script>. Nếu tốc độ tăng trưởng mục tiêu (g) và hiệu quả vốn (ICOR) đã xác định, để đạt được mục tiêu đó, nền kinh tế phải đảm bảo một tỷ lệ tiết kiệm (s) tương ứng để cung cấp đủ vốn cho đầu tư."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.191+00:00"
+                            },
+                            "sortIndex": 22,
+                            "qaIndex": 23,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178524
+                            },
+                            "qa": {
+                                "id": 2178524,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Đầu tư theo chiều sâu\" thường gắn liền với hoạt động nào sau đây?",
+                                    "options": [
+                                        {
+                                            "content": "Mở rộng quy mô nhà xưởng trên diện tích đất hiện có."
+                                        },
+                                        {
+                                            "content": "Xây dựng một nhà máy hoàn toàn mới ở một địa điểm khác."
+                                        },
+                                        {
+                                            "content": "Tăng số lượng công nhân sản xuất."
+                                        },
+                                        {
+                                            "content": "Đổi mới, cải tiến máy móc, thiết bị và công nghệ hiện có để tăng năng suất."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Đầu tư theo chiều sâu là hình thức đầu tư tập trung vào việc cải tiến, hiện đại hóa công nghệ, nâng cao chất lượng sản phẩm và năng suất lao động trên cơ sở vật chất kỹ thuật hiện có, thay vì chỉ mở rộng quy mô một cách đơn thuần (đầu tư theo chiều rộng)."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.192+00:00"
+                            },
+                            "sortIndex": 23,
+                            "qaIndex": 24,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178525
+                            },
+                            "qa": {
+                                "id": 2178525,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia quyết định đầu tư xây dựng một tuyến đường cao tốc Bắc-Nam. Đây là loại hình đầu tư phát triển vào lĩnh vực nào?",
+                                    "options": [
+                                        {
+                                            "content": "Đầu tư phát triển sản xuất kinh doanh."
+                                        },
+                                        {
+                                            "content": "Đầu tư phát triển khoa học kỹ thuật."
+                                        },
+                                        {
+                                            "content": "Đầu tư phát triển cơ sở hạ tầng."
+                                        },
+                                        {
+                                            "content": "Đầu tư thương mại."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Đường cao tốc là một bộ phận quan trọng của kết cấu hạ tầng giao thông. Do đó, việc đầu tư xây dựng công trình này thuộc về lĩnh vực đầu tư phát triển cơ sở hạ tầng kỹ thuật của nền kinh tế."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.195+00:00"
+                            },
+                            "sortIndex": 24,
+                            "qaIndex": 25,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178526
+                            },
+                            "qa": {
+                                "id": 2178526,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Nếu một nền kinh tế có khuynh hướng tiết kiệm biên (MPS) là 0.4, số nhân đầu tư (k) sẽ là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "0.6"
+                                        },
+                                        {
+                                            "content": "4.0"
+                                        },
+                                        {
+                                            "content": "1.67"
+                                        },
+                                        {
+                                            "content": "2.5"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Số nhân đầu tư (k) có thể được tính bằng công thức <script type=\"math/tex\">k = \\frac{1}{MPS}</script>.\nThay số vào ta có: <script type=\"math/tex\">k = \\frac{1}{0.4} = 2.5</script>."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.196+00:00"
+                            },
+                            "sortIndex": 25,
+                            "qaIndex": 26,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178527
+                            },
+                            "qa": {
+                                "id": 2178527,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Tại sao việc xác định rõ \"chủ đầu tư\" lại có ý nghĩa quan trọng trong quản lý hoạt động đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Vì nó là cơ sở để tính thuế thu nhập doanh nghiệp."
+                                        },
+                                        {
+                                            "content": "Vì nó giúp xác định người ra quyết định, người chịu trách nhiệm toàn diện về quá trình và kết quả đầu tư, từ đó nâng cao hiệu quả sử dụng vốn."
+                                        },
+                                        {
+                                            "content": "Vì nó quyết định dự án sẽ sử dụng nguồn vốn trong nước hay nước ngoài."
+                                        },
+                                        {
+                                            "content": "Vì nó là yếu tố duy nhất quyết định sự thành bại của dự án."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Khi chủ đầu tư được xác định rõ ràng, trách nhiệm về việc ra quyết định, quản lý quá trình thực hiện, vận hành và hiệu quả của dự án sẽ được quy về một chủ thể cụ thể. Điều này buộc chủ đầu tư phải có trách nhiệm cao nhất, giúp đồng vốn được sử dụng hiệu quả và giảm thiểu sai phạm."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.198+00:00"
+                            },
+                            "sortIndex": 26,
+                            "qaIndex": 27,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178528
+                            },
+                            "qa": {
+                                "id": 2178528,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Tác động của đầu tư đến khoa học công nghệ được thể hiện qua việc nào sau đây?",
+                                    "options": [
+                                        {
+                                            "content": "Đầu tư làm tăng số lượng lao động trong nền kinh tế."
+                                        },
+                                        {
+                                            "content": "Đầu tư là nguồn vốn để thực hiện các hoạt động nghiên cứu, triển khai, ứng dụng hoặc mua sắm công nghệ mới."
+                                        },
+                                        {
+                                            "content": "Đầu tư làm tăng tổng cầu của nền kinh tế trong ngắn hạn."
+                                        },
+                                        {
+                                            "content": "Đầu tư giúp cân bằng cán cân thương mại."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Khoa học và công nghệ không thể tự phát triển mà cần có nguồn lực. Đầu tư chính là việc cung cấp nguồn vốn cần thiết để các doanh nghiệp, quốc gia có thể tiến hành nghiên cứu và triển khai (R&D), hoặc nhập khẩu, mua bản quyền công nghệ, máy móc hiện đại từ bên ngoài."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.200+00:00"
+                            },
+                            "sortIndex": 27,
+                            "qaIndex": 28,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178529
+                            },
+                            "qa": {
+                                "id": 2178529,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có tổng vốn đầu tư là 10,000 tỷ đồng. Trong đó, chi phí xây dựng nhà xưởng, mua sắm máy móc là 8,000 tỷ đồng; chi phí cho nguyên vật liệu ban đầu để sản xuất là 2,000 tỷ đồng. \"Đầu tư cơ bản\" của dự án này là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "2,000 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "10,000 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "Không xác định được."
+                                        },
+                                        {
+                                            "content": "8,000 tỷ đồng"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Đầu tư cơ bản là các khoản chi phí nhằm tái sản xuất tài sản cố định, bao gồm các hoạt động chính như xây lắp và mua sắm máy móc thiết bị. Chi phí cho nguyên vật liệu thuộc về đầu tư vận hành (tạo tài sản lưu động). Do đó, đầu tư cơ bản của dự án là 8,000 tỷ đồng."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.202+00:00"
+                            },
+                            "sortIndex": 28,
+                            "qaIndex": 29,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178530
+                            },
+                            "qa": {
+                                "id": 2178530,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Đâu là một trong những ưu điểm của việc sử dụng lý thuyết gia tốc đầu tư trong lập kế hoạch?",
+                                    "options": [
+                                        {
+                                            "content": "Lý thuyết này giải thích được sự biến động của đầu tư trong ngắn hạn một cách hoàn hảo."
+                                        },
+                                        {
+                                            "content": "Nếu hệ số gia tốc không đổi, nó cho phép dự báo khá chính xác nhu cầu vốn đầu tư khi biết được mục tiêu tăng trưởng sản lượng."
+                                        },
+                                        {
+                                            "content": "Nó giúp xác định chính xác thời điểm nên đầu tư."
+                                        },
+                                        {
+                                            "content": "Nó luôn đúng trong thực tế vì quan hệ giữa sản lượng và vốn là cố định."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Mặc dù có những hạn chế, lý thuyết gia tốc cung cấp một công cụ hữu ích cho việc hoạch định. Nếu có thể ước tính được hệ số gia tốc (x) và mục tiêu tăng trưởng sản lượng (<script type=\"math/tex\">\\Delta Y</script>), các nhà hoạch định có thể dự báo được quy mô vốn đầu tư ròng cần thiết (<script type=\"math/tex\">I_{ròng} = x \\cdot \\Delta Y</script>)."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.204+00:00"
+                            },
+                            "sortIndex": 29,
+                            "qaIndex": 30,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178531
+                            },
+                            "qa": {
+                                "id": 2178531,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Phân tích đóng góp của các nhân tố vào tăng trưởng kinh tế thường sử dụng công thức <script type=\"math/tex\">g = D_i + D_l + TFP</script>. Yếu tố TFP (Năng suất nhân tố tổng hợp) phản ánh điều gì?",
+                                    "options": [
+                                        {
+                                            "content": "Chỉ phản ánh sự đóng góp của vốn đầu tư."
+                                        },
+                                        {
+                                            "content": "Chỉ phản ánh sự đóng góp của lao động."
+                                        },
+                                        {
+                                            "content": "Phần tăng trưởng không giải thích được bởi sự gia tăng của vốn và lao động, thường được cho là do tiến bộ công nghệ, đổi mới quản lý, cải thiện kỹ năng."
+                                        },
+                                        {
+                                            "content": "Tổng của đóng góp từ vốn và lao động."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "TFP (Total Factor Productivity) là phần dư của tăng trưởng sau khi đã tính đến sự đóng góp của các yếu tố đầu vào hữu hình là vốn (Di) và lao động (Dl). Nó được coi là thước đo hiệu quả sản xuất và phản ánh tác động của các yếu tố chất lượng như công nghệ, đổi mới, kỹ năng, thể chế..."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.206+00:00"
+                            },
+                            "sortIndex": 30,
+                            "qaIndex": 31,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178532
+                            },
+                            "qa": {
+                                "id": 2178532,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc lựa chọn địa điểm đầu tư hợp lý là để thích ứng với đặc điểm nào của đầu tư phát triển?",
+                                    "options": [
+                                        {
+                                            "content": "Thời kỳ đầu tư kéo dài."
+                                        },
+                                        {
+                                            "content": "Quy mô vốn đầu tư lớn."
+                                        },
+                                        {
+                                            "content": "Các thành quả đầu tư thường cố định tại nơi nó được tạo dựng nên."
+                                        },
+                                        {
+                                            "content": "Độ rủi ro cao."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Do các công trình xây dựng, nhà máy... không thể dễ dàng di chuyển sau khi đã hoàn thành, chúng chịu ảnh hưởng lớn của các yếu tố tự nhiên, kinh tế, xã hội của vùng. Vì vậy, việc lựa chọn địa điểm ngay từ đầu phải được nghiên cứu kỹ lưỡng để khai thác lợi thế và đảm bảo hiệu quả lâu dài, đây là cách để quản lý thích ứng với đặc điểm cố định của thành quả đầu tư."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.207+00:00"
+                            },
+                            "sortIndex": 31,
+                            "qaIndex": 32,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178533
+                            },
+                            "qa": {
+                                "id": 2178533,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Theo lý thuyết số nhân, nếu khuynh hướng tiêu dùng biên (MPC) trong dân chúng tăng lên, tác động của một sự gia tăng đầu tư đến sản lượng sẽ như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Không thay đổi."
+                                        },
+                                        {
+                                            "content": "Yếu đi."
+                                        },
+                                        {
+                                            "content": "Mạnh mẽ hơn."
+                                        },
+                                        {
+                                            "content": "Không thể xác định."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Số nhân đầu tư được tính bằng <script type=\"math/tex\">k = 1 / (1 - MPC)</script>. Khi MPC tăng, mẫu số <script type=\"math/tex\">(1 - MPC)</script> sẽ giảm, dẫn đến giá trị của số nhân (k) tăng lên. Điều này có nghĩa là cùng một lượng đầu tư tăng thêm sẽ tạo ra một sự gia tăng lớn hơn trong sản lượng."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.211+00:00"
+                            },
+                            "sortIndex": 32,
+                            "qaIndex": 33,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178534
+                            },
+                            "qa": {
+                                "id": 2178534,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Đầu tư thương mại\" thường có đặc điểm gì so với \"Đầu tư sản xuất\"?",
+                                    "options": [
+                                        {
+                                            "content": "Thời gian thực hiện đầu tư và thu hồi vốn ngắn hơn, độ rủi ro thường thấp hơn."
+                                        },
+                                        {
+                                            "content": "Quy mô vốn lớn hơn và công nghệ phức tạp hơn."
+                                        },
+                                        {
+                                            "content": "Luôn mang lại lợi nhuận cao hơn."
+                                        },
+                                        {
+                                            "content": "Thời gian thu hồi vốn dài hơn, độ mạo hiểm cao hơn."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Đầu tư thương mại thường liên quan đến các hoạt động mua bán, lưu thông hàng hóa, có vòng quay vốn nhanh, thời gian đầu tư và thu hồi vốn ngắn. Ngược lại, đầu tư sản xuất đòi hỏi xây dựng nhà máy, mua sắm thiết bị, có thời gian đầu tư và thu hồi vốn kéo dài, do đó độ mạo hiểm thường cao hơn."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.212+00:00"
+                            },
+                            "sortIndex": 33,
+                            "qaIndex": 34,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178535
+                            },
+                            "qa": {
+                                "id": 2178535,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Nguồn vốn nào sau đây được xem là nguồn vốn trong nước giữ vai trò quyết định đối với sự phát triển kinh tế - xã hội của một quốc gia?",
+                                    "options": [
+                                        {
+                                            "content": "Nguồn vốn hỗ trợ phát triển chính thức (ODA)."
+                                        },
+                                        {
+                                            "content": "Tích lũy từ nội bộ nền kinh tế (từ ngân sách, doanh nghiệp, dân cư)."
+                                        },
+                                        {
+                                            "content": "Nguồn vốn đầu tư trực tiếp nước ngoài (FDI)."
+                                        },
+                                        {
+                                            "content": "Nguồn vốn vay thương mại từ các tổ chức quốc tế."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Để chủ động phát triển kinh tế - xã hội theo các định hướng chiến lược đã đặt ra, quan điểm nhất quán là phải xem nguồn vốn trong nước (tích lũy từ chính nội bộ nền kinh tế) là yếu tố giữ vai trò quyết định. Các nguồn vốn nước ngoài là quan trọng nhưng không thể thay thế vai trò nền tảng của vốn nội địa."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.215+00:00"
+                            },
+                            "sortIndex": 34,
+                            "qaIndex": 35,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178536
+                            },
+                            "qa": {
+                                "id": 2178536,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia có hệ số ICOR là 4 và muốn đạt tốc độ tăng trưởng kinh tế 7%/năm. Theo mô hình Harrod-Domar, quốc gia này cần duy trì tỷ lệ đầu tư so với GDP là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "28%"
+                                        },
+                                        {
+                                            "content": "1.75%"
+                                        },
+                                        {
+                                            "content": "11%"
+                                        },
+                                        {
+                                            "content": "32%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>T&#x1eeb; c&#xf4;ng th&#x1ee9;c&#xa0;<script type=\"math/tex\">g = s/ICOR</script>, ta c&#xf3; th&#x1ec3; t&#xec;m t&#x1ef7; l&#x1ec7; &#x111;&#x1ea7;u t&#x1b0;/GDP (ch&#xed;nh l&#xe0; t&#x1ef7; l&#x1ec7; ti&#x1ebf;t ki&#x1ec7;m s).&#xa0;</p><p>B&#x1b0;&#x1edb;c 1: S&#x1eaf;p x&#x1ebf;p l&#x1ea1;i c&#xf4;ng th&#x1ee9;c.&#xa0;<script type=\"math/tex\">s = g \\cdot ICOR</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: Thay s&#x1ed1; v&#xe0;o. g = 7% = 0.07 ICOR = 4&#xa0;<script type=\"math/tex\">s = 0.07 \\cdot 4 = 0.28</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: Chuy&#x1ec3;n &#x111;&#x1ed5;i sang ph&#x1ea7;n tr&#x103;m. s = 28%.</p>"
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T07:46:21.842+00:00"
+                            },
+                            "sortIndex": 35,
+                            "qaIndex": 36,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178537
+                            },
+                            "qa": {
+                                "id": 2178537,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Biện pháp nào sau đây thuộc về bước \"nhận diện rủi ro\" trong quản lý rủi ro đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Mua bảo hiểm cho dự án."
+                                        },
+                                        {
+                                            "content": "Lập quỹ dự phòng tài chính."
+                                        },
+                                        {
+                                            "content": "Phân tích các yếu tố có thể gây tổn thất cho dự án như biến động giá cả, thay đổi chính sách, thiên tai."
+                                        },
+                                        {
+                                            "content": "Đa dạng hóa danh mục đầu tư."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Quản lý rủi ro bao gồm các bước: nhận diện, đánh giá và xây dựng biện pháp phòng chống. Nhận diện rủi ro là bước đầu tiên, bao gồm việc xác định và liệt kê tất cả các nguyên nhân, yếu tố có thể gây ra rủi ro và tổn thất cho dự án. Mua bảo hiểm, lập quỹ dự phòng, đa dạng hóa là các biện pháp phòng chống rủi ro."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.219+00:00"
+                            },
+                            "sortIndex": 36,
+                            "qaIndex": 37,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178538
+                            },
+                            "qa": {
+                                "id": 2178538,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Nội dung nào sau đây KHÔNG thuộc về vốn đầu tư phát triển trên phạm vi nền kinh tế?",
+                                    "options": [
+                                        {
+                                            "content": "Vốn chi cho việc thực hiện các chương trình mục tiêu quốc gia về y tế, giáo dục."
+                                        },
+                                        {
+                                            "content": "Vốn lưu động bổ sung để mua sắm nguyên vật liệu trong kỳ."
+                                        },
+                                        {
+                                            "content": "Vốn đầu tư xây dựng cơ bản để tạo mới tài sản cố định."
+                                        },
+                                        {
+                                            "content": "Các khoản chi tiêu dùng thường xuyên của các hộ gia đình."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Vốn đầu tư phát triển là các khoản chi nhằm làm gia tăng năng lực sản xuất và phát triển xã hội. Các khoản chi tiêu dùng thường xuyên của hộ gia đình (cho ăn, mặc, ở...) thuộc về tiêu dùng (C), không phải đầu tư (I)."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.220+00:00"
+                            },
+                            "sortIndex": 37,
+                            "qaIndex": 38,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178539
+                            },
+                            "qa": {
+                                "id": 2178539,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Sự khác biệt trong quan điểm khuyến khích đầu tư giữa lý thuyết gia tốc và lý thuyết quỹ nội bộ là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Cả hai lý thuyết đều cho rằng giảm thuế lợi tức doanh nghiệp là biện pháp hiệu quả nhất."
+                                        },
+                                        {
+                                            "content": "Lý thuyết gia tốc ủng hộ chính sách tài khóa mở rộng để tăng cầu, trong khi lý thuyết quỹ nội bộ cho rằng giảm thuế lợi tức doanh nghiệp sẽ hiệu quả hơn."
+                                        },
+                                        {
+                                            "content": "Lý thuyết gia tốc cho rằng chính sách tiền tệ mở rộng (giảm lãi suất) là hiệu quả, còn lý thuyết quỹ nội bộ ủng hộ chính sách tài khóa."
+                                        },
+                                        {
+                                            "content": "Cả hai lý thuyết đều không tin vào hiệu quả của các chính sách can thiệp từ chính phủ."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Theo lý thuyết gia tốc, đầu tư tăng khi sản lượng tăng, do đó các chính sách làm tăng tổng cầu (như tăng chi tiêu chính phủ) sẽ kích thích đầu tư. Ngược lại, lý thuyết quỹ nội bộ cho rằng đầu tư phụ thuộc vào lợi nhuận, do đó việc giảm thuế lợi tức doanh nghiệp sẽ làm tăng quỹ nội bộ và trực tiếp khuyến khích đầu tư."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.222+00:00"
+                            },
+                            "sortIndex": 38,
+                            "qaIndex": 39,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70081,
+                                "qaId": 2178540
+                            },
+                            "qa": {
+                                "id": 2178540,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Hoạt động \"đầu tư bổ sung hàng tồn trữ\" trong doanh nghiệp sản xuất bao gồm việc chi tiền để làm gì?",
+                                    "options": [
+                                        {
+                                            "content": "Mua một bằng sáng chế công nghệ mới."
+                                        },
+                                        {
+                                            "content": "Trả lương cho bộ phận quản lý."
+                                        },
+                                        {
+                                            "content": "Mua thêm nguyên nhiên vật liệu, bán thành phẩm để dự trữ cho quá trình sản xuất."
+                                        },
+                                        {
+                                            "content": "Xây một nhà kho mới để chứa hàng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Hàng tồn trữ trong doanh nghiệp sản xuất là toàn bộ nguyên nhiên vật liệu, bán thành phẩm và sản phẩm hoàn thành được tồn trữ. Đầu tư bổ sung hàng tồn trữ chính là việc bỏ vốn ra để làm tăng lượng dự trữ này, đảm bảo cho sản xuất diễn ra liên tục. Xây nhà kho là đầu tư xây dựng cơ bản."
+                                },
+                                "createTime": "2025-07-04T04:27:40.120+00:00",
+                                "updateTime": "2025-07-04T04:27:40.224+00:00"
+                            },
+                            "sortIndex": 39,
+                            "qaIndex": 40,
+                            "score": 1.00,
+                            "refQAIds": []
+                        }
+                    ]
+                }
+            ]
+        },
+        "testTemplate": {
+            "clazz": "TestTemplate$HibernateProxy$fSYDxadZ",
+            "id": 29257,
+            "createTime": "2025-07-04T04:27:10.063+00:00",
+            "updateTime": "2025-10-16T08:26:04.314+00:00",
+            "attemptCount": 0,
+            "meta": {
+                "name": "Trắc nghiệm ôn tập kiến thức chương 2 - Kinh tế đầu tư NEU",
+                "slug": "trac-nghiem-on-tap-kien-thuc-chuong-2-kinh-te-da",
+                "description": "Thử sức với 40 câu hỏi trắc nghiệm nâng cao chương 2 Kinh tế Đầu tư NEU. Bộ đề bao gồm nhiều dạng bài tập tính toán (ICOR, số nhân, Harrod-Domar), câu hỏi tình huống giả định và lý thuyết sâu. Mỗi câu hỏi đều có giải thích đáp án chi tiết giúp bạn tự kiểm tra và củng cố kiến thức hiệu quả cho kỳ thi.",
+                "timeInSecond": 3600,
+                "totalQAVariants": [
+                    40
+                ],
+                "totalQA": 80,
+                "totalVariant": 2,
+                "userLabels": [
+                    "trắc nghiệm kinh tế đầu tư",
+                    " câu hỏi ôn tập kinh tế đầu tư",
+                    " bài tập kinh tế đầu tư có lời giải",
+                    " kinh tế đầu tư neu",
+                    " trắc nghiệm chương 2 kinh tế đầu tư",
+                    " câu hỏi ICOR",
+                    " bài tập số nhân đầu tư",
+                    " đề thi kinh tế đầu tư",
+                    " ôn thi kinh tế đầu tư",
+                    " câu hỏi tình huống kinh tế đầu tư",
+                    " kinh tế đầu tư đại học kinh tế quốc dân",
+                    " trắc nghiệm harrod-domar",
+                    " câu hỏi lý thuyết gia tốc"
+                ],
+                "unlockPoint": 80
+            },
+            "variantType": "FIXED",
+            "thumbnailPath": "/api/public/file/course/100/427ad446fb9a588c458c0659f996aece.png",
+            "labels": [
+                {
+                    "id": 30,
+                    "slug": "grade_neu",
+                    "title": "Đại học Kinh tế Quốc dân NEU"
+                },
+                {
+                    "id": 260,
+                    "slug": "subject_kinh-te-dau-tu",
+                    "title": "Kinh tế đầu tư"
+                }
+            ],
+            "labelIds": [
+                30,
+                260
+            ],
+            "viewCount": 152,
+            "attemptCount7Day": 0,
+            "conquestCount": 2,
+            "verified": true,
+            "explained": true,
+            "evaluateType": "SCORE",
+            "variants": [
+                {
+                    "clazz": "TestVariant$HibernateProxy$V8uiberP",
+                    "id": 59636,
+                    "createTime": "2025-07-04T04:27:10.123+00:00",
+                    "updateTime": "2025-10-16T08:26:04.322+00:00",
+                    "attemptCount": 0,
+                    "meta": {
+                        "name": "Đề 1",
+                        "totalScore": 40.00,
+                        "totalQA": 40,
+                        "unlockPoint": 40
+                    }
+                },
+                {
+                    "clazz": "TestVariant",
+                    "id": 59637,
+                    "createTime": "2025-07-04T04:32:57.142+00:00",
+                    "updateTime": "2025-10-16T08:26:04.322+00:00",
+                    "attemptCount": 0,
+                    "meta": {
+                        "name": "Đề 2",
+                        "totalScore": 40,
+                        "totalQA": 40,
+                        "unlockPoint": 40
+                    },
+                    "sortIndex": 1
+                }
+            ],
+            "personalizeData": {
+                "conquering": false,
+                "percentage": 0,
+                "totalQA": 0,
+                "totalCorrectQA": 0,
+                "totalIncorrectQA": 0,
+                "totalPendingQA": 0,
+                "unlockVariantIds": [
+                    59636
+                ],
+                "testAttemptResult": {
+                    "59636": {
+                        "classificationFactorScores": "",
+                        "attemptCount": 1,
+                        "scorePercent": 0,
+                        "lastAttempt": "2025-11-24T09:47:57.865+00:00",
+                        "testTemplateId": 29257,
+                        "testVariantId": 59636,
+                        "score": 0.00
+                    }
+                }
+            }
+        },
+        "score": 0.00,
+        "scorePercent": 0,
+        "startTime": "2025-11-24T09:47:57.862+00:00",
+        "submitTime": "2025-11-24T09:48:07.120+00:00",
+        "endTime": "2025-11-24T10:47:57.862+00:00",
+        "status": "FINISHED",
+        "createTime": "2025-11-24T09:47:57.865+00:00",
+        "updateTime": "2025-11-24T09:48:07.122+00:00",
+        "progress": {
+            "mapQAAnswer": {}
+        },
+        "similarTests": [
+            {
+                "clazz": "TestTemplate",
+                "id": 29036,
+                "createTime": "2025-05-23T03:09:50.283+00:00",
+                "updateTime": "2025-10-13T12:48:24.659+00:00",
+                "attemptCount": 10,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức chương 2 - Kinh tế vĩ mô FTU",
+                    "slug": "trac-nghiem-chuong-2-kinh-te-vi-mo-dh-ngoai-thuo",
+                    "description": "Làm bài trắc nghiệm chương 2 môn Kinh tế vĩ mô để ôn tập các kiến thức về GDP, GNP, CPI, các phương pháp đo lường GDP và các biến số kinh tế vĩ mô quan trọng khác. Đề thi trắc nghiệm có đáp án và giải thích chi tiết, phù hợp với sinh viên ĐH Ngoại Thương (FTU).",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "Trắc nghiệm kinh tế vĩ mô",
+                        " Kinh tế vĩ mô",
+                        " Chương 2",
+                        " GDP",
+                        " GNP",
+                        " CPI",
+                        " ĐH Ngoại Thương",
+                        " FTU",
+                        " đề thi trắc nghiệm",
+                        " ôn tập kinh tế vĩ mô",
+                        " bài tập kinh tế vĩ mô"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/75/5de73cd36638bdb6c861d517144fe75b.png",
+                "labels": [],
+                "labelIds": [
+                    43,
+                    158
+                ],
+                "viewCount": 211,
+                "attemptCount7Day": 5,
+                "conquestCount": 5,
+                "verified": true,
+                "explained": false,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29279,
+                "createTime": "2025-07-10T08:33:15.844+00:00",
+                "updateTime": "2025-11-13T03:57:50.952+00:00",
+                "attemptCount": 86,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức chương 2 - Kinh tế vi mô UEB",
+                    "slug": "trac-nghiem-on-tap-kien-thuc-chuong-2-kinh-te-vi",
+                    "description": "<p>Thực hành trắc nghiệm ôn tập Chương 2 “Thị trường: Cầu, Cung và Giá cả” để nắm vững khái niệm thị trường, phân loại thị trường, bản chất và quy luật cầu – cung, cân bằng thị trường, cũng như các yếu tố làm dịch chuyển đường cầu và đường cung. Phù hợp cho sinh viên kinh tế vi mô và người tự học.&nbsp;</p>",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "trắc nghiệm ôn tập",
+                        " chương 2",
+                        " thị trường",
+                        " cầu",
+                        " cung",
+                        " giá cả",
+                        " cân bằng thị trường",
+                        " dịch chuyển cầu cung",
+                        " kinh tế vi mô"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/102/bf3a11d6c622a99a036b7383143658a3.png",
+                "labels": [],
+                "labelIds": [
+                    42,
+                    163
+                ],
+                "viewCount": 438,
+                "attemptCount7Day": 5,
+                "conquestCount": 35,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29030,
+                "createTime": "2025-05-22T07:42:38.096+00:00",
+                "updateTime": "2025-10-16T09:01:41.069+00:00",
+                "attemptCount": 1,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức chương 2 - Giáo trình Thuế FTU",
+                    "slug": "trac-nghiem-on-tap-kien-thuc-chuong-2-giao-trinh",
+                    "description": "Đề thi trắc nghiệm online tổng hợp các câu hỏi trọng tâm về khái niệm, bản chất, phân loại thuế, các yếu tố cấu thành và vai trò của thuế trong nền kinh tế. Giúp sinh viên ôn luyện hiệu quả, nắm chắc kiến thức và chuẩn bị tốt cho kỳ thi môn thuế.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 40,
+                    "totalVariant": 1,
+                    "userLabels": [
+                        "trắc nghiệm thuế",
+                        " ôn tập thuế",
+                        " đề thi thuế",
+                        " trắc nghiệm chương 2",
+                        " thuế gián thu",
+                        " thuế trực thu",
+                        " kiến thức thuế",
+                        " vai trò thuế",
+                        " nguyên tắc thuế khóa"
+                    ],
+                    "unlockPoint": 40
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/74/45de121592d920373e3bd32784eb2a45.png",
+                "labels": [],
+                "labelIds": [
+                    158,
+                    358
+                ],
+                "viewCount": 45,
+                "attemptCount7Day": 1,
+                "conquestCount": 0,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 28969,
+                "createTime": "2025-05-13T07:19:35.601+00:00",
+                "updateTime": "2025-06-16T03:17:09.334+00:00",
+                "attemptCount": 75,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 2 - Kinh tế chính trị Mác - Lênin",
+                    "slug": "trac-nghiem-on-tap-chuong-2-kinh-te-chinh-tri-ma",
+                    "description": "Ôn luyện kiến thức cơ bản Chương 2 Kinh tế chính trị Mác – Lênin: lý luận giá trị lao động, hai mặt của lao động, giá trị và giá trị sử dụng của hàng hóa, hình thái và chức năng của tiền tệ, cơ chế thị trường và vai trò các chủ thể tham gia. 20 câu hỏi trắc nghiệm với giải thích chi tiết giúp bạn nắm vững tư tưởng Mác – Lênin và vận dụng vào thực tiễn kinh tế thị trường hiện đại:contentReference[oaicite:0]{index=0}",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "kinh tế chính trị Mác Lênin",
+                        " lý luận giá trị lao động",
+                        " hàng hóa tiền tệ",
+                        " quy luật thị trường",
+                        " trắc nghiệm trực tuyến",
+                        " ôn tập chương 2"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/66/64da0635438ba186056f06bc13bbf930.png",
+                "labels": [],
+                "labelIds": [
+                    40
+                ],
+                "viewCount": 446,
+                "attemptCount7Day": 5,
+                "conquestCount": 8,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29260,
+                "createTime": "2025-07-04T06:57:43.361+00:00",
+                "updateTime": "2025-07-24T02:37:54.617+00:00",
+                "attemptCount": 12,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 2 - Marketing căn bản (NEU)",
+                    "slug": "trac-nghiem-on-tap-chuong-2",
+                    "description": "Đề thi trắc nghiệm online Chương 2 Marketing Căn bản NEU giúp bạn ôn tập kiến thức về phát hiện vấn đề, lập kế hoạch, thu thập, phân tích và báo cáo kết quả nghiên cứu marketing một cách hiệu quả và dễ nhớ.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "trắc nghiệm online",
+                        " ôn tập chương 2",
+                        " nghiên cứu marketing",
+                        " marketing căn bản NEU",
+                        " đề thi trắc nghiệm"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/101/634ce7084cfc26beeef24fbb30291680.png",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    60
+                ],
+                "viewCount": 199,
+                "attemptCount7Day": 1,
+                "conquestCount": 1,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            }
+        ],
+        "relateCourseList": [
+            {
+                "id": 100,
+                "meta": {
+                    "name": "Kinh tế đầu tư - Giáo trình Đại học Kinh tế Quốc dân NEU",
+                    "slug": "kinh-te-dau-tu-giao-trinh-dai-hoc-kinh-te-quoc-dan-neu",
+                    "description": "<p>N&#x1eaf;m v&#x1eef;ng to&#xe0;n b&#x1ed9; ki&#x1ebf;n th&#x1ee9;c v&#x1ec1; kinh t&#x1ebf; &#x111;&#x1ea7;u t&#x1b0; t&#x1eeb; c&#x1a1; b&#x1ea3;n &#x111;&#x1ebf;n chuy&#xea;n s&#xe2;u v&#x1edb;i kh&#xf3;a h&#x1ecd;c online &#x111;&#x1b0;&#x1ee3;c x&#xe2;y d&#x1ef1;ng b&#xe1;m s&#xe1;t theo gi&#xe1;o tr&#xec;nh chu&#x1ea9;n c&#x1ee7;a &#x110;&#x1ea1;i h&#x1ecd;c Kinh t&#x1ebf; Qu&#x1ed1;c d&#xe2;n. Kh&#xf3;a h&#x1ecd;c s&#x1ebd; trang b&#x1ecb; cho b&#x1ea1;n h&#x1ec7; th&#x1ed1;ng ki&#x1ebf;n th&#x1ee9;c to&#xe0;n di&#x1ec7;n, bao g&#x1ed3;m: nh&#x1eef;ng v&#x1ea5;n &#x111;&#x1ec1; l&#xfd; lu&#x1ead;n chung v&#x1ec1; &#x111;&#x1ea7;u t&#x1b0; v&#xe0; &#x111;&#x1ea7;u t&#x1b0; ph&#xe1;t tri&#x1ec3;n, c&#xe1;c ngu&#x1ed3;n v&#x1ed1;n v&#xe0; c&#xe1;ch huy &#x111;&#x1ed9;ng v&#x1ed1;n, t&#x1ed5; ch&#x1ee9;c qu&#x1ea3;n l&#xfd; v&#xe0; k&#x1ebf; ho&#x1ea1;ch h&#xf3;a ho&#x1ea1;t &#x111;&#x1ed9;ng &#x111;&#x1ea7;u t&#x1b0;, ph&#x1b0;&#x1a1;ng ph&#xe1;p &#x111;&#xe1;nh gi&#xe1; hi&#x1ec7;u qu&#x1ea3;, c&#xe1;ch l&#x1ead;p v&#xe0; th&#x1ea9;m &#x111;&#x1ecb;nh d&#x1ef1; &#xe1;n &#x111;&#x1ea7;u t&#x1b0; chuy&#xea;n nghi&#x1ec7;p, c&#xe1;c v&#x1ea5;n &#x111;&#x1ec1; v&#x1ec1; &#x111;&#x1ea5;u th&#x1ea7;u v&#xe0; quan h&#x1ec7; qu&#x1ed1;c t&#x1ebf; trong &#x111;&#x1ea7;u t&#x1b0;.&#xa0;</p>",
+                    "thumbnailPath": "/api/public/file/course/100/427ad446fb9a588c458c0659f996aece.png",
+                    "keywords": [
+                        "Kinh tế đầu tư",
+                        " Đầu tư phát triển",
+                        " NEU",
+                        " Đại học Kinh tế Quốc dân",
+                        " Quản lý đầu tư",
+                        " Lập dự án đầu tư",
+                        " Thẩm định dự án",
+                        " Hiệu quả đầu tư",
+                        " Phân tích đầu tư",
+                        " Đấu thầu",
+                        " Giáo trình kinh tế đầu tư",
+                        " Khóa học đầu tư",
+                        " Đầu tư tài chính",
+                        " Đầu tư là gì"
+                    ],
+                    "totalSection": 10,
+                    "totalItem": 10,
+                    "totalTest": 10,
+                    "totalKnowledge": 9,
+                    "totalPresentation": 9,
+                    "totalQA": 770,
+                    "totalMaterial": 28
+                },
+                "publishStatus": "PUBLISHED",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    260
+                ],
+                "createTime": "2025-07-04T03:33:00.754+00:00",
+                "updateTime": "2025-11-24T04:58:26.495+00:00",
+                "attemptCount": 0,
+                "viewCount": 368,
+                "verified": false
+            }
+        ]
+    }
+}

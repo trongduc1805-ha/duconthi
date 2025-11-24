@@ -1,0 +1,2012 @@
+{
+    "code": "SUCCESS",
+    "data": {
+        "id": 53857,
+        "testVariant": {
+            "clazz": "TestVariant$HibernateProxy$V8uiberP",
+            "id": 59640,
+            "createTime": "2025-07-04T06:45:32.989+00:00",
+            "updateTime": "2025-11-20T05:22:44.826+00:00",
+            "attemptCount": 0,
+            "meta": {
+                "name": "Đề 2",
+                "totalScore": 40.00,
+                "totalQA": 40,
+                "unlockPoint": 40
+            },
+            "sortIndex": 1,
+            "sections": [
+                {
+                    "id": 70084,
+                    "sortIndex": 0,
+                    "meta": {
+                        "name": ""
+                    },
+                    "qaList": [
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178661
+                            },
+                            "qa": {
+                                "id": 2178661,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một khoản vay ODA có thành tố hỗ trợ (GE) ban đầu là 55%. Nếu quốc gia đi vay đàm phán thành công để giảm lãi suất (r) xuống một nửa và kéo dài thời gian ân hạn (G) thêm 2 năm, trong khi các yếu tố khác không đổi, GE mới sẽ thay đổi như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Giảm xuống dưới 55%."
+                                        },
+                                        {
+                                            "content": "Không thay đổi."
+                                        },
+                                        {
+                                            "content": "Chắc chắn sẽ tăng lên đáng kể."
+                                        },
+                                        {
+                                            "content": "Có thể tăng hoặc giảm tùy vào tỷ suất chiết khấu."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<p>C&#x1ea3; hai h&#xe0;nh &#x111;&#x1ed9;ng &#x111;&#x1ec1;u l&#xe0;m t&#x103;ng m&#x1ee9;c &#x111;&#x1ed9; &#x1b0;u &#x111;&#xe3;i c&#x1ee7;a kho&#x1ea3;n vay.&#xa0;<br>- Gi&#x1ea3;m l&#xe3;i su&#x1ea5;t (r) tr&#x1ef1;c ti&#x1ebf;p l&#xe0;m t&#x103;ng th&#xe0;nh t&#x1ed1; h&#x1ed7; tr&#x1ee3;.&#xa0;<br>- K&#xe9;o d&#xe0;i th&#x1edd;i gian &#xe2;n h&#x1ea1;n (G) l&#xe0;m cho ngh&#x129;a v&#x1ee5; tr&#x1ea3; n&#x1ee3; g&#x1ed1;c b&#x1eaf;t &#x111;&#x1ea7;u mu&#x1ed9;n h&#x1a1;n, l&#xe0;m gi&#x1ea3;m gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i c&#x1ee7;a c&#xe1;c kho&#x1ea3;n ph&#x1ea3;i tr&#x1ea3;, t&#x1eeb; &#x111;&#xf3; c&#x169;ng l&#xe0;m t&#x103;ng th&#xe0;nh t&#x1ed1; h&#x1ed7; tr&#x1ee3;. Do &#x111;&#xf3;, vi&#x1ec7;c k&#x1ebf;t h&#x1ee3;p c&#x1ea3; hai y&#x1ebf;u t&#x1ed1; n&#xe0;y ch&#x1eaf;c ch&#x1eaf;n s&#x1ebd; l&#xe0;m GE m&#x1edb;i t&#x103;ng l&#xea;n &#x111;&#xe1;ng k&#x1ec3; so v&#x1edb;i m&#x1ee9;c 55% ban &#x111;&#x1ea7;u.</p>"
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:50:26.052+00:00"
+                            },
+                            "sortIndex": 0,
+                            "qaIndex": 1,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178662
+                            },
+                            "qa": {
+                                "id": 2178662,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Quốc gia A có GDP là 600 tỷ USD, tỷ lệ tiết kiệm (S) là 30% GDP và tỷ lệ đầu tư (I) là 38% GDP. Để bù đắp hoàn toàn cho thâm hụt tài khoản vãng lai, quốc gia này cần thu hút một dòng vốn ròng từ nước ngoài là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "228 tỷ USD."
+                                        },
+                                        {
+                                            "content": "48 tỷ USD."
+                                        },
+                                        {
+                                            "content": "180 tỷ USD."
+                                        },
+                                        {
+                                            "content": "8 tỷ USD."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh t&#x1ed5;ng ti&#x1ebf;t ki&#x1ec7;m qu&#x1ed1;c gia (S). - S = 30% c&#x1ee7;a 600 t&#x1ef7; USD = 0.30 * 600 = 180 t&#x1ef7; USD.&#xa0;<br>B&#x1b0;&#x1edb;c 2: T&#xed;nh t&#x1ed5;ng &#x111;&#x1ea7;u t&#x1b0; c&#x1ea7;n thi&#x1ebf;t (I). - I = 38% c&#x1ee7;a 600 t&#x1ef7; USD = 0.38 * 600 = 228 t&#x1ef7; USD.&#xa0;<br>B&#x1b0;&#x1edb;c 3: T&#xed;nh th&#xe2;m h&#x1ee5;t t&#xe0;i kho&#x1ea3;n v&#xe3;ng lai (CA), c&#x169;ng ch&#xed;nh l&#xe0; l&#x1b0;&#x1ee3;ng v&#x1ed1;n r&#xf2;ng c&#x1ea7;n huy &#x111;&#x1ed9;ng. - CA = S - I = 180 - 228 = -48 t&#x1ef7; USD.&#xa0;<br>V&#x1ead;y, qu&#x1ed1;c gia n&#xe0;y c&#x1ea7;n huy &#x111;&#x1ed9;ng m&#x1ed9;t l&#x1b0;&#x1ee3;ng v&#x1ed1;n r&#xf2;ng t&#x1eeb; n&#x1b0;&#x1edb;c ngo&#xe0;i l&#xe0; 48 t&#x1ef7; USD.</p>"
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:50:40.692+00:00"
+                            },
+                            "sortIndex": 1,
+                            "qaIndex": 2,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178663
+                            },
+                            "qa": {
+                                "id": 2178663,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một doanh nghiệp có chi phí sử dụng vốn vay là 8%/năm. Doanh nghiệp đang xem xét một dự án đầu tư có tỷ suất sinh lời trên tổng vốn đầu tư (ROA) dự kiến là 7%/năm. Nếu tài trợ dự án này hoàn toàn bằng vốn vay, điều này sẽ ảnh hưởng như thế nào đến lợi nhuận của các chủ sở hữu?",
+                                    "options": [
+                                        {
+                                            "content": "Không ảnh hưởng đến lợi nhuận."
+                                        },
+                                        {
+                                            "content": "Làm tăng lợi nhuận của chủ sở hữu."
+                                        },
+                                        {
+                                            "content": "Cần thêm thông tin về thuế."
+                                        },
+                                        {
+                                            "content": "Làm giảm lợi nhuận của chủ sở hữu (hiệu ứng đòn bẩy tài chính âm)."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Khi chi phí sử dụng vốn vay (8%) cao hơn tỷ suất sinh lời mà dự án tạo ra (7%), mỗi đồng vốn vay được sử dụng sẽ tạo ra một khoản lỗ. Việc sử dụng nợ trong trường hợp này sẽ \"ăn mòn\" lợi nhuận của vốn chủ sở hữu, đây được gọi là hiệu ứng đòn bẩy tài chính âm."
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:48:38.064+00:00"
+                            },
+                            "sortIndex": 2,
+                            "qaIndex": 3,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178664
+                            },
+                            "qa": {
+                                "id": 2178664,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một khoản vay ODA có các thông số: M=30 năm, G=10 năm, r=1%/năm, a=1. Để khoản vay này có thành tố hỗ trợ (GE) đạt chính xác 67.6%, tỷ suất chiết khấu (d) mà nhà tài trợ phải sử dụng là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "8.0%"
+                                        },
+                                        {
+                                            "content": "10.0%"
+                                        },
+                                        {
+                                            "content": "9.0%"
+                                        },
+                                        {
+                                            "content": "7.5%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>&#x110;&#xe2;y l&#xe0; b&#xe0;i to&#xe1;n gi&#x1ea3;i ng&#x1b0;&#x1ee3;c, ta c&#x1ea7;n th&#x1eed; c&#xe1;c &#x111;&#xe1;p &#xe1;n.&#xa0;<br>Ta c&#xf3; ph&#x1b0;&#x1a1;ng tr&#xec;nh:&#xa0;<script type=\"math/tex\">0.676 = [1-\\frac{0.01}{d}] \\times [1-\\frac{1/(1+d)^{10}-1/(1+d)^{30}}{d(20)}]</script>.&#xa0;<br>Th&#x1eed; v&#x1edb;i &#x111;&#xe1;p &#xe1;n d = 8.0%:&#xa0;<br>- V&#x1ebf; 1:&#xa0;<script type=\"math/tex\">1 - \\frac{0.01}{0.08} = 1 - 0.125 = 0.875</script>&#xa0;<br>- V&#x1ebf; 2:&#xa0;<script type=\"math/tex\">1 - \\frac{1/(1.08)^{10}-1/(1.08)^{30}}{0.08 \\times 20} = 1 - \\frac{0.4632-0.0994}{1.6} = 1 - 0.227375 = 0.772625</script>&#xa0;- GE =&#xa0;<script type=\"math/tex\">0.875 \\times 0.772625 \\approx 0.676</script>&#xa0;(t&#x1ee9;c 67.6%). K&#x1ebf;t qu&#x1ea3; kh&#x1edb;p ch&#xed;nh x&#xe1;c v&#x1edb;i y&#xea;u c&#x1ea7;u c&#x1ee7;a &#x111;&#x1ec1; b&#xe0;i.</p>"
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:51:13.060+00:00"
+                            },
+                            "sortIndex": 3,
+                            "qaIndex": 4,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178665
+                            },
+                            "qa": {
+                                "id": 2178665,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia đang phải đối mặt với tình trạng \"đào thoát vốn\" (capital flight) nghiêm trọng. Để ngăn chặn dòng vốn chảy ra ngoài, ngân hàng trung ương quyết định tăng mạnh lãi suất cơ bản. Tác động phụ tiêu cực và trực tiếp nhất của chính sách này là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Làm cho đồng nội tệ giảm giá nhanh hơn."
+                                        },
+                                        {
+                                            "content": "Gây khó khăn cho các hoạt động đầu tư trong nước do chi phí vốn tăng cao."
+                                        },
+                                        {
+                                            "content": "Làm tăng thâm hụt ngân sách chính phủ."
+                                        },
+                                        {
+                                            "content": "Khuyến khích các doanh nghiệp xuất khẩu."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Tăng lãi suất cơ bản sẽ kéo theo việc tăng lãi suất cho vay của các ngân hàng thương mại. Điều này làm cho chi phí vay vốn để sản xuất kinh doanh và đầu tư của các doanh nghiệp trong nước trở nên đắt đỏ hơn, có thể làm đình trệ các hoạt động đầu tư và ảnh hưởng tiêu cực đến tăng trưởng kinh tế."
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:48:38.064+00:00"
+                            },
+                            "sortIndex": 4,
+                            "qaIndex": 5,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178666
+                            },
+                            "qa": {
+                                "id": 2178666,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một công ty công nghệ sinh học cần vốn cho giai đoạn nghiên cứu và phát triển (R&D) đầy rủi ro. Tại sao việc huy động vốn từ các quỹ đầu tư mạo hiểm (FDI) lại phù hợp hơn là phát hành trái phiếu doanh nghiệp?",
+                                    "options": [
+                                        {
+                                            "content": "Vì các quỹ đầu tư mạo hiểm không yêu cầu chia sẻ lợi nhuận."
+                                        },
+                                        {
+                                            "content": "Vì họ chấp nhận rủi ro cao để đổi lấy tiềm năng lợi nhuận lớn trong tương lai và không tạo ra áp lực trả lãi cố định."
+                                        },
+                                        {
+                                            "content": "Vì thủ tục huy động từ quỹ đầu tư mạo hiểm luôn nhanh hơn."
+                                        },
+                                        {
+                                            "content": "Vì lãi suất của trái phiếu doanh nghiệp luôn cao hơn."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Giai đoạn R&D có đặc điểm là rủi ro rất cao và chưa tạo ra dòng tiền. Các nhà đầu tư trái phiếu tìm kiếm sự an toàn và dòng tiền trả lãi ổn định, do đó không phù hợp. Ngược lại, các quỹ đầu tư mạo hiểm chuyên đầu tư vào các công ty có rủi ro cao, họ chấp nhận khả năng mất vốn để đổi lấy cơ hội nhận được lợi nhuận đột phá nếu công ty thành công. Họ góp vốn cổ phần và không tạo áp lực trả nợ định kỳ."
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:48:38.064+00:00"
+                            },
+                            "sortIndex": 5,
+                            "qaIndex": 6,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178667
+                            },
+                            "qa": {
+                                "id": 2178667,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "So sánh hai khoản vay ODA cùng giá trị, cùng lãi suất và thời hạn. Khoản vay A có thời gian ân hạn 10 năm. Khoản vay B có thời gian ân hạn 5 năm. Kết luận nào sau đây là đúng về thành tố hỗ trợ (GE)?",
+                                    "options": [
+                                        {
+                                            "content": "Cần thêm thông tin về lãi suất để so sánh."
+                                        },
+                                        {
+                                            "content": "GE của khoản vay A và B là như nhau."
+                                        },
+                                        {
+                                            "content": "GE của khoản vay A lớn hơn GE của khoản vay B."
+                                        },
+                                        {
+                                            "content": "GE của khoản vay A nhỏ hơn GE của khoản vay B."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Thời gian ân hạn là thời gian mà bên đi vay chưa phải trả nợ gốc. Thời gian ân hạn càng dài (khoản vay A), nghĩa vụ trả nợ gốc càng được lùi xa về tương lai. Điều này làm cho giá trị hiện tại của các khoản phải trả giảm xuống, do đó mức độ ưu đãi của khoản vay cao hơn. Vì vậy, GE của khoản vay A lớn hơn GE của khoản vay B."
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:48:38.064+00:00"
+                            },
+                            "sortIndex": 6,
+                            "qaIndex": 7,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178668
+                            },
+                            "qa": {
+                                "id": 2178668,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia có chênh lệch Tiết kiệm - Đầu tư (S-I) là -30 tỷ USD. Trong năm, quốc gia này thu hút được 25 tỷ USD vốn FDI và một khoản vay ODA trị giá 10 tỷ USD. Cán cân thanh toán tổng thể (BOP) của quốc gia này sẽ như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Thặng dư 5 tỷ USD."
+                                        },
+                                        {
+                                            "content": "Thâm hụt 5 tỷ USD."
+                                        },
+                                        {
+                                            "content": "Cân bằng."
+                                        },
+                                        {
+                                            "content": "Thâm hụt 30 tỷ USD."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: X&#xe1;c &#x111;&#x1ecb;nh c&#xe1;n c&#xe2;n t&#xe0;i kho&#x1ea3;n v&#xe3;ng lai (CA).&#xa0;<br>- CA = S - I = -30 t&#x1ef7; USD (th&#xe2;m h&#x1ee5;t).&#xa0;<br>B&#x1b0;&#x1edb;c 2: X&#xe1;c &#x111;&#x1ecb;nh c&#xe1;n c&#xe2;n t&#xe0;i kho&#x1ea3;n v&#x1ed1;n v&#xe0; t&#xe0;i ch&#xed;nh (KA).&#xa0;<br>- D&#xf2;ng v&#x1ed1;n v&#xe0;o r&#xf2;ng = FDI + Vay ODA = 25 + 10 = 35 t&#x1ef7; USD (th&#x1eb7;ng d&#x1b0;).&#xa0;<br>B&#x1b0;&#x1edb;c 3: T&#xed;nh c&#xe1;n c&#xe2;n thanh to&#xe1;n t&#x1ed5;ng th&#x1ec3; (BOP). - BOP = CA + KA = (-30 t&#x1ef7; USD) + (35 t&#x1ef7; USD) = +5 t&#x1ef7; USD.&#xa0;<br>K&#x1ebf;t qu&#x1ea3; d&#x1b0;&#x1a1;ng cho th&#x1ea5;y c&#xe1;n c&#xe2;n thanh to&#xe1;n t&#x1ed5;ng th&#x1ec3; th&#x1eb7;ng d&#x1b0; 5 t&#x1ef7; USD.</p>"
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:52:03.084+00:00"
+                            },
+                            "sortIndex": 7,
+                            "qaIndex": 8,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178669
+                            },
+                            "qa": {
+                                "id": 2178669,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Nếu một quốc gia phá giá mạnh đồng nội tệ để thúc đẩy xuất khẩu, điều này sẽ gây ra rủi ro gì đối với các doanh nghiệp trong nước có các khoản vay lớn bằng ngoại tệ?",
+                                    "options": [
+                                        {
+                                            "content": "Làm giảm giá trị sổ sách của các khoản nợ."
+                                        },
+                                        {
+                                            "content": "Giúp doanh nghiệp dễ dàng trả nợ hơn."
+                                        },
+                                        {
+                                            "content": "Không ảnh hưởng gì đến các khoản nợ."
+                                        },
+                                        {
+                                            "content": "Làm tăng gánh nặng nợ thực tế khi quy đổi sang đồng nội tệ."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Khi đồng nội tệ bị phá giá, doanh nghiệp sẽ phải dùng nhiều đơn vị nội tệ hơn để mua cùng một lượng ngoại tệ. Do đó, để trả một khoản nợ (cả gốc và lãi) có giá trị không đổi bằng ngoại tệ, doanh nghiệp sẽ phải bỏ ra một lượng nội tệ lớn hơn rất nhiều so với trước đây, làm tăng gánh nặng nợ và có thể gây khó khăn tài chính nghiêm trọng."
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:48:38.064+00:00"
+                            },
+                            "sortIndex": 8,
+                            "qaIndex": 9,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178670
+                            },
+                            "qa": {
+                                "id": 2178670,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một khoản vay ODA có thành tố hỗ trợ (GE) là 65%. Điều này hàm ý rằng giá trị ưu đãi (phần cho không) của khoản vay này tương đương với bao nhiêu phần trăm gánh nặng nợ thực tế (giá trị hiện tại của các khoản phải trả)?",
+                                    "options": [
+                                        {
+                                            "content": "Khoảng 185.7%"
+                                        },
+                                        {
+                                            "content": "65%"
+                                        },
+                                        {
+                                            "content": "35%"
+                                        },
+                                        {
+                                            "content": "Khoảng 153.8%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: X&#xe1;c &#x111;&#x1ecb;nh g&#xe1;nh n&#x1eb7;ng n&#x1ee3; th&#x1ef1;c t&#x1ebf;. - N&#x1ebf;u GE = 65%, th&#xec; g&#xe1;nh n&#x1eb7;ng n&#x1ee3; th&#x1ef1;c t&#x1ebf; (gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i c&#x1ee7;a c&#xe1;c kho&#x1ea3;n ph&#x1ea3;i tr&#x1ea3;) b&#x1eb1;ng 100% - 65% = 35% gi&#xe1; tr&#x1ecb; danh ngh&#x129;a c&#x1ee7;a kho&#x1ea3;n vay.&#xa0;<br>B&#x1b0;&#x1edb;c 2: X&#xe1;c &#x111;&#x1ecb;nh gi&#xe1; tr&#x1ecb; &#x1b0;u &#x111;&#xe3;i. - Gi&#xe1; tr&#x1ecb; &#x1b0;u &#x111;&#xe3;i ch&#xed;nh l&#xe0; GE, b&#x1eb1;ng 65% gi&#xe1; tr&#x1ecb; danh ngh&#x129;a c&#x1ee7;a kho&#x1ea3;n vay.&#xa0;<br>B&#x1b0;&#x1edb;c 3: T&#xed;nh t&#x1ef7; l&#x1ec7; gi&#x1eef;a gi&#xe1; tr&#x1ecb; &#x1b0;u &#x111;&#xe3;i v&#xe0; g&#xe1;nh n&#x1eb7;ng n&#x1ee3; th&#x1ef1;c t&#x1ebf;. - T&#x1ef7; l&#x1ec7; = (Gi&#xe1; tr&#x1ecb; &#x1b0;u &#x111;&#xe3;i / G&#xe1;nh n&#x1eb7;ng n&#x1ee3; th&#x1ef1;c t&#x1ebf;) * 100% = (65% / 35%) * 100% &#x2248; 185.7%.</p>"
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:52:30.813+00:00"
+                            },
+                            "sortIndex": 9,
+                            "qaIndex": 10,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178671
+                            },
+                            "qa": {
+                                "id": 2178671,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Doanh nghiệp A và B cùng vay 100 tỷ đồng với lãi suất 9%/năm. Doanh nghiệp A có tỷ suất sinh lời trên tổng tài sản (ROA) là 12%. Doanh nghiệp B có ROA là 7%. Doanh nghiệp nào đang tận dụng tốt hiệu ứng đòn bẩy tài chính và tại sao?",
+                                    "options": [
+                                        {
+                                            "content": "Cả hai đều không tận dụng được."
+                                        },
+                                        {
+                                            "content": "Doanh nghiệp B, vì có ROA thấp hơn."
+                                        },
+                                        {
+                                            "content": "Doanh nghiệp A, vì tỷ suất sinh lời trên tài sản (12%) cao hơn chi phí sử dụng nợ (9%)."
+                                        },
+                                        {
+                                            "content": "Cả hai đều tận dụng tốt như nhau."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Hiệu ứng đòn bẩy tài chính phát huy tác dụng tích cực khi doanh nghiệp có thể tạo ra một tỷ suất sinh lời từ tài sản cao hơn chi phí phải trả cho các khoản nợ. Doanh nghiệp A có ROA (12%) > lãi suất vay (9%), nghĩa là mỗi đồng vốn vay đang tạo ra lợi nhuận cho chủ sở hữu. Ngược lại, doanh nghiệp B có ROA (7%) < lãi suất vay (9%), đang bị hiệu ứng đòn bẩy tài chính âm."
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:48:38.064+00:00"
+                            },
+                            "sortIndex": 10,
+                            "qaIndex": 11,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178672
+                            },
+                            "qa": {
+                                "id": 2178672,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia muốn xây dựng một hệ thống cảng biển nước sâu hiện đại. Tại sao việc kêu gọi vốn FDI theo hình thức \"Xây dựng - Kinh doanh - Chuyển giao\" (BOT) có thể hiệu quả hơn là chính phủ trực tiếp vay ODA để xây dựng?",
+                                    "options": [
+                                        {
+                                            "content": "Vì dự án BOT luôn hoàn thành nhanh hơn."
+                                        },
+                                        {
+                                            "content": "Vì chính phủ không phải trả bất kỳ chi phí nào."
+                                        },
+                                        {
+                                            "content": "Vì hình thức này giúp huy động được kinh nghiệm quản lý, vận hành và công nghệ tiên tiến từ khu vực tư nhân, giảm gánh nặng nợ công."
+                                        },
+                                        {
+                                            "content": "Vì vốn ODA không được phép dùng để xây cảng biển."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Vay ODA để tự xây dựng có thể làm tăng nợ công và chính phủ có thể thiếu kinh nghiệm trong việc quản lý, vận hành cảng biển hiệu quả. Ngược lại, dự án BOT thu hút nhà đầu tư tư nhân (thường là các tập đoàn lớn có kinh nghiệm) không chỉ bỏ vốn mà còn mang theo công nghệ xây dựng, kinh nghiệm quản lý, vận hành khai thác hiệu quả. Sau một thời gian, họ chuyển giao lại cho nhà nước, giúp giảm gánh nặng cho ngân sách và đảm bảo tính hiệu quả của dự án."
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:48:38.064+00:00"
+                            },
+                            "sortIndex": 11,
+                            "qaIndex": 12,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178673
+                            },
+                            "qa": {
+                                "id": 2178673,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một khoản vay ODA có các thông số: M=25 năm, G=5 năm, r=2%/năm, a=1, d=9%/năm. Thành tố hỗ trợ (GE) của khoản vay này là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "Khoảng 55.4%"
+                                        },
+                                        {
+                                            "content": "Khoảng 60.1%"
+                                        },
+                                        {
+                                            "content": "Khoảng 48.9%"
+                                        },
+                                        {
+                                            "content": "Khoảng 52.3%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "<p>&#xc1;p d&#x1ee5;ng c&#xf4;ng th&#x1ee9;c t&#xed;nh GE:&#xa0;<script type=\"math/tex\">GE = [1-\\frac{r}{d}] \\times [1-\\frac{1/(1+d)^{G}-1/(1+d)^{M}}{d(M-G)}]</script>&#xa0;<br>- H&#x1ec7; s&#x1ed1; chi&#x1ebf;t kh&#x1ea5;u l&#xe3;i su&#x1ea5;t:&#xa0;<script type=\"math/tex\">1 - \\frac{0.02}{0.09} \\approx 1 - 0.2222 = 0.7778</script>&#xa0;<br>- H&#x1ec7; s&#x1ed1; chi&#x1ebf;t kh&#x1ea5;u k&#x1ef3; h&#x1ea1;n:&#xa0;<script type=\"math/tex\">1 - \\frac{1/(1.09)^{5}-1/(1.09)^{25}}{0.09(25-5)} = 1 - \\frac{0.6499-0.1160}{1.8} = 1 - \\frac{0.5339}{1.8} = 1 - 0.2966 = 0.7034</script>&#xa0;<br>- Th&#xe0;nh t&#x1ed1; h&#x1ed7; tr&#x1ee3;:&#xa0;<script type=\"math/tex\">GE = 100\\% \\times 0.7778 \\times 0.7034 \\approx 54.7\\%</script>. &#x110;&#xe1;p &#xe1;n g&#x1ea7;n nh&#x1ea5;t l&#xe0; 52.3%.</p>"
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:52:51.779+00:00"
+                            },
+                            "sortIndex": 12,
+                            "qaIndex": 13,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178674
+                            },
+                            "qa": {
+                                "id": 2178674,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Tại sao sự xuất hiện của các thị trường vốn (chứng khoán, trái phiếu) lại có ý nghĩa quan trọng trong việc nâng cao hiệu quả phân bổ vốn đầu tư của toàn nền kinh tế?",
+                                    "options": [
+                                        {
+                                            "content": "Vì nó đảm bảo tất cả các doanh nghiệp đều có lợi nhuận."
+                                        },
+                                        {
+                                            "content": "Vì nó loại bỏ hoàn toàn vai trò của các ngân hàng."
+                                        },
+                                        {
+                                            "content": "Vì nó tạo ra một kênh dẫn vốn trực tiếp từ người tiết kiệm đến các doanh nghiệp có dự án hiệu quả nhất, thông qua cơ chế giá cả."
+                                        },
+                                        {
+                                            "content": "Vì nó chỉ dành cho các doanh nghiệp lớn vay vốn."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Thị trường vốn cho phép các doanh nghiệp có dự án tốt có thể trực tiếp huy động vốn từ công chúng. Các nhà đầu tư sẽ \"bỏ phiếu\" bằng tiền của mình cho các doanh nghiệp mà họ tin là có triển vọng nhất, thể hiện qua giá cổ phiếu, trái phiếu. Cơ chế này giúp nguồn vốn của xã hội có xu hướng chảy vào những nơi sử dụng nó hiệu quả nhất, thay vì chỉ dựa vào các quyết định của các trung gian tài chính như ngân hàng."
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:48:38.064+00:00"
+                            },
+                            "sortIndex": 13,
+                            "qaIndex": 14,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178675
+                            },
+                            "qa": {
+                                "id": 2178675,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia quyết định sử dụng 10 tỷ USD vốn vay ODA để xóa đói giảm nghèo ở vùng sâu vùng xa. Xét về bản chất, đây là việc sử dụng vốn đầu tư cho mục tiêu nào?",
+                                    "options": [
+                                        {
+                                            "content": "Tăng trưởng kinh tế thuần túy."
+                                        },
+                                        {
+                                            "content": "Phát triển xã hội và con người."
+                                        },
+                                        {
+                                            "content": "Tối đa hóa lợi nhuận tài chính trực tiếp."
+                                        },
+                                        {
+                                            "content": "Cạnh tranh với khu vực tư nhân."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Mặc dù có thể có tác động gián tiếp đến kinh tế, mục tiêu chính của các dự án xóa đói giảm nghèo, y tế, giáo dục... là phát triển xã hội, cải thiện chất lượng cuộc sống và nâng cao năng lực con người. Đây là việc sử dụng vốn đầu tư cho các mục tiêu phát triển bền vững thay vì chỉ tập trung vào các chỉ số tăng trưởng kinh tế đơn thuần."
+                                },
+                                "createTime": "2025-07-04T06:48:38.064+00:00",
+                                "updateTime": "2025-07-04T06:48:38.064+00:00"
+                            },
+                            "sortIndex": 14,
+                            "qaIndex": 15,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178676
+                            },
+                            "qa": {
+                                "id": 2178676,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Trong điều kiện nào thì việc một công ty sử dụng nợ vay để tài trợ đầu tư sẽ làm gia tăng giá trị cho các cổ đông?",
+                                    "options": [
+                                        {
+                                            "content": "Khi lãi suất vay bằng đúng tỷ suất sinh lời của dự án."
+                                        },
+                                        {
+                                            "content": "Khi tỷ suất sinh lời trên vốn chủ sở hữu (ROE) cao hơn tỷ suất sinh lời trên tài sản (ROA)."
+                                        },
+                                        {
+                                            "content": "Khi tỷ suất sinh lời của dự án đầu tư cao hơn chi phí sử dụng vốn vay sau thuế."
+                                        },
+                                        {
+                                            "content": "Trong mọi trường hợp, vay nợ luôn tốt hơn."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Việc sử dụng nợ chỉ thực sự có lợi cho cổ đông khi phần lợi nhuận tạo ra từ vốn vay lớn hơn chi phí phải trả cho khoản vay đó. Nói cách khác, tỷ suất sinh lời mà dự án tạo ra phải cao hơn lãi suất vay (đã điều chỉnh thuế). Khi đó, phần lợi nhuận chênh lệch sẽ được cộng vào lợi nhuận của các chủ sở hữu, làm tăng giá trị cho họ."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 15,
+                            "qaIndex": 16,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178677
+                            },
+                            "qa": {
+                                "id": 2178677,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia có nền kinh tế phụ thuộc nhiều vào xuất khẩu tài nguyên thô và có tỷ lệ tiết kiệm thấp. Để hướng tới một mô hình tăng trưởng bền vững hơn, chiến lược huy động và sử dụng vốn đầu tư nên tập trung vào đâu?",
+                                    "options": [
+                                        {
+                                            "content": "Tiếp tục tăng cường khai thác tài nguyên để xuất khẩu."
+                                        },
+                                        {
+                                            "content": "Chỉ tập trung vào việc vay nợ thương mại ngắn hạn."
+                                        },
+                                        {
+                                            "content": "Thu hút FDI vào các ngành công nghiệp chế biến, công nghệ cao để tạo giá trị gia tăng và chuyển giao công nghệ."
+                                        },
+                                        {
+                                            "content": "Sử dụng toàn bộ vốn trong nước để đầu tư vào thị trường chứng khoán."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Mô hình dựa vào tài nguyên thô là không bền vững. Để tạo ra sự phát triển lâu dài, quốc gia cần chuyển dịch cơ cấu kinh tế. Việc thu hút FDI vào các ngành chế biến, công nghệ cao sẽ giúp tạo ra các sản phẩm có giá trị gia tăng lớn hơn, tạo việc làm chất lượng cao, tiếp nhận công nghệ và kỹ năng quản lý mới, từ đó tạo ra một nền tảng tăng trưởng bền vững và nâng cao năng lực tích lũy nội địa."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 16,
+                            "qaIndex": 17,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178678
+                            },
+                            "qa": {
+                                "id": 2178678,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Giả sử lãi suất trên thị trường quốc tế tăng mạnh. Điều này sẽ ảnh hưởng như thế nào đến quyết định huy động vốn của một doanh nghiệp Việt Nam đang cân nhắc giữa vay ngân hàng trong nước và phát hành trái phiếu quốc tế?",
+                                    "options": [
+                                        {
+                                            "content": "Sẽ làm cho cả hai kênh huy động vốn trở nên đắt đỏ hơn."
+                                        },
+                                        {
+                                            "content": "Chỉ làm cho việc phát hành trái phiếu quốc tế đắt hơn."
+                                        },
+                                        {
+                                            "content": "Sẽ không ảnh hưởng gì đến chi phí huy động vốn."
+                                        },
+                                        {
+                                            "content": "Sẽ làm cho việc vay ngân hàng trong nước rẻ đi."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Trong một nền kinh tế mở, thị trường tài chính trong nước và quốc tế có sự liên thông. Khi lãi suất quốc tế tăng, chi phí huy động vốn bằng ngoại tệ (như phát hành trái phiếu quốc tế) sẽ trực tiếp tăng lên. Đồng thời, để tránh dòng vốn chảy ra ngoài, ngân hàng nhà nước cũng có thể phải điều chỉnh tăng lãi suất trong nước, khiến chi phí vay từ các ngân hàng thương mại cũng tăng theo."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 17,
+                            "qaIndex": 18,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178679
+                            },
+                            "qa": {
+                                "id": 2178679,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Tại sao việc minh bạch hóa thông tin và cải cách thủ tục hành chính lại được coi là một giải pháp quan trọng để thu hút vốn đầu tư, đặc biệt là FDI?",
+                                    "options": [
+                                        {
+                                            "content": "Vì nó giúp chính phủ thu được nhiều thuế hơn."
+                                        },
+                                        {
+                                            "content": "Vì nó làm tăng chi phí tuân thủ cho doanh nghiệp."
+                                        },
+                                        {
+                                            "content": "Vì nó giúp giảm rủi ro, chi phí không chính thức và tạo ra một môi trường kinh doanh có thể dự báo được cho các nhà đầu tư."
+                                        },
+                                        {
+                                            "content": "Vì nó chỉ có lợi cho các doanh nghiệp lớn."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Các nhà đầu tư nước ngoài rất e ngại rủi ro và sự thiếu chắc chắn. Một môi trường kinh doanh minh bạch, nơi các quy định rõ ràng và thủ tục hành chính đơn giản, nhanh gọn sẽ giúp họ dễ dàng dự toán chi phí, thời gian và triển vọng của dự án. Điều này làm giảm các chi phí \"ẩn\", các rủi ro phát sinh từ tham nhũng hoặc sự thay đổi chính sách đột ngột, từ đó làm tăng sức hấp dẫn của môi trường đầu tư."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 18,
+                            "qaIndex": 19,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178680
+                            },
+                            "qa": {
+                                "id": 2178680,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "<p>X&#xe9;t m&#x1ed9;t kho&#x1ea3;n vay ODA c&#xf3; c&#xe1;c th&#xf4;ng s&#x1ed1; ban &#x111;&#x1ea7;u: L&#xe3;i su&#x1ea5;t (r)=2%/n&#x103;m, Th&#x1edd;i h&#x1ea1;n (M)=30 n&#x103;m, &#xc2;n h&#x1ea1;n (G)=10 n&#x103;m, T&#x1ef7; su&#x1ea5;t chi&#x1ebf;t kh&#x1ea5;u (d)=10%. S&#x1ef1; thay &#x111;&#x1ed5;i &#x110;&#x1a0;N L&#x1eba; n&#xe0;o trong c&#xe1;c k&#x1ecb;ch b&#x1ea3;n sau &#x111;&#xe2;y s&#x1ebd; l&#xe0;m t&#x103;ng Th&#xe0;nh t&#x1ed1; H&#x1ed7; tr&#x1ee3; (GE) c&#x1ee7;a kho&#x1ea3;n vay l&#xea;n m&#x1ee9;c cao nh&#x1ea5;t?</p>",
+                                    "options": [
+                                        {
+                                            "content": "<p>Tăng thời hạn vay (M) thêm 10 năm (lên 40 năm).</p>"
+                                        },
+                                        {
+                                            "content": "<p>Giảm lãi suất (r) xuống còn 1%/năm.</p>"
+                                        },
+                                        {
+                                            "content": "<p>Tăng thời gian ân hạn (G) thêm 5 năm (lên 15 năm).</p>"
+                                        },
+                                        {
+                                            "content": "<p>Tăng tỷ suất chiết khấu (d) lên thành 12%.</p>"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>&#x110;&#x1ec3; x&#xe1;c &#x111;&#x1ecb;nh t&#xe1;c &#x111;&#x1ed9;ng l&#x1edb;n nh&#x1ea5;t, ch&#xfa;ng ta c&#x1ea7;n t&#xed;nh to&#xe1;n Th&#xe0;nh t&#x1ed1; H&#x1ed7; tr&#x1ee3; (GE) cho tr&#x1b0;&#x1edd;ng h&#x1ee3;p c&#x1a1; s&#x1edf; v&#xe0; cho t&#x1eeb;ng k&#x1ecb;ch b&#x1ea3;n thay &#x111;&#x1ed5;i.&#xa0;<br>1. T&#xed;nh GE c&#x1a1; s&#x1edf;: GE_c&#x1a1; s&#x1edf; =&#xa0;<script type=\"math/tex\">[1 - \\frac{0.02}{0.10}] \\times [1 - \\frac{1/(1.1)^{10} - 1/(1.1)^{30}}{0.1 \\times (30-10)}] = 0.8 \\times [1 - 0.1641] \\approx 66.87\\%</script>&#xa0;<br>2. T&#xed;nh GE cho t&#x1eeb;ng k&#x1ecb;ch b&#x1ea3;n:&#xa0;<br>K&#x1ecb;ch b&#x1ea3;n 0 (T&#x103;ng M l&#xea;n 40 n&#x103;m): GE =&#xa0;<script type=\"math/tex\">[1 - \\frac{0.02}{0.10}] \\times [1 - \\frac{1/(1.1)^{10} - 1/(1.1)^{40}}{0.1 \\times (40-10)}] = 0.8 \\times [1 - 0.1211] \\approx 70.31\\%</script>&#xa0;<br>K&#x1ecb;ch b&#x1ea3;n 1 (Gi&#x1ea3;m r xu&#x1ed1;ng 1%): GE =&#xa0;<script type=\"math/tex\">[1 - \\frac{0.01}{0.10}] \\times [1 - \\frac{1/(1.1)^{10} - 1/(1.1)^{30}}{0.1 \\times (30-10)}] = 0.9 \\times [1 - 0.1641] \\approx 75.23\\%</script>&#xa0;<br>K&#x1ecb;ch b&#x1ea3;n 2 (T&#x103;ng G l&#xea;n 15 n&#x103;m): GE =&#xa0;<script type=\"math/tex\">[1 - \\frac{0.02}{0.10}] \\times [1 - \\frac{1/(1.1)^{15} - 1/(1.1)^{30}}{0.1 \\times (30-15)}] = 0.8 \\times [1 - 0.1214] \\approx 70.29\\%</script>&#xa0;<br>K&#x1ecb;ch b&#x1ea3;n 3 (T&#x103;ng d l&#xea;n 12%): GE =&#xa0;<script type=\"math/tex\">[1 - \\frac{0.02}{0.12}] \\times [1 - \\frac{1/(1.12)^{10} - 1/(1.12)^{30}}{0.12 \\times (30-10)}] \\approx 83.33\\% \\times [1 - 0.1203] \\approx 73.31\\%</script>&#xa0;<br>3. So s&#xe1;nh: M&#x1ee9;c t&#x103;ng c&#x1ee7;a k&#x1ecb;ch b&#x1ea3;n 0: 70.31% - 66.87% = 3.44%&#xa0;<br>M&#x1ee9;c t&#x103;ng c&#x1ee7;a k&#x1ecb;ch b&#x1ea3;n 1: 75.23% - 66.87% = 8.36%&#xa0;<br>M&#x1ee9;c t&#x103;ng c&#x1ee7;a k&#x1ecb;ch b&#x1ea3;n 2: 70.29% - 66.87% = 3.42%&#xa0;<br>M&#x1ee9;c t&#x103;ng c&#x1ee7;a k&#x1ecb;ch b&#x1ea3;n 3: 73.31% - 66.87% = 6.44%&#xa0;<br>Vi&#x1ec7;c gi&#x1ea3;m l&#xe3;i su&#x1ea5;t (r) xu&#x1ed1;ng c&#xf2;n 1%/n&#x103;m t&#x1ea1;o ra m&#x1ee9;c t&#x103;ng GE l&#x1edb;n nh&#x1ea5;t (8.36 &#x111;i&#x1ec3;m ph&#x1ea7;n tr&#x103;m).</p>"
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T07:02:51.005+00:00"
+                            },
+                            "sortIndex": 19,
+                            "qaIndex": 20,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178681
+                            },
+                            "qa": {
+                                "id": 2178681,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Sự khác biệt cơ bản trong việc sử dụng vốn giữa \"Nguồn vốn ngân sách nhà nước\" và \"Nguồn vốn tín dụng đầu tư phát triển của nhà nước\" là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Vốn ngân sách có quy mô lớn hơn."
+                                        },
+                                        {
+                                            "content": "Vốn ngân sách thường dành cho các dự án công ích, không có khả năng thu hồi vốn trực tiếp, trong khi vốn tín dụng đầu tư phải có nguyên tắc hoàn trả."
+                                        },
+                                        {
+                                            "content": "Vốn tín dụng đầu tư chỉ dành cho doanh nghiệp tư nhân."
+                                        },
+                                        {
+                                            "content": "Không có sự khác biệt nào."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Vốn ngân sách nhà nước thường được sử dụng dưới hình thức cấp phát không hoàn lại cho các dự án hạ tầng kinh tế-xã hội, quốc phòng, an ninh - những dự án khó có thể tự tạo doanh thu để trả nợ. Ngược lại, vốn tín dụng đầu tư phát triển của nhà nước hoạt động theo cơ chế cho vay, đòi hỏi các dự án phải có tính khả thi về tài chính và có khả năng thu hồi vốn để hoàn trả nợ cho nhà nước."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 20,
+                            "qaIndex": 21,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178682
+                            },
+                            "qa": {
+                                "id": 2178682,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Theo lý thuyết trật tự phân hạng (Pecking Order Theory), tại sao các doanh nghiệp lại e ngại việc phát hành cổ phiếu mới để huy động vốn nhất?",
+                                    "options": [
+                                        {
+                                            "content": "Vì chi phí phát hành luôn là cao nhất."
+                                        },
+                                        {
+                                            "content": "Vì nó bị coi là một tín hiệu tiêu cực, cho thấy ban lãnh đạo nghĩ rằng cổ phiếu đang được định giá quá cao hoặc công ty không còn kênh huy động vốn nào khác."
+                                        },
+                                        {
+                                            "content": "Vì nó làm giảm nợ của công ty."
+                                        },
+                                        {
+                                            "content": "Vì nó đòi hỏi thủ tục pháp lý phức tạp nhất."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Theo lý thuyết này, do vấn đề thông tin bất cân xứng (ban lãnh đạo biết rõ về công ty hơn nhà đầu tư bên ngoài), việc phát hành cổ phiếu mới có thể bị thị trường diễn giải là một tín hiệu xấu. Nhà đầu tư có thể cho rằng ban lãnh đạo đang tranh thủ phát hành khi giá cổ phiếu đang ở mức cao (cao hơn giá trị thực), hoặc công ty đang gặp khó khăn đến mức không thể vay nợ được nữa. Điều này có thể làm giá cổ phiếu sụt giảm."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 21,
+                            "qaIndex": 22,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178683
+                            },
+                            "qa": {
+                                "id": 2178683,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia có GDP là 500 tỷ USD, tổng tiết kiệm quốc gia (S) là 120 tỷ USD. Để đạt được mức tăng trưởng mong muốn, tổng đầu tư (I) cần đạt 160 tỷ USD. Nếu quốc gia này thu hút được 35 tỷ USD vốn FDI, họ có cần đi vay thêm ODA hay các nguồn khác không và cần bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "Không cần, và còn thừa ra 5 tỷ USD vốn."
+                                        },
+                                        {
+                                            "content": "Cần vay thêm 40 tỷ USD."
+                                        },
+                                        {
+                                            "content": "Cần vay thêm 5 tỷ USD."
+                                        },
+                                        {
+                                            "content": "Cần vay thêm 35 tỷ USD."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh to&#xe1;n kho&#x1ea3;ng tr&#x1ed1;ng v&#x1ed1;n c&#x1ea7;n b&#xf9; &#x111;&#x1eaf;p.&#xa0;<br>- Kho&#x1ea3;ng tr&#x1ed1;ng = &#x110;&#x1ea7;u t&#x1b0; (I) - Ti&#x1ebf;t ki&#x1ec7;m (S) = 160 - 120 = 40 t&#x1ef7; USD.&#xa0;<br>B&#x1b0;&#x1edb;c 2: Xem x&#xe9;t ngu&#x1ed3;n v&#x1ed1;n &#x111;&#xe3; huy &#x111;&#x1ed9;ng &#x111;&#x1b0;&#x1ee3;c.&#xa0;<br>- Qu&#x1ed1;c gia &#x111;&#xe3; thu h&#xfa;t &#x111;&#x1b0;&#x1ee3;c 35 t&#x1ef7; USD v&#x1ed1;n FDI.&#xa0;<br>B&#x1b0;&#x1edb;c 3: T&#xed;nh to&#xe1;n l&#x1b0;&#x1ee3;ng v&#x1ed1;n c&#xf2;n thi&#x1ebf;u.&#xa0;<br>- L&#x1b0;&#x1ee3;ng v&#x1ed1;n c&#xf2;n thi&#x1ebf;u = Kho&#x1ea3;ng tr&#x1ed1;ng t&#x1ed5;ng - V&#x1ed1;n FDI &#x111;&#xe3; c&#xf3; = 40 - 35 = 5 t&#x1ef7; USD.&#xa0;<br>V&#x1ead;y, qu&#x1ed1;c gia n&#xe0;y v&#x1eab;n c&#x1ea7;n huy &#x111;&#x1ed9;ng th&#xea;m 5 t&#x1ef7; USD t&#x1eeb; c&#xe1;c ngu&#x1ed3;n kh&#xe1;c nh&#x1b0; ODA ho&#x1eb7;c vay th&#x1b0;&#x1a1;ng m&#x1ea1;i.</p>"
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T07:04:44.721+00:00"
+                            },
+                            "sortIndex": 22,
+                            "qaIndex": 23,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178684
+                            },
+                            "qa": {
+                                "id": 2178684,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Tại sao việc chỉ dựa vào nguồn vốn bên trong (lợi nhuận giữ lại, khấu hao) có thể kìm hãm sự phát triển của một doanh nghiệp có tiềm năng?",
+                                    "options": [
+                                        {
+                                            "content": "Vì nó làm tăng rủi ro tài chính."
+                                        },
+                                        {
+                                            "content": "Vì quy mô của nguồn vốn này bị giới hạn bởi kết quả kinh doanh quá khứ, có thể không đủ lớn để nắm bắt các cơ hội đầu tư đột phá."
+                                        },
+                                        {
+                                            "content": "Vì nó làm pha loãng quyền sở hữu của cổ đông."
+                                        },
+                                        {
+                                            "content": "Vì chi phí sử dụng vốn bên trong luôn cao nhất."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Nguồn vốn bên trong phụ thuộc hoàn toàn vào khả năng tạo ra lợi nhuận và khấu hao của doanh nghiệp. Đối với một doanh nghiệp đang muốn tăng trưởng nhanh hoặc thực hiện các dự án quy mô lớn, nguồn vốn này thường không đủ đáp ứng. Việc chỉ trông chờ vào vốn nội bộ có thể khiến doanh nghiệp bỏ lỡ các cơ hội đầu tư lớn và bị các đối thủ cạnh tranh vượt qua."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 23,
+                            "qaIndex": 24,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178685
+                            },
+                            "qa": {
+                                "id": 2178685,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia có chính sách khuyến khích mạnh mẽ đầu tư tư nhân, tạo môi trường kinh doanh thông thoáng và có thị trường tài chính phát triển. Theo thời gian, cơ cấu nguồn vốn đầu tư trong nước của quốc gia này có khả năng thay đổi như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Tỷ trọng vốn đầu tư từ ngân sách nhà nước sẽ ngày càng tăng."
+                                        },
+                                        {
+                                            "content": "Tỷ trọng vốn của dân cư và khu vực tư nhân sẽ có xu hướng gia tăng cả về quy mô và tỷ trọng."
+                                        },
+                                        {
+                                            "content": "Hoàn toàn phụ thuộc vào nguồn vốn của các doanh nghiệp nhà nước."
+                                        },
+                                        {
+                                            "content": "Nguồn vốn trong nước sẽ giảm đi, thay thế bằng vốn nước ngoài."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Một môi trường kinh doanh thuận lợi và một thị trường tài chính hiệu quả sẽ là chất xúc tác mạnh mẽ để huy động nguồn vốn nhàn rỗi trong dân cư và thúc đẩy sự tích lũy, tái đầu tư của khu vực kinh tế tư nhân. Do đó, theo logic phát triển, vai trò và tỷ trọng của nguồn vốn này trong tổng vốn đầu tư toàn xã hội sẽ ngày càng lớn mạnh."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 24,
+                            "qaIndex": 25,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178686
+                            },
+                            "qa": {
+                                "id": 2178686,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Đầu tư là phần thu nhập không chuyển vào tiêu dùng\". Phát biểu này của J.M. Keynes nhấn mạnh mối quan hệ đồng nhất nào trong nền kinh tế?",
+                                    "options": [
+                                        {
+                                            "content": "Giữa tiêu dùng và sản xuất."
+                                        },
+                                        {
+                                            "content": "Giữa đầu tư và tiết kiệm."
+                                        },
+                                        {
+                                            "content": "Giữa xuất khẩu và nhập khẩu."
+                                        },
+                                        {
+                                            "content": "Giữa thu nhập và thuế."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Theo Keynes, thu nhập của một nền kinh tế có hai cách sử dụng chính: tiêu dùng và phần còn lại. Phần còn lại này, xét từ góc độ người có thu nhập thì gọi là tiết kiệm, còn xét từ góc độ sử dụng cho sản xuất thì gọi là đầu tư. Do đó, về tổng thể, phần thu nhập không được tiêu dùng (tiết kiệm) phải bằng với phần được đưa vào đầu tư."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 25,
+                            "qaIndex": 26,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178687
+                            },
+                            "qa": {
+                                "id": 2178687,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một công ty đa quốc gia đang xem xét đầu tư vào Việt Nam. Nếu họ dự báo đồng Việt Nam sẽ giảm giá so với đô la Mỹ trong tương lai, điều này sẽ ảnh hưởng đến quyết định đầu tư của họ như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Sẽ không ảnh hưởng gì."
+                                        },
+                                        {
+                                            "content": "Sẽ hủy bỏ kế hoạch đầu tư ngay lập tức."
+                                        },
+                                        {
+                                            "content": "Có thể làm tăng sức hấp dẫn của việc đầu tư, vì chi phí đầu tư và vận hành tính bằng USD sẽ rẻ hơn."
+                                        },
+                                        {
+                                            "content": "Sẽ làm giảm sức hấp dẫn của việc đầu tư, vì lợi nhuận thu về bằng VND khi quy đổi sang USD sẽ ít đi."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Câu hỏi này có tính hai mặt. Tuy nhiên, đối với một nhà đầu tư FDI, mục tiêu cuối cùng là lợi nhuận thu về bằng đồng tiền của nước họ (ví dụ USD). Nếu đồng VND được dự báo sẽ giảm giá, thì khoản lợi nhuận bằng VND mà họ kiếm được trong tương lai khi quy đổi ngược lại sang USD sẽ bị giảm đi. Điều này làm giảm tỷ suất sinh lời kỳ vọng tính bằng USD và có thể làm giảm sức hấp dẫn của dự án."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 26,
+                            "qaIndex": 27,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178688
+                            },
+                            "qa": {
+                                "id": 2178688,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia đang đối mặt với thâm hụt tài khoản vãng lai kéo dài. Giải pháp nào sau đây mang tính cơ cấu và bền vững nhất để khắc phục tình trạng này?",
+                                    "options": [
+                                        {
+                                            "content": "Nâng cao năng lực cạnh tranh của nền kinh tế, thúc đẩy xuất khẩu và khuyến khích tiết kiệm trong nước."
+                                        },
+                                        {
+                                            "content": "Liên tục vay nợ nước ngoài để bù đắp thâm hụt."
+                                        },
+                                        {
+                                            "content": "Sử dụng dự trữ ngoại hối để can thiệp vào thị trường."
+                                        },
+                                        {
+                                            "content": "Hạn chế nhập khẩu bằng các hàng rào thuế quan phi lý."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Thâm hụt tài khoản vãng lai về bản chất phản ánh việc đầu tư nhiều hơn tiết kiệm và/hoặc nhập khẩu nhiều hơn xuất khẩu. Các giải pháp như vay nợ hay dùng dự trữ ngoại hối chỉ là tình thế. Giải pháp bền vững nhất là phải giải quyết tận gốc vấn đề bằng cách nâng cao năng lực sản xuất và cạnh tranh để tăng xuất khẩu, đồng thời có các chính sách để khuyến khích tiết kiệm trong nước, từ đó thu hẹp khoảng cách S-I."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 27,
+                            "qaIndex": 28,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178689
+                            },
+                            "qa": {
+                                "id": 2178689,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một doanh nghiệp có cơ hội đầu tư vào một dự án với chi phí 200 tỷ đồng và có thể lựa chọn giữa việc vay hoàn toàn hoặc phát hành cổ phiếu. Nếu EBIT của dự án được dự báo là rất cao và ổn định, vượt xa lãi suất vay, việc sử dụng đòn bẩy tài chính (vay nợ) sẽ có tác động như thế nào đến tỷ suất sinh lời trên vốn chủ sở hữu (ROE)?",
+                                    "options": [
+                                        {
+                                            "content": "Sẽ làm khuếch đại ROE, khiến nó tăng lên rất cao."
+                                        },
+                                        {
+                                            "content": "Sẽ làm giảm ROE."
+                                        },
+                                        {
+                                            "content": "Không ảnh hưởng đến ROE."
+                                        },
+                                        {
+                                            "content": "Sẽ làm cho ROE bằng đúng lãi suất vay."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Khi tỷ suất sinh lời của dự án (được phản ánh qua EBIT cao) lớn hơn chi phí sử dụng nợ, việc sử dụng nợ sẽ tạo ra một hiệu ứng đòn bẩy tài chính tích cực. Phần lợi nhuận chênh lệch sau khi trả lãi sẽ được cộng dồn vào phần lợi nhuận của các chủ sở hữu, trong khi lượng vốn chủ sở hữu bỏ ra ít hơn. Điều này làm khuếch đại mạnh mẽ tỷ suất sinh lời trên vốn chủ sở hữu (ROE)."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 28,
+                            "qaIndex": 29,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178690
+                            },
+                            "qa": {
+                                "id": 2178690,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Sự khác biệt trong rủi ro giữa việc một nhà đầu tư nước ngoài mua trái phiếu chính phủ Việt Nam và việc họ đầu tư FDI để xây dựng một khu nghỉ dưỡng là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Không có sự khác biệt nào về rủi ro."
+                                        },
+                                        {
+                                            "content": "Rủi ro của việc mua trái phiếu chỉ là rủi ro chính phủ mất khả năng trả nợ, trong khi rủi ro của FDI còn bao gồm cả rủi ro kinh doanh của dự án."
+                                        },
+                                        {
+                                            "content": "Rủi ro của việc mua trái phiếu cao hơn nhiều so với FDI."
+                                        },
+                                        {
+                                            "content": "Rủi ro của FDI chỉ là rủi ro chính trị."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Khi mua trái phiếu chính phủ, nhà đầu tư đối mặt với rủi ro tín dụng - tức là nguy cơ chính phủ không trả được nợ. Đây là rủi ro ở cấp độ vĩ mô. Khi đầu tư FDI, ngoài các rủi ro vĩ mô đó, nhà đầu tư còn phải đối mặt với toàn bộ rủi ro ở cấp độ vi mô của dự án: rủi ro xây dựng, rủi ro vận hành, rủi ro thị trường (vắng khách), rủi ro cạnh tranh... Do đó, rủi ro của FDI phức tạp và đa dạng hơn."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 29,
+                            "qaIndex": 30,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178691
+                            },
+                            "qa": {
+                                "id": 2178691,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Chính phủ một nước nhận thấy khu vực kinh tế tư nhân đang có lượng tiền tiết kiệm lớn nhưng lại ngần ngại đầu tư vào các dự án sản xuất dài hạn. Giải pháp chính sách nào sau đây có thể giải quyết được vấn đề này?",
+                                    "options": [
+                                        {
+                                            "content": "Tăng thuế thu nhập cá nhân để giảm tiết kiệm."
+                                        },
+                                        {
+                                            "content": "Cải thiện môi trường đầu tư, đảm bảo sự ổn định kinh tế vĩ mô và minh bạch về pháp lý để giảm rủi ro cho các nhà đầu tư."
+                                        },
+                                        {
+                                            "content": "Bắt buộc các doanh nghiệp tư nhân phải đầu tư."
+                                        },
+                                        {
+                                            "content": "Hạ lãi suất tiền gửi xuống mức âm."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Sự ngần ngại đầu tư của khu vực tư nhân thường xuất phát từ việc họ cảm nhận môi trường kinh doanh có nhiều rủi ro, không chắc chắn. Do đó, giải pháp căn cơ nhất là chính phủ phải hành động để giảm thiểu các rủi ro đó bằng cách tạo lập một môi trường kinh tế vĩ mô ổn định, một hệ thống pháp luật công bằng, minh bạch và có thể dự báo được. Khi cảm thấy an toàn, khu vực tư nhân sẽ tự tin hơn để bỏ vốn vào các dự án dài hạn."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 30,
+                            "qaIndex": 31,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178692
+                            },
+                            "qa": {
+                                "id": 2178692,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một khoản vay ODA có các thông số: M=40 năm, G=10 năm, r=0.75%/năm, a=1. Tỷ suất chiết khấu (d) là 10%/năm. Thành tố hỗ trợ (GE) của khoản vay này là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "Khoảng 75.3%"
+                                        },
+                                        {
+                                            "content": "Khoảng 85.1%"
+                                        },
+                                        {
+                                            "content": "Khoảng 80.4%"
+                                        },
+                                        {
+                                            "content": "Khoảng 90.2%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<p>&#xc1;p d&#x1ee5;ng c&#xf4;ng th&#x1ee9;c t&#xed;nh GE:&#xa0;<script type=\"math/tex\">GE = [1-\\frac{r}{d}] \\times [1-\\frac{1/(1+d)^{G}-1/(1+d)^{M}}{d(M-G)}]</script>&#xa0;</p><p>- H&#x1ec7; s&#x1ed1; chi&#x1ebf;t kh&#x1ea5;u l&#xe3;i su&#x1ea5;t:&#xa0;<script type=\"math/tex\">1 - \\frac{0.0075}{0.1} = 1 - 0.075 = 0.925</script>&#xa0;</p><p>- H&#x1ec7; s&#x1ed1; chi&#x1ebf;t kh&#x1ea5;u k&#x1ef3; h&#x1ea1;n:&#xa0;<script type=\"math/tex\">1 - \\frac{1/(1.1)^{10}-1/(1.1)^{40}}{0.1(40-10)} = 1 - \\frac{0.3855-0.0221}{3} = 1 - \\frac{0.3634}{3} = 1 - 0.1211 = 0.8789</script>&#xa0;</p><p>- Th&#xe0;nh t&#x1ed1; h&#x1ed7; tr&#x1ee3;:&#xa0;<script type=\"math/tex\">GE = 100\\% \\times 0.925 \\times 0.8789 \\approx 81.3\\%</script>. &#x110;&#xe1;p &#xe1;n g&#x1ea7;n nh&#x1ea5;t l&#xe0; 80.4%.</p>"
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T07:07:10.493+00:00"
+                            },
+                            "sortIndex": 31,
+                            "qaIndex": 32,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178693
+                            },
+                            "qa": {
+                                "id": 2178693,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Tại sao nguyên tắc \"vốn trong nước là quyết định, vốn nước ngoài là quan trọng\" lại mang tính chiến lược đối với sự phát triển bền vững của một quốc gia?",
+                                    "options": [
+                                        {
+                                            "content": "Vì nó đảm bảo quốc gia không bao giờ cần đến vốn nước ngoài."
+                                        },
+                                        {
+                                            "content": "Vì nó nhấn mạnh sự cần thiết phải xây dựng nội lực vững chắc để tự chủ, đồng thời biết cách tận dụng ngoại lực làm đòn bẩy để phát triển nhanh hơn."
+                                        },
+                                        {
+                                            "content": "Vì nó cho rằng vốn nước ngoài không đáng tin cậy."
+                                        },
+                                        {
+                                            "content": "Vì nó ưu tiên việc sử dụng vốn nước ngoài trước."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Nguyên tắc này thể hiện một tầm nhìn cân bằng và dài hạn. \"Vốn trong nước là quyết định\" khẳng định sự độc lập, tự chủ và bền vững của nền kinh tế phải dựa trên chính sự tích lũy nội tại. \"Vốn nước ngoài là quan trọng\" thừa nhận rằng trong thế giới phẳng, việc tận dụng vốn, công nghệ và thị trường từ bên ngoài là con đường thông minh để đi tắt đón đầu và tăng tốc quá trình phát triển, đặc biệt là trong các giai đoạn đầu."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 32,
+                            "qaIndex": 33,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178694
+                            },
+                            "qa": {
+                                "id": 2178694,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia A có S/GDP=25% và I/GDP=25%. Quốc gia B có S/GDP=30% và I/GDP=40%. Nhận định nào sau đây đúng nhất về tình trạng tài khoản vãng lai của hai quốc gia?",
+                                    "options": [
+                                        {
+                                            "content": "A thâm hụt, B thặng dư."
+                                        },
+                                        {
+                                            "content": "Cả hai đều cân bằng."
+                                        },
+                                        {
+                                            "content": "A cân bằng, B thâm hụt."
+                                        },
+                                        {
+                                            "content": "A thặng dư, B thâm hụt."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<p>T&#xe0;i kho&#x1ea3;n v&#xe3;ng lai (CA) &#x111;&#x1b0;&#x1ee3;c x&#xe1;c &#x111;&#x1ecb;nh b&#x1edf;i ch&#xea;nh l&#x1ec7;ch gi&#x1eef;a Ti&#x1ebf;t ki&#x1ec7;m (S) v&#xe0; &#x110;&#x1ea7;u t&#x1b0; (I).&#xa0;</p><p>- Qu&#x1ed1;c gia A: S = I (25% GDP), do &#x111;&#xf3;&#xa0;<script type=\"math/tex\">CA = S - I = 0</script>. T&#xe0;i kho&#x1ea3;n v&#xe3;ng lai c&#xe2;n b&#x1eb1;ng.&#xa0;</p><p>- Qu&#x1ed1;c gia B: S (30% GDP) &lt; I (40% GDP), do &#x111;&#xf3;&#xa0;<script type=\"math/tex\">CA = S - I < 0</script>. T&#xe0;i kho&#x1ea3;n v&#xe3;ng lai b&#x1ecb; th&#xe2;m h&#x1ee5;t.</p>"
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T07:10:01.203+00:00"
+                            },
+                            "sortIndex": 33,
+                            "qaIndex": 34,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178695
+                            },
+                            "qa": {
+                                "id": 2178695,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Tác động của chính sách ổn định kinh tế vĩ mô (lạm phát thấp, tỷ giá ổn định) đến chi phí huy động vốn của doanh nghiệp như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Không có tác động nào."
+                                        },
+                                        {
+                                            "content": "Giúp giảm \"phần bù rủi ro\" trong lãi suất cho vay, từ đó có thể làm giảm chi phí huy động vốn."
+                                        },
+                                        {
+                                            "content": "Luôn làm tăng chi phí huy động vốn."
+                                        },
+                                        {
+                                            "content": "Chỉ ảnh hưởng đến các doanh nghiệp nhà nước."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Lãi suất cho vay mà các ngân hàng áp dụng cho doanh nghiệp thường bao gồm ba thành phần: lãi suất cơ bản, chi phí hoạt động và \"phần bù rủi ro\". Khi kinh tế vĩ mô bất ổn, rủi ro kinh doanh tăng cao, các ngân hàng sẽ yêu cầu một phần bù rủi ro lớn hơn, làm lãi suất cho vay tăng. Ngược lại, một môi trường vĩ mô ổn định sẽ giúp giảm phần bù rủi ro này, từ đó có khả năng làm giảm chi phí vốn cho doanh nghiệp."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 34,
+                            "qaIndex": 35,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178696
+                            },
+                            "qa": {
+                                "id": 2178696,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Trong các nguồn vốn đầu tư của nhà nước, nguồn vốn nào có tính chất \"mồi\", có tác dụng thu hút và định hướng các nguồn vốn khác trong xã hội cùng tham gia vào một lĩnh vực hay một vùng nào đó?",
+                                    "options": [
+                                        {
+                                            "content": "Vốn đầu tư của các doanh nghiệp nhà nước."
+                                        },
+                                        {
+                                            "content": "Nguồn thu từ thuế."
+                                        },
+                                        {
+                                            "content": "Vốn tín dụng đầu tư phát triển của nhà nước và vốn ngân sách cho hạ tầng."
+                                        },
+                                        {
+                                            "content": "Không có nguồn vốn nào có tác dụng này."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Khi nhà nước quyết định đầu tư ngân sách để xây dựng hạ tầng (khu công nghiệp, đường giao thông) hoặc cung cấp tín dụng ưu đãi cho một lĩnh vực nào đó (nông nghiệp công nghệ cao, công nghệ thông tin), hành động này tạo ra một tín hiệu mạnh mẽ và một môi trường thuận lợi hơn. Điều này làm giảm rủi ro và tăng sức hấp dẫn, từ đó có tác dụng \"mồi\" để lôi kéo các nguồn vốn từ khu vực tư nhân và nước ngoài cùng đầu tư vào lĩnh vực hoặc khu vực đó."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 35,
+                            "qaIndex": 36,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178697
+                            },
+                            "qa": {
+                                "id": 2178697,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "So với tài trợ gián tiếp qua ngân hàng, việc huy động vốn trực tiếp qua thị trường chứng khoán đòi hỏi doanh nghiệp phải đáp ứng yêu cầu quan trọng nào?",
+                                    "options": [
+                                        {
+                                            "content": "Phải có tài sản thế chấp lớn."
+                                        },
+                                        {
+                                            "content": "Phải cam kết lợi nhuận tối thiểu cho nhà đầu tư."
+                                        },
+                                        {
+                                            "content": "Phải có mối quan hệ tốt với chính phủ."
+                                        },
+                                        {
+                                            "content": "Phải tuân thủ các tiêu chuẩn cao về công khai, minh bạch thông tin tài chính và quản trị công ty."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Để niêm yết và huy động vốn trên thị trường chứng khoán, doanh nghiệp phải công bố thông tin một cách định kỳ và minh bạch cho công chúng đầu tư (báo cáo tài chính, tình hình hoạt động, các sự kiện bất thường...). Họ cũng phải tuân thủ các quy định chặt chẽ về quản trị công ty để bảo vệ quyền lợi của cổ đông. Đây là yêu cầu bắt buộc để tạo niềm tin cho các nhà đầu tư."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 36,
+                            "qaIndex": 37,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178698
+                            },
+                            "qa": {
+                                "id": 2178698,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một doanh nghiệp nhỏ và vừa (SME) ở Việt Nam có một dự án kinh doanh tốt nhưng không có tài sản thế chấp. Kênh huy động vốn bên ngoài nào là khó tiếp cận nhất đối với doanh nghiệp này?",
+                                    "options": [
+                                        {
+                                            "content": "Vay vốn từ các quỹ đầu tư mạo hiểm."
+                                        },
+                                        {
+                                            "content": "Huy động vốn từ gia đình, bạn bè."
+                                        },
+                                        {
+                                            "content": "Vay tín chấp từ các tổ chức tài chính vi mô."
+                                        },
+                                        {
+                                            "content": "Vay vốn trung và dài hạn từ các ngân hàng thương mại lớn."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Các ngân hàng thương mại lớn thường có quy trình thẩm định tín dụng rất chặt chẽ và yêu cầu cao về tài sản đảm bảo cho các khoản vay trung và dài hạn để giảm thiểu rủi ro. Đối với một SME không có tài sản thế chấp, việc đáp ứng được các yêu cầu này là cực kỳ khó khăn. Các kênh còn lại thường linh hoạt hơn và phù hợp hơn với các doanh nghiệp loại này."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 37,
+                            "qaIndex": 38,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178699
+                            },
+                            "qa": {
+                                "id": 2178699,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Vốn đầu tư được sử dụng càng hiệu quả thì khả năng thu hút nó càng lớn\". Nguyên tắc này áp dụng cho chủ thể nào?",
+                                    "options": [
+                                        {
+                                            "content": "Chỉ áp dụng cho các doanh nghiệp nhà nước."
+                                        },
+                                        {
+                                            "content": "Chỉ áp dụng cho các dự án FDI."
+                                        },
+                                        {
+                                            "content": "Áp dụng cho cả nền kinh tế vĩ mô và từng doanh nghiệp, dự án cụ thể ở cấp độ vi mô."
+                                        },
+                                        {
+                                            "content": "Chỉ áp dụng cho các quốc gia đang phát triển."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Nguyên tắc này mang tính phổ quát. Ở cấp độ vĩ mô, một nền kinh tế tăng trưởng hiệu quả, ổn định sẽ thu hút được cả vốn trong và ngoài nước. Ở cấp độ vi mô, một doanh nghiệp hay một dự án có hiệu quả sinh lời cao, quản trị tốt sẽ dễ dàng thuyết phục được các ngân hàng cho vay hoặc các nhà đầu tư góp vốn hơn là một doanh nghiệp làm ăn thua lỗ."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 38,
+                            "qaIndex": 39,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70084,
+                                "qaId": 2178700
+                            },
+                            "qa": {
+                                "id": 2178700,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia có tỷ lệ tiết kiệm trên GDP rất cao, vượt xa nhu cầu đầu tư trong nước. Nếu quốc gia này không thực hiện đầu tư ra nước ngoài, rủi ro nào có thể xảy ra cho nền kinh tế?",
+                                    "options": [
+                                        {
+                                            "content": "Nền kinh tế sẽ tăng trưởng nóng."
+                                        },
+                                        {
+                                            "content": "Lạm phát sẽ tăng rất cao."
+                                        },
+                                        {
+                                            "content": "Hiệu quả sử dụng vốn của toàn nền kinh tế sẽ bị suy giảm, có thể dẫn đến tăng trưởng chậm lại."
+                                        },
+                                        {
+                                            "content": "Thâm hụt ngân sách sẽ gia tăng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Khi tiết kiệm quá nhiều mà không được chuyển hóa hiệu quả thành các hoạt động đầu tư sinh lời (cả trong và ngoài nước), nguồn vốn đó sẽ trở nên \"dư thừa\" và \"đóng băng\". Điều này dẫn đến hiệu quả sử dụng vốn của toàn bộ nền kinh tế bị sụt giảm. Nguồn lực không được sử dụng tối ưu sẽ làm giảm tiềm năng tăng trưởng, thậm chí có thể dẫn đến tình trạng trì trệ kinh tế."
+                                },
+                                "createTime": "2025-07-04T06:48:38.065+00:00",
+                                "updateTime": "2025-07-04T06:48:38.065+00:00"
+                            },
+                            "sortIndex": 39,
+                            "qaIndex": 40,
+                            "score": 1.00,
+                            "refQAIds": []
+                        }
+                    ]
+                }
+            ]
+        },
+        "testTemplate": {
+            "clazz": "TestTemplate$HibernateProxy$fSYDxadZ",
+            "id": 29258,
+            "createTime": "2025-07-04T04:45:47.728+00:00",
+            "updateTime": "2025-10-16T08:27:18.318+00:00",
+            "attemptCount": 2,
+            "meta": {
+                "name": "Trắc nghiệm ôn tập kiến thức chương 3 - Kinh tế đầu tư NEU",
+                "slug": "trac-nghiem-on-tap-kien-thuc-chuong-3-kinh-te-da",
+                "description": "Bộ 40 câu hỏi trắc nghiệm ôn tập Chương 3 (Nguồn Vốn Đầu Tư) môn Kinh tế đầu tư NEU. Nội dung câu hỏi xoay quanh bản chất nguồn vốn, vốn trong nước (ngân sách, tín dụng, DNNN), vốn nước ngoài (ODA, FDI), vốn doanh nghiệp và các bài tập tính toán liên quan.",
+                "timeInSecond": 3600,
+                "totalQAVariants": [
+                    40
+                ],
+                "totalQA": 80,
+                "totalVariant": 2,
+                "userLabels": [
+                    "kinh tế đầu tư NEU",
+                    " trắc nghiệm nguồn vốn đầu tư",
+                    " câu hỏi chương 3 kinh tế đầu tư",
+                    " vốn ODA",
+                    " vốn FDI",
+                    " công thức GE",
+                    " tái sản xuất mở rộng",
+                    " tiết kiệm và đầu tư",
+                    " I=S",
+                    " CA=S-I",
+                    " vốn ngân sách nhà nước",
+                    " vốn tín dụng đầu tư",
+                    " vốn doanh nghiệp nhà nước",
+                    " vốn dân cư và tư nhân",
+                    " khấu hao",
+                    " lợi nhuận giữ lại",
+                    " ổn định kinh tế vĩ mô"
+                ],
+                "unlockPoint": 80
+            },
+            "variantType": "FIXED",
+            "thumbnailPath": "/api/public/file/course/100/427ad446fb9a588c458c0659f996aece.png",
+            "labels": [
+                {
+                    "id": 260,
+                    "slug": "subject_kinh-te-dau-tu",
+                    "title": "Kinh tế đầu tư"
+                }
+            ],
+            "labelIds": [
+                260
+            ],
+            "viewCount": 43,
+            "attemptCount7Day": 1,
+            "conquestCount": 2,
+            "verified": true,
+            "explained": true,
+            "evaluateType": "SCORE",
+            "variants": [
+                {
+                    "clazz": "TestVariant",
+                    "id": 59638,
+                    "createTime": "2025-07-04T04:45:47.752+00:00",
+                    "updateTime": "2025-10-16T08:26:04.322+00:00",
+                    "attemptCount": 2,
+                    "meta": {
+                        "name": "Đề 1",
+                        "totalScore": 40.00,
+                        "totalQA": 40,
+                        "unlockPoint": 40
+                    }
+                },
+                {
+                    "clazz": "TestVariant$HibernateProxy$V8uiberP",
+                    "id": 59640,
+                    "createTime": "2025-07-04T06:45:32.989+00:00",
+                    "updateTime": "2025-11-20T05:22:44.826+00:00",
+                    "attemptCount": 0,
+                    "meta": {
+                        "name": "Đề 2",
+                        "totalScore": 40.00,
+                        "totalQA": 40,
+                        "unlockPoint": 40
+                    },
+                    "sortIndex": 1
+                }
+            ],
+            "personalizeData": {
+                "conquering": false,
+                "percentage": 0,
+                "totalQA": 0,
+                "totalCorrectQA": 0,
+                "totalIncorrectQA": 0,
+                "totalPendingQA": 0,
+                "unlockVariantIds": [
+                    59640
+                ],
+                "testAttemptResult": {
+                    "59640": {
+                        "classificationFactorScores": "",
+                        "attemptCount": 1,
+                        "scorePercent": 0,
+                        "lastAttempt": "2025-11-24T09:53:07.380+00:00",
+                        "testTemplateId": 29258,
+                        "testVariantId": 59640,
+                        "score": 0.00
+                    }
+                }
+            }
+        },
+        "score": 0.00,
+        "scorePercent": 0,
+        "startTime": "2025-11-24T09:53:07.377+00:00",
+        "submitTime": "2025-11-24T09:53:12.637+00:00",
+        "endTime": "2025-11-24T10:53:07.377+00:00",
+        "status": "FINISHED",
+        "createTime": "2025-11-24T09:53:07.380+00:00",
+        "updateTime": "2025-11-24T09:53:12.638+00:00",
+        "progress": {
+            "mapQAAnswer": {}
+        },
+        "similarTests": [
+            {
+                "clazz": "TestTemplate",
+                "id": 29280,
+                "createTime": "2025-07-10T09:45:45.310+00:00",
+                "updateTime": "2025-07-10T14:10:48.730+00:00",
+                "attemptCount": 22,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức chương 3 - Kinh tế vi mô UEB",
+                    "slug": "trac-nghiem-on-tap-kien-thuc-chuong-3-kinh-te-vi",
+                    "description": "Làm trắc nghiệm ôn tập Chương 3 “Sự lựa chọn của người tiêu dùng” để nắm vững các giả định về hành vi tiêu dùng, phương pháp tối đa hóa độ thỏa dụng, biểu diễn sở thích qua đường bàng quan, ràng buộc ngân sách và điểm tối ưu khi đường bàng quan tiếp xúc với đường ngân sách",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 120,
+                    "totalVariant": 3,
+                    "userLabels": [
+                        "trắc nghiệm ôn tập",
+                        " chương 3",
+                        " sự lựa chọn người tiêu dùng",
+                        " kinh tế vi mô",
+                        " sở thích tiêu dùng",
+                        " đường bàng quan",
+                        " ràng buộc ngân sách",
+                        " tối đa hóa độ thỏa dụng"
+                    ],
+                    "unlockPoint": 120
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/102/bf3a11d6c622a99a036b7383143658a3.png",
+                "labels": [],
+                "labelIds": [
+                    42,
+                    163
+                ],
+                "viewCount": 154,
+                "attemptCount7Day": 2,
+                "conquestCount": 10,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29038,
+                "createTime": "2025-05-23T03:50:48.824+00:00",
+                "updateTime": "2025-08-26T03:14:29.573+00:00",
+                "attemptCount": 5,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức - chương 3 Kinh tế vĩ mô FTU",
+                    "slug": "trac-nghiem-chuong-3-kinh-te-vi-mo-dh-ngoai-thuong",
+                    "description": "Làm ngay bộ 40 câu trắc nghiệm chương 3 Kinh tế vĩ mô ĐH Ngoại thương để kiểm tra mức độ nắm vững mô hình AD–AS, chính sách tài khoá-tiền tệ, lạm phát và thất nghiệp; có đáp án, giải thích chi tiết, phù hợp ôn thi giữa kỳ &amp; cuối kỳ.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "trắc nghiệm kinh tế vĩ mô",
+                        " chương 3 FTU",
+                        " đề thi online",
+                        " mô hình AD-AS",
+                        " chính sách tài khoá",
+                        " chính sách tiền tệ",
+                        " lạm phát",
+                        " thất nghiệp",
+                        " ôn thi FTU"
+                    ]
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/75/5de73cd36638bdb6c861d517144fe75b.png",
+                "labels": [],
+                "labelIds": [
+                    43,
+                    158
+                ],
+                "viewCount": 293,
+                "attemptCount7Day": 2,
+                "conquestCount": 4,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29025,
+                "createTime": "2025-05-22T03:32:33.151+00:00",
+                "updateTime": "2025-11-07T02:18:46.025+00:00",
+                "attemptCount": 18,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 3 - Pháp luật đại cương NEU",
+                    "slug": "trac-nghiem-on-tap-chuong-3-phap-luat-dai-cuong-",
+                    "description": "Ôn tập kiến thức Chương 3 môn Pháp luật đại cương NEU với bài trắc nghiệm về hình thức pháp luật, nguồn pháp luật (tập quán pháp, tiền lệ pháp, văn bản quy phạm pháp luật), hệ thống pháp luật trên thế giới (Châu Âu, Anh - Mỹ, Trung Quốc, đạo Hồi) và văn bản quy phạm pháp luật của Việt Nam. Nắm vững khái niệm, đặc điểm, phân loại và các nguyên tắc áp dụng pháp luật.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "trắc nghiệm pháp luật đại cương",
+                        " ôn tập chương 3",
+                        " hình thức pháp luật",
+                        " nguồn pháp luật",
+                        " tập quán pháp",
+                        " tiền lệ pháp",
+                        " văn bản quy phạm pháp luật",
+                        " hệ thống pháp luật",
+                        " điều ước quốc tế",
+                        " NEU",
+                        " luật"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/72/f0f66456c586f212e22b24123a9ed67d.png",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    63
+                ],
+                "viewCount": 168,
+                "attemptCount7Day": 7,
+                "conquestCount": 1,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 32165,
+                "createTime": "2025-11-16T16:30:35.839+00:00",
+                "updateTime": "2025-11-24T03:47:37.809+00:00",
+                "attemptCount": 0,
+                "meta": {
+                    "name": "Trắc nghiệm chương 3 - Quản Trị Mạng – Trường ĐH Kinh Tế Huế",
+                    "slug": "trac-nghiem-chuong-3-quan-tri-mang-truong-dh-k",
+                    "description": "<p>Bộ đề trắc nghiệm ôn tập kiến thức Chương 3 Quản Trị Mạng - Đại học Kinh Tế Huế (HCE). Kiểm tra chi tiết mô hình truyền thông, 7 tầng OSI, kiến trúc SNA, địa chỉ SAP, và các giao thức mạng.</p>",
+                    "timeInSecond": 5400,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "Trắc nghiệm Quản Trị Mạng",
+                        " Chương 3 Quản Trị Mạng",
+                        " HCE",
+                        " Đại học Kinh Tế Huế",
+                        " Mô hình OSI",
+                        " 7 tầng OSI",
+                        " Mô hình SNA",
+                        " Trắc nghiệm QTM",
+                        " Giao thức mạng",
+                        " Ôn thi Quản Trị Mạng"
+                    ]
+                },
+                "variantType": "FIXED",
+                "labels": [],
+                "labelIds": [],
+                "viewCount": 16,
+                "attemptCount7Day": 0,
+                "conquestCount": 0,
+                "verified": false,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 32061,
+                "createTime": "2025-10-14T02:33:57.733+00:00",
+                "updateTime": "2025-10-16T06:54:56.768+00:00",
+                "attemptCount": 0,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 3 - Văn hóa kinh doanh NEU",
+                    "slug": "trac-nghiem-on-tap-chuong-3-van-hoa-kinh-doanh-n",
+                    "description": "Ôn tập và kiểm tra kiến thức chương 3 môn Văn hóa kinh doanh (VHKD) của Đại học Kinh tế Quốc dân (NEU). Bộ đề gồm 40 câu hỏi trắc nghiệm nâng cao, bám sát giáo trình, kết hợp giữa lý thuyết và các tình huống thực tế, giúp bạn nắm vững lịch sử văn hóa kinh doanh Việt Nam từ thời phong kiến, bao cấp đến thời kỳ Đổi mới. Luyện tập ngay để củng cố kiến thức về văn hóa doanh nhân, đạo đức kinh doanh, trách nhiệm xã hội và tự tin đạt điểm cao!",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 120,
+                    "totalVariant": 3,
+                    "userLabels": [
+                        "Văn hóa kinh doanh",
+                        " VHKD",
+                        " NEU",
+                        " trắc nghiệm VHKD",
+                        " đề thi VHKD",
+                        " ôn tập VHKD",
+                        " Đại học Kinh tế Quốc dân",
+                        " chương 3 văn hóa kinh doanh",
+                        " văn hóa kinh doanh Việt Nam",
+                        " đạo đức kinh doanh",
+                        " văn hóa doanh nhân",
+                        " trách nhiệm xã hội",
+                        " E-learning",
+                        " câu hỏi trắc nghiệm"
+                    ],
+                    "unlockPoint": 120
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/test-template/32061/da887dc5879cf1d4ccb3929f141080f1.png",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    407
+                ],
+                "viewCount": 39,
+                "attemptCount7Day": 0,
+                "conquestCount": 0,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            }
+        ],
+        "relateCourseList": [
+            {
+                "id": 100,
+                "meta": {
+                    "name": "Kinh tế đầu tư - Giáo trình Đại học Kinh tế Quốc dân NEU",
+                    "slug": "kinh-te-dau-tu-giao-trinh-dai-hoc-kinh-te-quoc-dan-neu",
+                    "description": "<p>N&#x1eaf;m v&#x1eef;ng to&#xe0;n b&#x1ed9; ki&#x1ebf;n th&#x1ee9;c v&#x1ec1; kinh t&#x1ebf; &#x111;&#x1ea7;u t&#x1b0; t&#x1eeb; c&#x1a1; b&#x1ea3;n &#x111;&#x1ebf;n chuy&#xea;n s&#xe2;u v&#x1edb;i kh&#xf3;a h&#x1ecd;c online &#x111;&#x1b0;&#x1ee3;c x&#xe2;y d&#x1ef1;ng b&#xe1;m s&#xe1;t theo gi&#xe1;o tr&#xec;nh chu&#x1ea9;n c&#x1ee7;a &#x110;&#x1ea1;i h&#x1ecd;c Kinh t&#x1ebf; Qu&#x1ed1;c d&#xe2;n. Kh&#xf3;a h&#x1ecd;c s&#x1ebd; trang b&#x1ecb; cho b&#x1ea1;n h&#x1ec7; th&#x1ed1;ng ki&#x1ebf;n th&#x1ee9;c to&#xe0;n di&#x1ec7;n, bao g&#x1ed3;m: nh&#x1eef;ng v&#x1ea5;n &#x111;&#x1ec1; l&#xfd; lu&#x1ead;n chung v&#x1ec1; &#x111;&#x1ea7;u t&#x1b0; v&#xe0; &#x111;&#x1ea7;u t&#x1b0; ph&#xe1;t tri&#x1ec3;n, c&#xe1;c ngu&#x1ed3;n v&#x1ed1;n v&#xe0; c&#xe1;ch huy &#x111;&#x1ed9;ng v&#x1ed1;n, t&#x1ed5; ch&#x1ee9;c qu&#x1ea3;n l&#xfd; v&#xe0; k&#x1ebf; ho&#x1ea1;ch h&#xf3;a ho&#x1ea1;t &#x111;&#x1ed9;ng &#x111;&#x1ea7;u t&#x1b0;, ph&#x1b0;&#x1a1;ng ph&#xe1;p &#x111;&#xe1;nh gi&#xe1; hi&#x1ec7;u qu&#x1ea3;, c&#xe1;ch l&#x1ead;p v&#xe0; th&#x1ea9;m &#x111;&#x1ecb;nh d&#x1ef1; &#xe1;n &#x111;&#x1ea7;u t&#x1b0; chuy&#xea;n nghi&#x1ec7;p, c&#xe1;c v&#x1ea5;n &#x111;&#x1ec1; v&#x1ec1; &#x111;&#x1ea5;u th&#x1ea7;u v&#xe0; quan h&#x1ec7; qu&#x1ed1;c t&#x1ebf; trong &#x111;&#x1ea7;u t&#x1b0;.&#xa0;</p>",
+                    "thumbnailPath": "/api/public/file/course/100/427ad446fb9a588c458c0659f996aece.png",
+                    "keywords": [
+                        "Kinh tế đầu tư",
+                        " Đầu tư phát triển",
+                        " NEU",
+                        " Đại học Kinh tế Quốc dân",
+                        " Quản lý đầu tư",
+                        " Lập dự án đầu tư",
+                        " Thẩm định dự án",
+                        " Hiệu quả đầu tư",
+                        " Phân tích đầu tư",
+                        " Đấu thầu",
+                        " Giáo trình kinh tế đầu tư",
+                        " Khóa học đầu tư",
+                        " Đầu tư tài chính",
+                        " Đầu tư là gì"
+                    ],
+                    "totalSection": 10,
+                    "totalItem": 10,
+                    "totalTest": 10,
+                    "totalKnowledge": 9,
+                    "totalPresentation": 9,
+                    "totalQA": 770,
+                    "totalMaterial": 28
+                },
+                "publishStatus": "PUBLISHED",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    260
+                ],
+                "createTime": "2025-07-04T03:33:00.754+00:00",
+                "updateTime": "2025-11-24T04:58:26.495+00:00",
+                "attemptCount": 0,
+                "viewCount": 370,
+                "verified": false
+            }
+        ]
+    }
+}

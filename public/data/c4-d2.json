@@ -1,0 +1,2031 @@
+{
+    "code": "SUCCESS",
+    "data": {
+        "id": 53860,
+        "testVariant": {
+            "clazz": "TestVariant$HibernateProxy$V8uiberP",
+            "id": 59657,
+            "createTime": "2025-07-07T02:28:13.234+00:00",
+            "updateTime": "2025-10-31T22:55:17.263+00:00",
+            "attemptCount": 3,
+            "meta": {
+                "name": "Đề 2",
+                "totalScore": 40.00,
+                "totalQA": 40,
+                "unlockPoint": 40
+            },
+            "sortIndex": 1,
+            "sections": [
+                {
+                    "id": 70102,
+                    "sortIndex": 0,
+                    "meta": {
+                        "name": ""
+                    },
+                    "qaList": [
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179348
+                            },
+                            "qa": {
+                                "id": 2179348,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một nền kinh tế đặt mục tiêu tăng trưởng GDP là 8% trong năm tới. Các nhà phân tích cho rằng 75% của mức tăng trưởng này sẽ đến từ các hoạt động đầu tư mới. Nếu hệ số ICOR trung bình của toàn nền kinh tế được dự báo là 5.0, thì tổng nhu cầu vốn đầu tư mới cần thiết chiếm bao nhiêu phần trăm GDP của năm hiện tại?",
+                                    "options": [
+                                        {
+                                            "content": "30%"
+                                        },
+                                        {
+                                            "content": "40%"
+                                        },
+                                        {
+                                            "content": "6%"
+                                        },
+                                        {
+                                            "content": "32%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh to&#xe1;n m&#x1ee9;c t&#x103;ng tr&#x1b0;&#x1edf;ng GDP th&#x1ef1;c t&#x1ebf; do &#x111;&#x1ea7;u t&#x1b0; m&#x1edb;i t&#x1ea1;o ra.</p><p><script type=\"math/tex\">\\text{Mức tăng trưởng GDP do đầu tư mới} = \\text{Mục tiêu tăng trưởng} \\times \\text{Tỷ lệ đóng góp của đầu tư mới}</script>&#xa0;<script type=\"math/tex\">= 8\\% \\times 75\\% = 6\\%</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh t&#x1ed5;ng nhu c&#x1ea7;u v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; c&#x1ea7;n thi&#x1ebf;t.&#xa0;</p><p><script type=\"math/tex\">\\text{Nhu cầu vốn đầu tư (\\% GDP)} = \\text{Mức tăng trưởng GDP do đầu tư mới} \\times \\text{Hệ số ICOR}</script>&#xa0;<script type=\"math/tex\">= 6\\% \\times 5.0 = 30\\%</script>&#xa0;</p><p>V&#x1ead;y, t&#x1ed5;ng nhu c&#x1ea7;u v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; m&#x1edb;i c&#x1ea7;n thi&#x1ebf;t chi&#x1ebf;m 30% GDP c&#x1ee7;a n&#x103;m hi&#x1ec7;n t&#x1ea1;i.</p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:30:45.555+00:00"
+                            },
+                            "sortIndex": 0,
+                            "qaIndex": 1,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179349
+                            },
+                            "qa": {
+                                "id": 2179349,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một chính phủ ban hành chính sách giảm thuế thu nhập doanh nghiệp và đơn giản hóa các thủ tục hành chính cho các dự án đầu tư vào lĩnh vực công nghệ xanh. Đồng thời, chính phủ thành lập một quỹ bảo lãnh tín dụng để giúp các dự án này dễ dàng tiếp cận vốn vay ngân hàng. Đây là sự vận dụng tổng hợp của các phương pháp quản lý nào?",
+                                    "options": [
+                                        {
+                                            "content": "Phương pháp giáo dục và phương pháp toán"
+                                        },
+                                        {
+                                            "content": "Phương pháp kinh tế và phương pháp hành chính"
+                                        },
+                                        {
+                                            "content": "Chỉ có phương pháp kinh tế"
+                                        },
+                                        {
+                                            "content": "Chỉ có phương pháp hành chính"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Việc giảm thuế và tạo quỹ bảo lãnh tín dụng là các biện pháp tác động vào lợi ích kinh tế, thuộc phương pháp kinh tế. Việc đơn giản hóa thủ tục hành chính là sự can thiệp trực tiếp vào quy trình, quy định, thuộc phương pháp hành chính. Do đó, đây là sự vận dụng tổng hợp cả hai phương pháp."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 1,
+                            "qaIndex": 2,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179350
+                            },
+                            "qa": {
+                                "id": 2179350,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một công ty lập kế hoạch vốn đầu tư cho năm tới. Nhu cầu đầu tư cho tài sản cố định là 500 tỷ đồng, nhu cầu bổ sung vốn lưu động (hàng tồn kho) là 80 tỷ đồng. Công ty dự kiến lợi nhuận để lại cho đầu tư là 220 tỷ đồng và quỹ khấu hao là 150 tỷ đồng. Công ty không có kế hoạch thanh lý tài sản. Để cân đối kế hoạch, công ty cần huy động thêm từ các nguồn bên ngoài bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "370 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "580 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "210 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "130 tỷ đồng"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: X&#xe1;c &#x111;&#x1ecb;nh t&#x1ed5;ng nhu c&#x1ea7;u v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0;.&#xa0;<script type=\"math/tex\">\\text{Tổng nhu cầu vốn} = \\text{Nhu cầu ĐT TSCĐ} + \\text{Nhu cầu ĐT bổ sung HTK} = 500 + 80 = 580 \\text{ tỷ đồng}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: X&#xe1;c &#x111;&#x1ecb;nh t&#x1ed5;ng ngu&#x1ed3;n v&#x1ed1;n t&#x1ef1; c&#xf3;.&#xa0;<script type=\"math/tex\">\\text{Tổng vốn tự có} = \\text{Lợi nhuận để lại} + \\text{Khấu hao} = 220 + 150 = 370 \\text{ tỷ đồng}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: X&#xe1;c &#x111;&#x1ecb;nh nhu c&#x1ea7;u v&#x1ed1;n huy &#x111;&#x1ed9;ng t&#x1eeb; b&#xea;n ngo&#xe0;i.&#xa0;<script type=\"math/tex\">\\text{Nhu cầu vốn bên ngoài} = \\text{Tổng nhu cầu vốn} - \\text{Tổng vốn tự có} = 580 - 370 = 210 \\text{ tỷ đồng}</script></p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:30:54.633+00:00"
+                            },
+                            "sortIndex": 2,
+                            "qaIndex": 3,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179351
+                            },
+                            "qa": {
+                                "id": 2179351,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một địa phương có thế mạnh về nông nghiệp nhưng cơ sở hạ tầng giao thông và thủy lợi yếu kém, kìm hãm sự phát triển. Trung ương quyết định phân bổ ngân sách để đầu tư xây dựng hệ thống kênh mương và nâng cấp quốc lộ đi qua địa phương này, nhằm tạo điều kiện cho nông sản được vận chuyển và tiêu thụ tốt hơn. Quyết định đầu tư này thể hiện rõ nhất nội dung quản lý nào của nhà nước?",
+                                    "options": [
+                                        {
+                                            "content": "Xây dựng chính sách cán bộ"
+                                        },
+                                        {
+                                            "content": "Hợp tác đầu tư với nước ngoài"
+                                        },
+                                        {
+                                            "content": "Ban hành các chính sách ưu đãi đầu tư"
+                                        },
+                                        {
+                                            "content": "Quản lý và sử dụng nguồn vốn nhà nước để đầu tư vào kết cấu hạ tầng then chốt"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Việc nhà nước sử dụng vốn ngân sách để đầu tư vào các công trình hạ tầng kinh tế - xã hội quan trọng, có sức lan tỏa, nhằm tạo tiền đề và thúc đẩy sự phát triển của các ngành, các vùng kinh tế khác là một trong những nội dung quản lý cốt lõi, thể hiện vai trò kiến tạo của nhà nước."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 3,
+                            "qaIndex": 4,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179352
+                            },
+                            "qa": {
+                                "id": 2179352,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia muốn đạt được mức tăng trưởng GDP 7% vào năm sau và có hệ số ICOR dự kiến là 4.5. Tuy nhiên, khả năng huy động vốn đầu tư toàn xã hội chỉ đạt mức 30% GDP. Để đạt được mục tiêu tăng trưởng, quốc gia này cần phải làm gì?",
+                                    "options": [
+                                        {
+                                            "content": "Chấp nhận tốc độ tăng trưởng thấp hơn."
+                                        },
+                                        {
+                                            "content": "Cải thiện hiệu quả sử dụng vốn để giảm hệ số ICOR xuống dưới 4.29."
+                                        },
+                                        {
+                                            "content": "Tăng hệ số ICOR lên trên 5.0."
+                                        },
+                                        {
+                                            "content": "Giảm tỷ lệ huy động vốn đầu tư xuống dưới 30%."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh t&#x1ef7; l&#x1ec7; v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; c&#x1ea7;n thi&#x1ebf;t &#x111;&#x1ec3; &#x111;&#x1ea1;t t&#x103;ng tr&#x1b0;&#x1edf;ng 7% v&#x1edb;i ICOR l&#xe0; 4.5.&#xa0;<script type=\"math/tex\">\\text{Tỷ lệ vốn đầu tư cần thiết} = \\text{Tốc độ tăng trưởng} \\times \\text{ICOR} = 7\\% \\times 4.5 = 31.5\\%</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: So s&#xe1;nh v&#x1edb;i kh&#x1ea3; n&#x103;ng th&#x1ef1;c t&#x1ebf;. T&#x1ef7; l&#x1ec7; c&#x1ea7;n thi&#x1ebf;t (31.5%) cao h&#x1a1;n kh&#x1ea3; n&#x103;ng huy &#x111;&#x1ed9;ng (30%).&#xa0;</p><p>Do &#x111;&#xf3;, &#x111;&#x1ec3; &#x111;&#x1ea1;t m&#x1ee5;c ti&#xea;u t&#x103;ng tr&#x1b0;&#x1edf;ng 7% v&#x1edb;i ngu&#x1ed3;n v&#x1ed1;n ch&#x1ec9; 30% GDP, qu&#x1ed1;c gia ph&#x1ea3;i gi&#x1ea3;m h&#x1ec7; s&#x1ed1; ICOR.&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: T&#xed;nh h&#x1ec7; s&#x1ed1; ICOR m&#x1ee5;c ti&#xea;u.&#xa0;<script type=\"math/tex\">\\text{ICOR mục tiêu} = \\frac{\\text{Tỷ lệ vốn đầu tư}}{\\text{Tốc độ tăng trưởng}} = \\frac{30\\%}{7\\%} \\approx 4.2857</script>&#xa0;</p><p>V&#x1ead;y, qu&#x1ed1;c gia c&#x1ea7;n c&#xe1;c bi&#x1ec7;n ph&#xe1;p &#x111;&#x1ec3; n&#xe2;ng cao hi&#x1ec7;u qu&#x1ea3; &#x111;&#x1ea7;u t&#x1b0;, nh&#x1eb1;m gi&#x1ea3;m h&#x1ec7; s&#x1ed1; ICOR xu&#x1ed1;ng d&#x1b0;&#x1edb;i m&#x1ee9;c 4.29.</p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:31:07.433+00:00"
+                            },
+                            "sortIndex": 4,
+                            "qaIndex": 5,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179353
+                            },
+                            "qa": {
+                                "id": 2179353,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi một doanh nghiệp quyết định đầu tư vào việc xây dựng một trung tâm nghiên cứu và phát triển (R&D) thay vì mở rộng một dây chuyền sản xuất hiện có, quyết định này sẽ tác động trực tiếp đến sự thay đổi của loại cơ cấu vốn đầu tư nào?",
+                                    "options": [
+                                        {
+                                            "content": "Cơ cấu vốn đầu tư theo nguồn vốn"
+                                        },
+                                        {
+                                            "content": "Cơ cấu đầu tư theo địa phương"
+                                        },
+                                        {
+                                            "content": "Cơ cấu vốn đầu tư cho hoạt động R&D so với hoạt động xây dựng cơ bản"
+                                        },
+                                        {
+                                            "content": "Cơ cấu đầu tư theo ngành"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Quyết định này là sự phân bổ lại vốn đầu tư giữa các hoạt động khác nhau trong nội bộ doanh nghiệp. Cụ thể, nó làm thay đổi tỷ trọng vốn dành cho nghiên cứu và phát triển (R&D) so với vốn dành cho hoạt động sản xuất, xây dựng cơ bản trực tiếp."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 5,
+                            "qaIndex": 6,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179354
+                            },
+                            "qa": {
+                                "id": 2179354,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Nguyên tắc quản lý đầu tư \"thống nhất giữa chính trị và kinh tế\" được thể hiện rõ nhất trong tình huống nào sau đây?",
+                                    "options": [
+                                        {
+                                            "content": "Một doanh nghiệp chỉ tập trung tối đa hóa lợi nhuận mà không quan tâm đến các quy định về môi trường."
+                                        },
+                                        {
+                                            "content": "Một dự án đầu tư được phê duyệt không chỉ dựa trên hiệu quả tài chính mà còn phải phù hợp với chiến lược phát triển bền vững và đảm bảo an ninh năng lượng của quốc gia."
+                                        },
+                                        {
+                                            "content": "Một nhà đầu tư chỉ lựa chọn các dự án có thời gian hoàn vốn nhanh nhất."
+                                        },
+                                        {
+                                            "content": "Cơ quan quản lý chỉ xem xét các yếu tố kỹ thuật của dự án."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Nguyên tắc này đòi hỏi hoạt động đầu tư (kinh tế) phải phục vụ và tuân thủ các mục tiêu lớn của quốc gia (chính trị). Việc một dự án được xem xét trên cả khía cạnh hiệu quả tài chính và sự phù hợp với chiến lược quốc gia là biểu hiện rõ nét nhất của sự thống nhất này."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 6,
+                            "qaIndex": 7,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179355
+                            },
+                            "qa": {
+                                "id": 2179355,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một nền kinh tế có GDP hiện tại là 200 tỷ USD. Chính phủ đặt mục tiêu năm sau GDP tăng thêm 14 tỷ USD. Dự báo cho thấy 50% mức tăng này do đầu tư vào ngành Công nghiệp (ICOR = 5.0) và 50% còn lại do đầu tư vào ngành Dịch vụ (ICOR = 3.0). Tổng vốn đầu tư cần thiết cho cả hai ngành là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "56 tỷ USD"
+                                        },
+                                        {
+                                            "content": "35 tỷ USD"
+                                        },
+                                        {
+                                            "content": "21 tỷ USD"
+                                        },
+                                        {
+                                            "content": "60 tỷ USD"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: Ph&#xe2;n b&#x1ed5; m&#x1ee9;c t&#x103;ng GDP cho t&#x1eeb;ng ng&#xe0;nh.&#xa0;<script type=\"math/tex\">\\text{GDP tăng thêm mỗi ngành} = 14 \\text{ tỷ USD} \\times 50\\% = 7 \\text{ tỷ USD}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh nhu c&#x1ea7;u v&#x1ed1;n cho ng&#xe0;nh C&#xf4;ng nghi&#x1ec7;p.&#xa0;<script type=\"math/tex\">\\text{Vốn cho Công nghiệp} = \\text{GDP tăng thêm CN} \\times \\text{ICOR CN} = 7 \\text{ tỷ USD} \\times 5.0 = 35 \\text{ tỷ USD}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: T&#xed;nh nhu c&#x1ea7;u v&#x1ed1;n cho ng&#xe0;nh D&#x1ecb;ch v&#x1ee5;.&#xa0;<script type=\"math/tex\">\\text{Vốn cho Dịch vụ} = \\text{GDP tăng thêm DV} \\times \\text{ICOR DV} = 7 \\text{ tỷ USD} \\times 3.0 = 21 \\text{ tỷ USD}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 4: T&#xed;nh t&#x1ed5;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; c&#x1ea7;n thi&#x1ebf;t.&#xa0;<script type=\"math/tex\">\\text{Tổng vốn} = 35 + 21 = 56 \\text{ tỷ USD}</script></p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:31:22.955+00:00"
+                            },
+                            "sortIndex": 7,
+                            "qaIndex": 8,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179356
+                            },
+                            "qa": {
+                                "id": 2179356,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án xây dựng khu đô thị mới vấp phải sự phản đối của người dân địa phương vì vấn đề đền bù giải phóng mặt bằng chưa thỏa đáng. Để giải quyết, chính quyền địa phương tổ chức các buổi đối thoại công khai giữa chủ đầu tư và người dân, lắng nghe ý kiến và điều chỉnh phương án đền bù. Việc làm này thể hiện sự vận dụng nguyên tắc quản lý nào?",
+                                    "options": [
+                                        {
+                                            "content": "Quản lý theo ngành"
+                                        },
+                                        {
+                                            "content": "Tiết kiệm và hiệu quả"
+                                        },
+                                        {
+                                            "content": "Tập trung dân chủ"
+                                        },
+                                        {
+                                            "content": "Kết hợp hài hoà các loại lợi ích"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Nguyên tắc tập trung dân chủ đòi hỏi khi giải quyết vấn đề phải dựa trên ý kiến, nguyện vọng của các đối tượng liên quan (dân chủ), đồng thời vẫn phải có sự quản lý tập trung của chính quyền để đưa ra quyết định cuối cùng. Việc đối thoại, lắng nghe ý kiến người dân là biểu hiện của vế \"dân chủ\"."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 8,
+                            "qaIndex": 9,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179357
+                            },
+                            "qa": {
+                                "id": 2179357,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Sự khác biệt về phạm vi giữa \"kế hoạch đầu tư theo dự án\" và \"kế hoạch đầu tư theo chương trình\" là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Kế hoạch theo dự án có phạm vi thời gian dài hơn."
+                                        },
+                                        {
+                                            "content": "Kế hoạch theo dự án chỉ áp dụng cho vốn ngân sách, còn theo chương trình áp dụng cho vốn tư nhân."
+                                        },
+                                        {
+                                            "content": "Kế hoạch theo chương trình là tập hợp, tổng hợp của nhiều kế hoạch theo dự án nhằm thực hiện một mục tiêu lớn hơn."
+                                        },
+                                        {
+                                            "content": "Không có sự khác biệt nào, chúng là hai tên gọi khác nhau của cùng một loại kế hoạch."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Một chương trình phát triển (ví dụ: Chương trình điện khí hóa nông thôn) bao gồm nhiều dự án thành phần (ví dụ: dự án xây dựng lưới điện cho xã A, xã B...). Do đó, kế hoạch đầu tư theo chương trình có phạm vi rộng hơn, mang tính tổng hợp và chiến lược hơn so với kế hoạch của từng dự án riêng lẻ."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 9,
+                            "qaIndex": 10,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179358
+                            },
+                            "qa": {
+                                "id": 2179358,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Doanh nghiệp X có bảng cân đối vốn và nguồn vốn đầu tư phát triển dự kiến như sau: Tổng nhu cầu vốn là 1.200 tỷ. Nguồn vốn tự có gồm Lợi nhuận để lại 400 tỷ và Khấu hao 250 tỷ. Nguồn vay ngân hàng thương mại đã ký kết là 300 tỷ. Doanh nghiệp cần huy động thêm từ các nguồn khác (phát hành cổ phiếu, vay ưu đãi...) là bao nhiêu để đảm bảo kế hoạch?",
+                                    "options": [
+                                        {
+                                            "content": "550 tỷ"
+                                        },
+                                        {
+                                            "content": "250 tỷ"
+                                        },
+                                        {
+                                            "content": "950 tỷ"
+                                        },
+                                        {
+                                            "content": "650 tỷ"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh t&#x1ed5;ng ngu&#x1ed3;n v&#x1ed1;n &#x111;&#xe3; c&#xf3; v&#xe0; &#x111;&#xe3; ch&#x1eaf;c ch&#x1eaf;n huy &#x111;&#x1ed9;ng &#x111;&#x1b0;&#x1ee3;c.&#xa0;<script type=\"math/tex\">\\text{Tổng nguồn vốn đã có} = \\text{Lợi nhuận} + \\text{Khấu hao} + \\text{Vay TM} = 400 + 250 + 300 = 950 \\text{ tỷ}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh ph&#x1ea7;n v&#x1ed1;n c&#xf2;n thi&#x1ebf;u c&#x1ea7;n huy &#x111;&#x1ed9;ng th&#xea;m.&#xa0;<script type=\"math/tex\">\\text{Vốn cần huy động thêm} = \\text{Tổng nhu cầu vốn} - \\text{Tổng nguồn vốn đã có} = 1.200 - 950 = 250 \\text{ tỷ}</script></p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:31:32.737+00:00"
+                            },
+                            "sortIndex": 10,
+                            "qaIndex": 11,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179359
+                            },
+                            "qa": {
+                                "id": 2179359,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc nhà nước sử dụng hệ thống quy hoạch (quy hoạch sử dụng đất, quy hoạch xây dựng, quy hoạch ngành) để định hướng và điều tiết các hoạt động đầu tư trên toàn lãnh thổ thuộc nhóm công cụ quản lý nào?",
+                                    "options": [
+                                        {
+                                            "content": "Công cụ chính sách và đòn bẩy kinh tế"
+                                        },
+                                        {
+                                            "content": "Các quy hoạch tổng thể và chi tiết"
+                                        },
+                                        {
+                                            "content": "Các hợp đồng kinh tế"
+                                        },
+                                        {
+                                            "content": "Hệ thống thông tin"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Quy hoạch là một công cụ quản lý mang tính định hướng dài hạn, giúp nhà nước sắp xếp, phân bổ các hoạt động kinh tế-xã hội, trong đó có đầu tư, một cách hợp lý theo không gian và thời gian, tránh sự phát triển tự phát, chồng chéo."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 11,
+                            "qaIndex": 12,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179360
+                            },
+                            "qa": {
+                                "id": 2179360,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một quốc gia trong thời kỳ 2016-2020 đã đầu tư tổng cộng 800 tỷ USD và GDP trong thời kỳ này đã tăng từ 2.000 tỷ USD lên 2.200 tỷ USD. Giả sử toàn bộ mức tăng GDP này là do đầu tư tạo ra, hệ số ICOR của quốc gia trong thời kỳ này là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "0.25"
+                                        },
+                                        {
+                                            "content": "2.75"
+                                        },
+                                        {
+                                            "content": "3.64"
+                                        },
+                                        {
+                                            "content": "4.0"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh m&#x1ee9;c t&#x103;ng tr&#x1b0;&#x1edf;ng GDP tuy&#x1ec7;t &#x111;&#x1ed1;i.&#xa0;<script type=\"math/tex\">\\Delta \\text{GDP} = 2.200 - 2.000 = 200 \\text{ tỷ USD}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh h&#x1ec7; s&#x1ed1; ICOR.&#xa0;<script type=\"math/tex\">\\text{ICOR} = \\frac{\\text{Tổng vốn đầu tư}}{\\Delta \\text{GDP}} = \\frac{800 \\text{ tỷ USD}}{200 \\text{ tỷ USD}} = 4.0</script></p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:32:42.430+00:00"
+                            },
+                            "sortIndex": 12,
+                            "qaIndex": 13,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179361
+                            },
+                            "qa": {
+                                "id": 2179361,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc lập kế hoạch đầu tư phải \"đảm bảo tính khoa học, đồng bộ, kịp thời và linh hoạt\". Yếu tố \"linh hoạt\" có ý nghĩa quan trọng nhất trong bối cảnh nào?",
+                                    "options": [
+                                        {
+                                            "content": "Khi nền kinh tế được quản lý theo cơ chế kế hoạch hóa tập trung, ít biến động."
+                                        },
+                                        {
+                                            "content": "Khi môi trường kinh doanh và các điều kiện thực hiện (nguồn lực, nhu cầu) có sự thay đổi so với dự kiến ban đầu."
+                                        },
+                                        {
+                                            "content": "Khi dự án đã hoàn thành và đi vào hoạt động."
+                                        },
+                                        {
+                                            "content": "Khi chỉ có một nguồn vốn duy nhất là ngân sách nhà nước."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Tính linh hoạt của kế hoạch thể hiện ở khả năng điều chỉnh khi có những thay đổi từ môi trường bên ngoài (thị trường, chính sách) hoặc từ bên trong (nguồn lực, công nghệ). Trong bối cảnh kinh tế thị trường luôn biến động, tính linh hoạt là yếu tố sống còn để kế hoạch không bị lạc hậu và vẫn đảm bảo hiệu quả."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 13,
+                            "qaIndex": 14,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179362
+                            },
+                            "qa": {
+                                "id": 2179362,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Chính phủ quyết định tăng tỷ trọng đầu tư cho vùng Tây Nguyên, vốn là vùng còn nhiều khó khăn nhưng có tiềm năng lớn về cây công nghiệp và năng lượng tái tạo. Mục tiêu là rút ngắn khoảng cách phát triển so với các vùng kinh tế trọng điểm. Đây là một nỗ lực nhằm chuyển dịch loại cơ cấu đầu tư nào?",
+                                    "options": [
+                                        {
+                                            "content": "Cơ cấu vốn đầu tư (kỹ thuật)"
+                                        },
+                                        {
+                                            "content": "Cơ cấu đầu tư phát triển theo địa phương, vùng lãnh thổ"
+                                        },
+                                        {
+                                            "content": "Cơ cấu đầu tư theo nguồn vốn"
+                                        },
+                                        {
+                                            "content": "Cơ cấu đầu tư theo ngành trong nội bộ vùng"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Quyết định này liên quan trực tiếp đến việc phân bổ lại nguồn lực đầu tư giữa các vùng không gian khác nhau trong một quốc gia. Đây là biểu hiện của việc hoạch định và chuyển dịch cơ cấu đầu tư theo địa phương, vùng lãnh thổ."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 14,
+                            "qaIndex": 15,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179363
+                            },
+                            "qa": {
+                                "id": 2179363,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có kế hoạch tài chính như sau: Tổng giá trị khối lượng cần thực hiện trong năm là 1.000 tỷ đồng. Giá trị khối lượng dở dang từ năm trước chuyển sang là 150 tỷ đồng. Dự kiến đến cuối năm, giá trị khối lượng dở dang sẽ là 250 tỷ đồng. Giá trị khối lượng hoàn thành và đủ điều kiện thanh toán trong năm là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "1.100 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "1.400 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "900 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "1.000 tỷ đồng"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Giá trị khối lượng đủ điều kiện thanh toán trong năm được tính bằng công thức:\n<script type=\"math/tex\">\\text{Giá trị thanh toán} = \\text{Giá trị dở dang đầu kỳ} + \\text{Giá trị kế hoạch thực hiện trong kỳ} - \\text{Giá trị dở dang cuối kỳ}</script>\n<script type=\"math/tex\">= 150 + 1.000 - 250 = 900 \\text{ tỷ đồng}</script>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 15,
+                            "qaIndex": 16,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179364
+                            },
+                            "qa": {
+                                "id": 2179364,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một doanh nghiệp khi lập dự án đầu tư đã dành một khoản chi phí đáng kể để khảo sát thị trường, phân tích đối thủ cạnh tranh, và đánh giá tác động môi trường. Các chi phí này thuộc giai đoạn nào của quá trình đầu tư theo dự án?",
+                                    "options": [
+                                        {
+                                            "content": "Giai đoạn vận hành kết quả đầu tư"
+                                        },
+                                        {
+                                            "content": "Giai đoạn chuẩn bị đầu tư"
+                                        },
+                                        {
+                                            "content": "Giai đoạn thực hiện đầu tư"
+                                        },
+                                        {
+                                            "content": "Giai đoạn kết thúc dự án"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Giai đoạn chuẩn bị đầu tư bao gồm tất cả các công việc từ khi hình thành ý tưởng đến trước khi ra quyết định đầu tư và triển khai xây dựng. Các hoạt động như nghiên cứu, khảo sát, lập dự án tiền khả thi và khả thi đều thuộc giai đoạn này."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 16,
+                            "qaIndex": 17,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179365
+                            },
+                            "qa": {
+                                "id": 2179365,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Trong quản lý nhà nước về đầu tư, Bộ Tài chính và Bộ Kế hoạch và Đầu tư có chức năng khác nhau. Sự khác biệt cơ bản nhất là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Bộ Tài chính quản lý vốn tư nhân, Bộ Kế hoạch và Đầu tư quản lý vốn nhà nước."
+                                        },
+                                        {
+                                            "content": "Bộ Kế hoạch và Đầu tư chủ trì về chiến lược, quy hoạch, thủ tục đầu tư chung, trong khi Bộ Tài chính chủ trì về các chính sách tài chính (thuế, phí) và quản lý tài chính nhà nước liên quan đến đầu tư."
+                                        },
+                                        {
+                                            "content": "Bộ Tài chính chỉ làm việc với các dự án có vốn nước ngoài."
+                                        },
+                                        {
+                                            "content": "Bộ Kế hoạch và Đầu tư chỉ quản lý các dự án hạ tầng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đây là sự phân công chức năng cốt lõi. Bộ Kế hoạch và Đầu tư là cơ quan tổng hợp, quản lý chung về quy hoạch, kế hoạch và thủ tục đầu tư. Bộ Tài chính tập trung vào khía cạnh \"tiền\", bao gồm chính sách tài chính, cân đối ngân sách cho đầu tư, quản lý các ưu đãi về thuế, phí."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 17,
+                            "qaIndex": 18,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179366
+                            },
+                            "qa": {
+                                "id": 2179366,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có tổng vốn đầu tư là 2.000 tỷ đồng. Cơ cấu vốn như sau: Vốn tự có 30%, Vốn vay thương mại 50%, Vốn vay ưu đãi 20%. Nếu lãi suất vay thương mại là 10%/năm và lãi suất vay ưu đãi là 6%/năm, tổng chi phí lãi vay mà dự án phải trả trong năm đầu tiên là bao nhiêu (giả sử giải ngân toàn bộ từ đầu năm)?",
+                                    "options": [
+                                        {
+                                            "content": "160 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "124 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "200 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "100 tỷ đồng"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh to&#xe1;n s&#x1ed1; v&#x1ed1;n vay cho t&#x1eeb;ng lo&#x1ea1;i.&#xa0;<script type=\"math/tex\">\\text{Vốn vay thương mại} = 2.000 \\text{ tỷ} \\times 50\\% = 1.000 \\text{ tỷ}</script>&#xa0;<script type=\"math/tex\">\\text{Vốn vay ưu đãi} = 2.000 \\text{ tỷ} \\times 20\\% = 400 \\text{ tỷ}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh l&#xe3;i vay cho t&#x1eeb;ng kho&#x1ea3;n.&#xa0;<script type=\"math/tex\">\\text{Lãi vay thương mại} = 1.000 \\text{ tỷ} \\times 10\\% = 100 \\text{ tỷ}</script>&#xa0;<script type=\"math/tex\">\\text{Lãi vay ưu đãi} = 400 \\text{ tỷ} \\times 6\\% = 24 \\text{ tỷ}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: T&#xed;nh t&#x1ed5;ng chi ph&#xed; l&#xe3;i vay.&#xa0;<script type=\"math/tex\">\\text{Tổng lãi vay} = 100 + 24 = 124 \\text{ tỷ đồng}</script></p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:32:55.062+00:00"
+                            },
+                            "sortIndex": 18,
+                            "qaIndex": 19,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179367
+                            },
+                            "qa": {
+                                "id": 2179367,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi nói \"chuyển dịch cơ cấu đầu tư có ảnh hưởng quan trọng đến đổi mới cơ cấu kinh tế\", điều này có nghĩa là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Cơ cấu kinh tế quyết định hoàn toàn cơ cấu đầu tư."
+                                        },
+                                        {
+                                            "content": "Đầu tư vào ngành nào thì sẽ làm tăng tỷ trọng của ngành đó trong nền kinh tế, từ đó làm thay đổi cơ cấu kinh tế."
+                                        },
+                                        {
+                                            "content": "Hai khái niệm này không liên quan đến nhau."
+                                        },
+                                        {
+                                            "content": "Chuyển dịch cơ cấu đầu tư chỉ làm thay đổi quy mô, không làm thay đổi chất lượng của nền kinh tế."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đầu tư là yếu tố quyết định việc tạo ra năng lực sản xuất mới. Khi dòng vốn đầu tư được ưu tiên chảy vào một ngành hay lĩnh vực nào đó, nó sẽ giúp ngành/lĩnh vực đó phát triển nhanh hơn, tăng tỷ trọng đóng góp vào GDP và làm thay đổi mối tương quan giữa các ngành. Đây chính là quá trình đổi mới cơ cấu kinh tế."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 19,
+                            "qaIndex": 20,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179368
+                            },
+                            "qa": {
+                                "id": 2179368,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Đầu tư sử dụng nhiều loại nguồn vốn... Quản lý đầu tư là nhằm sử dụng hợp lý, tiết kiệm và khai thác có hiệu quả từng loại nguồn vốn, tài nguyên thiên nhiên, đất đai, lao động và các tiềm năng khác.\" Nội dung này thuộc về mục tiêu nào của quản lý đầu tư vĩ mô?",
+                                    "options": [
+                                        {
+                                            "content": "Thực hiện đúng quy định pháp luật."
+                                        },
+                                        {
+                                            "content": "Huy động tối đa và sử dụng hiệu quả cao các nguồn lực."
+                                        },
+                                        {
+                                            "content": "Thực hiện thành công chiến lược phát triển kinh tế - xã hội."
+                                        },
+                                        {
+                                            "content": "Nâng cao hiệu quả sản xuất kinh doanh của doanh nghiệp."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đoạn trích này mô tả trực tiếp mục tiêu huy động và sử dụng các nguồn lực (vốn, tài nguyên, lao động) một cách hiệu quả, tiết kiệm, là một trong ba mục tiêu chính của quản lý đầu tư ở tầm vĩ mô."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 20,
+                            "qaIndex": 21,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179369
+                            },
+                            "qa": {
+                                "id": 2179369,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một nền kinh tế dự kiến tổng vốn đầu tư toàn xã hội trong năm tới là 1.500 nghìn tỷ đồng. Mục tiêu tăng trưởng GDP là 6%. Để đạt được mục tiêu này, hệ số ICOR trung bình của nền kinh tế phải ở mức tối đa là bao nhiêu? (Giả sử toàn bộ vốn đầu tư đóng góp vào tăng trưởng và GDP năm hiện tại là 20.000 nghìn tỷ đồng).",
+                                    "options": [
+                                        {
+                                            "content": "3.6"
+                                        },
+                                        {
+                                            "content": "1.25"
+                                        },
+                                        {
+                                            "content": "4.0"
+                                        },
+                                        {
+                                            "content": "1.25%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh m&#x1ee9;c t&#x103;ng tr&#x1b0;&#x1edf;ng GDP tuy&#x1ec7;t &#x111;&#x1ed1;i.&#xa0;<script type=\"math/tex\">\\Delta \\text{GDP} = \\text{GDP hiện tại} \\times \\text{Tốc độ tăng trưởng} = 20.000 \\times 6\\% = 1.200 \\text{ nghìn tỷ đồng}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh h&#x1ec7; s&#x1ed1; ICOR.&#xa0;<script type=\"math/tex\">\\text{ICOR} = \\frac{\\text{Tổng vốn đầu tư}}{\\Delta \\text{GDP}} = \\frac{1.500}{1.200} = 1.25</script>&#xa0;</p><p>L&#x1b0;u &#xfd;: K&#x1ebf;t qu&#x1ea3; ICOR = 1.25 l&#xe0; r&#x1ea5;t th&#x1ea5;p, cho th&#x1ea5;y m&#x1ed9;t hi&#x1ec7;u qu&#x1ea3; s&#x1eed; d&#x1ee5;ng v&#x1ed1;n c&#x1ef1;c k&#x1ef3; cao, th&#x1b0;&#x1edd;ng kh&#xf4;ng th&#x1ef1;c t&#x1ebf; nh&#x1b0;ng &#x111;&#xe2;y l&#xe0; k&#x1ebf;t qu&#x1ea3; t&#xed;nh to&#xe1;n d&#x1ef1;a tr&#xea;n s&#x1ed1; li&#x1ec7;u c&#x1ee7;a b&#xe0;i to&#xe1;n.</p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:33:41.015+00:00"
+                            },
+                            "sortIndex": 21,
+                            "qaIndex": 22,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179370
+                            },
+                            "qa": {
+                                "id": 2179370,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án đầu tư xây dựng nhà máy sản xuất có tổng chi phí là 800 tỷ đồng, trong đó chi phí xây lắp là 300 tỷ, chi phí thiết bị là 400 tỷ, chi phí khác là 100 tỷ. \"Cơ cấu kỹ thuật của vốn đầu tư\" trong trường hợp này là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Tỷ lệ giữa vốn trong nước và vốn nước ngoài."
+                                        },
+                                        {
+                                            "content": "Tỷ lệ giữa vốn ngắn hạn và vốn dài hạn."
+                                        },
+                                        {
+                                            "content": "Tỷ lệ giữa vốn chủ sở hữu và vốn vay."
+                                        },
+                                        {
+                                            "content": "Tỷ lệ 37.5% (Xây lắp) - 50% (Thiết bị) - 12.5% (Khác)."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "<p>C&#x1a1; c&#x1ea5;u k&#x1ef9; thu&#x1ead;t c&#x1ee7;a v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; th&#x1ec3; hi&#x1ec7;n t&#x1ef7; tr&#x1ecd;ng c&#x1ee7;a c&#xe1;c th&#xe0;nh ph&#x1ea7;n chi ph&#xed; ch&#xed;nh t&#x1ea1;o ra t&#xe0;i s&#x1ea3;n c&#x1ed1; &#x111;&#x1ecb;nh, bao g&#x1ed3;m v&#x1ed1;n x&#xe2;y l&#x1eaf;p, v&#x1ed1;n thi&#x1ebf;t b&#x1ecb; v&#xe0; c&#xe1;c chi ph&#xed; kh&#xe1;c li&#xea;n quan.&#xa0;</p><p>T&#xed;nh to&#xe1;n t&#x1ef7; tr&#x1ecd;ng:&#xa0;<script type=\"math/tex\">\\text{Tỷ trọng Xây lắp} = \\frac{300}{800} = 37.5\\%</script>&#xa0;<script type=\"math/tex\">\\text{Tỷ trọng Thiết bị} = \\frac{400}{800} = 50\\%</script>&#xa0;<script type=\"math/tex\">\\text{Tỷ trọng Khác} = \\frac{100}{800} = 12.5\\%</script></p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:33:46.057+00:00"
+                            },
+                            "sortIndex": 22,
+                            "qaIndex": 23,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179371
+                            },
+                            "qa": {
+                                "id": 2179371,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Tại sao nguyên tắc \"coi trọng kế hoạch dự báo\" lại đặc biệt quan trọng khi lập kế hoạch đầu tư trong cơ chế thị trường?",
+                                    "options": [
+                                        {
+                                            "content": "Vì trong cơ chế thị trường, không cần phải lập kế hoạch."
+                                        },
+                                        {
+                                            "content": "Vì kế hoạch trong cơ chế thị trường chủ yếu mang tính pháp lệnh, bắt buộc."
+                                        },
+                                        {
+                                            "content": "Vì cơ chế thị trường luôn biến động, dự báo giúp nhận diện các xu hướng cung-cầu, công nghệ, rủi ro để kế hoạch có tính khoa học và khả thi."
+                                        },
+                                        {
+                                            "content": "Vì dự báo chỉ cần thiết cho các dự án của nhà nước."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Khác với cơ chế tập trung, cơ chế thị trường có tính bất định và biến động cao. Do đó, công tác dự báo (dự báo thị trường, công nghệ, nguồn vốn...) trở thành công cụ thiết yếu để giúp các nhà quản lý đưa ra các kế hoạch đầu tư có cơ sở khoa học, đón đầu xu hướng và hạn chế rủi ro."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 23,
+                            "qaIndex": 24,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179372
+                            },
+                            "qa": {
+                                "id": 2179372,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án yêu cầu đầu tư 1.000 tỷ đồng. Doanh nghiệp chỉ có 400 tỷ vốn tự có. Ngân hàng đồng ý cho vay 60% chi phí thiết bị, biết rằng chi phí thiết bị chiếm 50% tổng vốn đầu tư. Phần vốn còn lại doanh nghiệp phải huy động từ nguồn khác là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "300 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "500 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "600 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "400 tỷ đồng"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh chi ph&#xed; thi&#x1ebf;t b&#x1ecb;.&#xa0;<script type=\"math/tex\">\\text{Chi phí thiết bị} = 1.000 \\text{ tỷ} \\times 50\\% = 500 \\text{ tỷ}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh s&#x1ed1; v&#x1ed1;n ng&#xe2;n h&#xe0;ng cho vay.&#xa0;<script type=\"math/tex\">\\text{Vốn vay ngân hàng} = 500 \\text{ tỷ} \\times 60\\% = 300 \\text{ tỷ}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: T&#xed;nh t&#x1ed5;ng ngu&#x1ed3;n v&#x1ed1;n &#x111;&#xe3; c&#xf3;.&#xa0;<script type=\"math/tex\">\\text{Tổng vốn đã có} = \\text{Vốn tự có} + \\text{Vốn vay ngân hàng} = 400 + 300 = 700 \\text{ tỷ}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 4: T&#xed;nh ph&#x1ea7;n v&#x1ed1;n c&#xf2;n thi&#x1ebf;u.&#xa0;<script type=\"math/tex\">\\text{Vốn còn thiếu} = \\text{Tổng vốn đầu tư} - \\text{Tổng vốn đã có} = 1.000 - 700 = 300 \\text{ tỷ}</script></p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:33:55.101+00:00"
+                            },
+                            "sortIndex": 24,
+                            "qaIndex": 25,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179373
+                            },
+                            "qa": {
+                                "id": 2179373,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc xây dựng một chiến lược đầu tư dựa trên chiến lược sản xuất kinh doanh của doanh nghiệp là bước thứ mấy trong trình tự lập kế hoạch đầu tư ở cấp cơ sở?",
+                                    "options": [
+                                        {
+                                            "content": "Bước 1"
+                                        },
+                                        {
+                                            "content": "Bước 4"
+                                        },
+                                        {
+                                            "content": "Bước 2"
+                                        },
+                                        {
+                                            "content": "Bước 6"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Theo trình tự lập kế hoạch đầu tư ở cấp cơ sở, sau khi đã xác định nhu cầu thị trường (Bước 1), xác định khả năng cung của đối thủ (Bước 2) và đánh giá năng lực nội tại (Bước 3), doanh nghiệp sẽ tiến hành xây dựng chiến lược đầu tư (Bước 4) để định hướng cho các hoạt động tiếp theo."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 25,
+                            "qaIndex": 26,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179374
+                            },
+                            "qa": {
+                                "id": 2179374,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một doanh nghiệp FDI (có vốn đầu tư nước ngoài) muốn thực hiện dự án xây dựng và kinh doanh sân golf, một lĩnh vực thuộc nhóm đầu tư có điều kiện. Theo nguyên tắc phân cấp, cơ quan nào có thể sẽ là cấp có thẩm quyền cuối cùng để chấp thuận chủ trương đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Thủ tướng Chính phủ"
+                                        },
+                                        {
+                                            "content": "Ủy ban nhân dân cấp tỉnh"
+                                        },
+                                        {
+                                            "content": "Bộ Văn hóa, Thể thao và Du lịch"
+                                        },
+                                        {
+                                            "content": "Ban quản lý khu công nghiệp"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Kinh doanh sân golf (casino) là một lĩnh vực đầu tư nhạy cảm, có điều kiện và thường được quy định chặt chẽ. Các dự án trong lĩnh vực này, đặc biệt là có yếu tố nước ngoài, thường phải trình lên cấp cao nhất là Thủ tướng Chính phủ để xem xét, chấp thuận chủ trương đầu tư nhằm đảm bảo sự quản lý thống nhất và chặt chẽ trên toàn quốc."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 26,
+                            "qaIndex": 27,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179375
+                            },
+                            "qa": {
+                                "id": 2179375,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án đầu tư có tổng vốn 100 triệu USD. Tỷ lệ vốn vay là 70%. Lãi suất vay trung bình là 5%/năm. Dự kiến dự án tạo ra lợi nhuận trước thuế và lãi vay (EBIT) hàng năm là 15 triệu USD. Tỷ suất lợi nhuận trên tổng vốn đầu tư (ROI) và tỷ suất lợi nhuận trên vốn chủ sở hữu (ROE) của dự án lần lượt là bao nhiêu? (Bỏ qua thuế).",
+                                    "options": [
+                                        {
+                                            "content": "ROI = 15%, ROE = 38.33%"
+                                        },
+                                        {
+                                            "content": "ROI = 20%, ROE = 50%"
+                                        },
+                                        {
+                                            "content": "ROI = 15%, ROE = 33.33%"
+                                        },
+                                        {
+                                            "content": "ROI = 11.5%, ROE = 38.33%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: Ph&#xe2;n t&#xed;ch c&#x1a1; c&#x1ea5;u v&#x1ed1;n.&#xa0;<script type=\"math/tex\">\\text{Vốn vay} = 100 \\times 70\\% = 70 \\text{ triệu USD}</script>&#xa0;<script type=\"math/tex\">\\text{Vốn chủ sở hữu} = 100 - 70 = 30 \\text{ triệu USD}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh chi ph&#xed; l&#xe3;i vay.&#xa0;<script type=\"math/tex\">\\text{Lãi vay} = 70 \\times 5\\% = 3.5 \\text{ triệu USD}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: T&#xed;nh l&#x1ee3;i nhu&#x1ead;n r&#xf2;ng (l&#x1ee3;i nhu&#x1ead;n sau l&#xe3;i vay, b&#x1ecf; qua thu&#x1ebf;).&#xa0;<script type=\"math/tex\">\\text{Lợi nhuận ròng} = \\text{EBIT} - \\text{Lãi vay} = 15 - 3.5 = 11.5 \\text{ triệu USD}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 4: T&#xed;nh c&#xe1;c t&#x1ef7; su&#x1ea5;t.&#xa0;<script type=\"math/tex\">\\text{ROI} = \\frac{\\text{Lợi nhuận ròng}}{\\text{Tổng vốn đầu tư}} = \\frac{11.5}{100} = 11.5\\%</script>&#xa0;<script type=\"math/tex\">\\text{ROE} = \\frac{\\text{Lợi nhuận ròng}}{\\text{Vốn chủ sở hữu}} = \\frac{11.5}{30} \\approx 38.33\\%</script></p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:34:06.939+00:00"
+                            },
+                            "sortIndex": 27,
+                            "qaIndex": 28,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179376
+                            },
+                            "qa": {
+                                "id": 2179376,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Nguyên tắc quản lý \"tiết kiệm và hiệu quả\" trong đầu tư đối với toàn xã hội được thể hiện tập trung nhất ở khía cạnh nào?",
+                                    "options": [
+                                        {
+                                            "content": "Đạt được lợi nhuận cao nhất cho một doanh nghiệp cụ thể."
+                                        },
+                                        {
+                                            "content": "Hoàn thành dự án với chi phí thấp nhất mà không cần quan tâm đến chất lượng."
+                                        },
+                                        {
+                                            "content": "Gia tăng sản phẩm quốc nội (GDP), phúc lợi công cộng và bảo vệ môi trường với nguồn lực đầu tư hợp lý."
+                                        },
+                                        {
+                                            "content": "Tối đa hóa nguồn thu từ thuế của chính phủ."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Đối với toàn xã hội, \"tiết kiệm và hiệu quả\" không chỉ đo bằng lợi nhuận tài chính mà phải được xem xét một cách toàn diện, bao gồm sự tăng trưởng kinh tế chung (GDP), sự cải thiện đời sống người dân (phúc lợi công cộng), và sự phát triển bền vững (bảo vệ môi trường)."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 28,
+                            "qaIndex": 29,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179377
+                            },
+                            "qa": {
+                                "id": 2179377,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Trong bối cảnh cách mạng công nghiệp 4.0, một quốc gia chủ trương dịch chuyển cơ cấu đầu tư theo hướng ưu tiên cho các ngành kinh tế số, trí tuệ nhân tạo và tự động hóa. Động lực chính của sự chuyển dịch cơ cấu đầu tư này đến từ nhân tố nào?",
+                                    "options": [
+                                        {
+                                            "content": "Sự thay đổi trong quan điểm, chiến lược phát triển của đất nước."
+                                        },
+                                        {
+                                            "content": "Trình độ phát triển của lực lượng sản xuất và các thành tựu khoa học kỹ thuật."
+                                        },
+                                        {
+                                            "content": "Nhu cầu tiêu dùng truyền thống của xã hội."
+                                        },
+                                        {
+                                            "content": "Cơ chế quản lý bao cấp."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Sự bùng nổ của cách mạng khoa học kỹ thuật và sự phát triển của lực lượng sản xuất (như công nghệ số, AI) tạo ra các cơ hội và phương thức sản xuất mới. Điều này buộc các quốc gia phải điều chỉnh cơ cấu đầu tư để bắt kịp xu thế, tận dụng lợi thế công nghệ và nâng cao năng lực cạnh tranh."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 29,
+                            "qaIndex": 30,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179378
+                            },
+                            "qa": {
+                                "id": 2179378,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Doanh nghiệp A dự kiến đầu tư vào 1 dự án cần 600 tỷ đồng vốn. Quỹ khấu hao hàng năm là 50 tỷ, lợi nhuận giữ lại hàng năm 70 tỷ. Doanh nghiệp có thể vay tối đa 300 tỷ. Để thực hiện dự án trong 1 năm thì không đủ vốn. Nếu doanh nghiệp quyết định tích lũy vốn trong 2 năm rồi mới đầu tư (giả sử các chỉ số không đổi), thì sau 2 năm họ cần vay thêm bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "300 tỷ"
+                                        },
+                                        {
+                                            "content": "360 tỷ"
+                                        },
+                                        {
+                                            "content": "240 tỷ"
+                                        },
+                                        {
+                                            "content": "600 tỷ"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh t&#x1ed5;ng v&#x1ed1;n t&#x1ef1; c&#xf3; t&#xed;ch l&#x169;y &#x111;&#x1b0;&#x1ee3;c trong 2 n&#x103;m.&#xa0;<script type=\"math/tex\">\\text{Vốn tự có 1 năm} = \\text{Khấu hao} + \\text{Lợi nhuận} = 50 + 70 = 120 \\text{ tỷ}</script>&#xa0;<script type=\"math/tex\">\\text{Vốn tự có sau 2 năm} = 120 \\times 2 = 240 \\text{ tỷ}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh ph&#x1ea7;n v&#x1ed1;n c&#xf2;n thi&#x1ebf;u sau khi &#x111;&#xe3; t&#xed;ch l&#x169;y 2 n&#x103;m.&#xa0;<script type=\"math/tex\">\\text{Vốn còn thiếu} = \\text{Tổng nhu cầu} - \\text{Vốn tự có tích lũy} = 600 - 240 = 360 \\text{ tỷ}</script>&#xa0;</p><p>Ph&#x1ea7;n v&#x1ed1;n c&#xf2;n thi&#x1ebf;u n&#xe0;y s&#x1ebd; c&#x1ea7;n &#x111;&#x1b0;&#x1ee3;c huy &#x111;&#x1ed9;ng t&#x1eeb; ngu&#x1ed3;n vay ho&#x1eb7;c c&#xe1;c ngu&#x1ed3;n kh&#xe1;c.</p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:34:23.560+00:00"
+                            },
+                            "sortIndex": 30,
+                            "qaIndex": 31,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179379
+                            },
+                            "qa": {
+                                "id": 2179379,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Vai trò của \"danh mục các dự án đầu tư\" như một công cụ quản lý của nhà nước là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Là một công cụ bắt buộc tất cả các doanh nghiệp phải đầu tư theo."
+                                        },
+                                        {
+                                            "content": "Là một công cụ để định hướng, công khai hóa các lĩnh vực, dự án mà nhà nước khuyến khích, ưu tiên hoặc kêu gọi đầu tư."
+                                        },
+                                        {
+                                            "content": "Là danh sách các dự án đã thất bại để các nhà đầu tư khác tránh."
+                                        },
+                                        {
+                                            "content": "Là danh sách các hợp đồng kinh tế đã được ký kết."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Nhà nước thường xây dựng và công bố các danh mục dự án (ví dụ: danh mục dự án quốc gia kêu gọi vốn FDI, danh mục dự án ưu đãi đầu tư...) để thông tin và định hướng cho các nhà đầu tư. Đây là một công cụ quản lý gián tiếp, giúp hướng dòng vốn xã hội vào các lĩnh vực phù hợp với chiến lược phát triển chung."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 31,
+                            "qaIndex": 32,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179380
+                            },
+                            "qa": {
+                                "id": 2179380,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi một dự án đầu tư vào khu công nghiệp, việc Ban Quản lý Khu công nghiệp là cơ quan cấp Giấy chứng nhận đầu tư thay vì Ủy ban nhân dân cấp tỉnh thể hiện điều gì trong công tác quản lý nhà nước?",
+                                    "options": [
+                                        {
+                                            "content": "Sự chồng chéo trong quản lý."
+                                        },
+                                        {
+                                            "content": "Sự phân cấp quản lý và cơ chế \"một cửa\" nhằm tạo thuận lợi cho nhà đầu tư."
+                                        },
+                                        {
+                                            "content": "Sự yếu kém của chính quyền cấp tỉnh."
+                                        },
+                                        {
+                                            "content": "Sự thiếu minh bạch trong thủ tục đầu tư."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đây là biểu hiện của việc phân cấp quản lý. Việc trao quyền cho Ban Quản lý Khu công nghiệp giúp thực hiện cơ chế \"một cửa, tại chỗ\", đơn giản hóa thủ tục, giảm thời gian và chi phí cho nhà đầu tư, qua đó cải thiện môi trường đầu tư và tăng tính hấp dẫn của các khu công nghiệp."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 32,
+                            "qaIndex": 33,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179381
+                            },
+                            "qa": {
+                                "id": 2179381,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một nền kinh tế có 3 ngành: Nông nghiệp (ICOR=2.5), Công nghiệp (ICOR=5.0), Dịch vụ (ICOR=4.0). Tỷ trọng vốn đầu tư phân bổ lần lượt là 20%, 50%, 30%. Giả định tốc độ tăng trưởng của mỗi ngành tỷ lệ nghịch với ICOR của nó. Hệ số ICOR trung bình của toàn nền kinh tế là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "3.83"
+                                        },
+                                        {
+                                            "content": "3.9"
+                                        },
+                                        {
+                                            "content": "4.1"
+                                        },
+                                        {
+                                            "content": "4.35"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<p>H&#x1ec7; s&#x1ed1; ICOR trung b&#xec;nh c&#x1ee7;a n&#x1ec1;n kinh t&#x1ebf; &#x111;&#x1b0;&#x1ee3;c t&#xed;nh b&#x1eb1;ng c&#xe1;ch l&#x1ea5;y trung b&#xec;nh c&#xf3; tr&#x1ecd;ng s&#x1ed1; c&#x1ee7;a c&#xe1;c ICOR ng&#xe0;nh, v&#x1edb;i tr&#x1ecd;ng s&#x1ed1; l&#xe0; t&#x1ef7; tr&#x1ecd;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; c&#x1ee7;a m&#x1ed7;i ng&#xe0;nh.&#xa0;<script type=\"math/tex\">\\text{ICOR}_{\\text{tb}} = \\sum (\\text{ICOR}_{\\text{ngành i}} \\times \\text{Tỷ trọng vốn}_{\\text{ngành i}})</script>&#xa0;<script type=\"math/tex\">= (2.5 \\times 20\\%) + (5.0 \\times 50\\%) + (4.0 \\times 30\\%)</script>&#xa0;<script type=\"math/tex\">= 0.5 + 2.5 + 1.2 = 4.2</script>&#xa0;</p><p>L&#x1b0;u &#xfd;: Gi&#x1ea3; &#x111;&#x1ecb;nh v&#x1ec1; t&#x1ed1;c &#x111;&#x1ed9; t&#x103;ng tr&#x1b0;&#x1edf;ng t&#x1ef7; l&#x1ec7; ngh&#x1ecb;ch v&#x1edb;i ICOR l&#xe0; &#x111;&#x1ec3; l&#xe0;m cho c&#xe2;u h&#x1ecf;i logic h&#x1a1;n nh&#x1b0;ng kh&#xf4;ng d&#xf9;ng &#x111;&#x1ebf;n trong ph&#xe9;p t&#xed;nh. Ph&#xe9;p t&#xed;nh ICOR trung b&#xec;nh ch&#x1ec9; d&#x1ef1;a v&#xe0;o c&#x1a1; c&#x1ea5;u v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0;.</p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:34:38.258+00:00"
+                            },
+                            "sortIndex": 33,
+                            "qaIndex": 34,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179382
+                            },
+                            "qa": {
+                                "id": 2179382,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Vận dụng tổng hợp các phương pháp quản lý\" là cần thiết vì lý do cơ bản nào?",
+                                    "options": [
+                                        {
+                                            "content": "Để làm cho quá trình quản lý trở nên phức tạp hơn."
+                                        },
+                                        {
+                                            "content": "Vì đối tượng quản lý là con người - một tổng hòa các mối quan hệ xã hội phức tạp, và các quy luật kinh tế tác động một cách hệ thống."
+                                        },
+                                        {
+                                            "content": "Vì mỗi phương pháp đều hoàn hảo và có thể áp dụng cho mọi tình huống."
+                                        },
+                                        {
+                                            "content": "Vì luật pháp yêu cầu phải sử dụng tất cả các phương pháp cùng lúc."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Lý do chính là sự phức tạp của đối tượng và khách thể quản lý. Con người bị chi phối bởi nhiều động cơ khác nhau (kinh tế, tâm lý, xã hội), đòi hỏi phải có sự tác động tổng hợp. Tương tự, các quy luật kinh tế vận hành đan xen, đòi hỏi các phương pháp quản lý (vốn là sự vận dụng các quy luật) phải được sử dụng kết hợp để đạt hiệu quả cao nhất."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 34,
+                            "qaIndex": 35,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179383
+                            },
+                            "qa": {
+                                "id": 2179383,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một công ty có kế hoạch đầu tư 1.500 tỷ đồng. Trong đó, vốn xây lắp chiếm 40%, vốn thiết bị 60%. Công ty vay được một khoản tín dụng ưu đãi bằng 25% giá trị vốn xây lắp. Phần vốn còn lại được tài trợ bởi vốn tự có và vay thương mại theo tỷ lệ 1:2. Hỏi công ty cần vay thương mại bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "900 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "1.350 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "450 tỷ đồng"
+                                        },
+                                        {
+                                            "content": "900 tỷ đồng"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh gi&#xe1; tr&#x1ecb; v&#x1ed1;n x&#xe2;y l&#x1eaf;p v&#xe0; v&#x1ed1;n thi&#x1ebf;t b&#x1ecb;.&#xa0;<script type=\"math/tex\">\\text{Vốn xây lắp} = 1.500 \\times 40\\% = 600 \\text{ tỷ}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh s&#x1ed1; v&#x1ed1;n vay &#x1b0;u &#x111;&#xe3;i.&#xa0;<script type=\"math/tex\">\\text{Vốn vay ưu đãi} = 600 \\times 25\\% = 150 \\text{ tỷ}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: T&#xed;nh ph&#x1ea7;n v&#x1ed1;n c&#xf2;n l&#x1ea1;i c&#x1ea7;n huy &#x111;&#x1ed9;ng.&#xa0;<script type=\"math/tex\">\\text{Vốn còn lại} = 1.500 - 150 = 1.350 \\text{ tỷ}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 4: Ph&#xe2;n b&#x1ed5; ph&#x1ea7;n v&#x1ed1;n c&#xf2;n l&#x1ea1;i theo t&#x1ef7; l&#x1ec7; 1:2. T&#x1ed5;ng s&#x1ed1; ph&#x1ea7;n b&#x1eb1;ng nhau l&#xe0; 1 + 2 = 3 ph&#x1ea7;n.&#xa0;</p><p>Gi&#xe1; tr&#x1ecb; m&#x1ed9;t ph&#x1ea7;n l&#xe0;&#xa0;<script type=\"math/tex\">\\frac{1.350}{3} = 450 \\text{ tỷ}</script>&#xa0;V&#x1ed1;n t&#x1ef1; c&#xf3; l&#xe0;&#xa0;<script type=\"math/tex\">450 \\times 1 = 450 \\text{ tỷ}</script>&#xa0;</p><p>V&#x1ed1;n vay th&#x1b0;&#x1a1;ng m&#x1ea1;i l&#xe0;&#xa0;<script type=\"math/tex\">450 \\times 2 = 900 \\text{ tỷ}</script></p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:35:00.069+00:00"
+                            },
+                            "sortIndex": 35,
+                            "qaIndex": 36,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179384
+                            },
+                            "qa": {
+                                "id": 2179384,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Sự ra đời của các loại hình kế hoạch đầu tư như \"kế hoạch định hướng\" trong cơ chế thị trường nhằm mục đích chính là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Xóa bỏ hoàn toàn vai trò quản lý của nhà nước."
+                                        },
+                                        {
+                                            "content": "Thay thế cho kế hoạch trực tiếp vì kế hoạch trực tiếp không còn hiệu quả."
+                                        },
+                                        {
+                                            "content": "Tôn trọng quyền tự chủ của doanh nghiệp, đồng thời vẫn định hướng các hoạt động đầu tư theo mục tiêu chung của xã hội thông qua các công cụ gián tiếp."
+                                        },
+                                        {
+                                            "content": "Buộc các doanh nghiệp tư nhân phải thực hiện chính xác các chỉ tiêu do nhà nước đề ra."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Kế hoạch định hướng là công cụ quản lý phù hợp với kinh tế thị trường. Nó không can thiệp trực tiếp, áp đặt chỉ tiêu lên doanh nghiệp, qua đó tôn trọng quyền tự chủ của họ. Tuy nhiên, thông qua các chính sách, đòn bẩy kinh tế, nhà nước vẫn có thể \"hướng\" các dòng vốn đầu tư vào những lĩnh vực cần thiết cho sự phát triển chung."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 36,
+                            "qaIndex": 37,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179385
+                            },
+                            "qa": {
+                                "id": 2179385,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án đầu tư có vốn 50 triệu USD, trong đó vốn chủ sở hữu là 20 triệu USD. Dự án dự kiến tạo ra dòng tiền ròng hàng năm là 10 triệu USD trong 5 năm. Nếu tỷ lệ chiết khấu là 10%, giá trị hiện tại ròng (NPV) của dự án là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "37.91 triệu USD"
+                                        },
+                                        {
+                                            "content": "-12.09 triệu USD"
+                                        },
+                                        {
+                                            "content": "50 triệu USD"
+                                        },
+                                        {
+                                            "content": "12.09 triệu USD"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>Gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i r&#xf2;ng (NPV) kh&#xf4;ng &#x111;&#x1b0;&#x1ee3;c &#x111;&#x1ec1; c&#x1ead;p c&#xf4;ng th&#x1ee9;c t&#xed;nh trong ch&#x1b0;&#x1a1;ng IV. Tuy nhi&#xea;n, n&#x1ebf;u gi&#x1ea3; &#x111;&#x1ecb;nh &#x111;&#xe2;y l&#xe0; m&#x1ed9;t c&#xe2;u h&#x1ecf;i m&#x1edf; r&#x1ed9;ng ki&#x1ebf;n th&#x1ee9;c t&#xe0;i ch&#xed;nh d&#x1ef1; &#xe1;n, c&#xe1;ch t&#xed;nh nh&#x1b0; sau:&#xa0;</p><p>B&#x1b0;&#x1edb;c 1: T&#xed;nh gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i c&#x1ee7;a d&#xf2;ng ti&#x1ec1;n &#x111;&#x1ec1;u.&#xa0;<script type=\"math/tex\">\\text{PV} = \\text{CF} \\times \\frac{1 - (1+r)^{-n}}{r} = 10 \\times \\frac{1 - (1+0.1)^{-5}}{0.1}</script>&#xa0;<script type=\"math/tex\">= 10 \\times \\frac{1 - 0.6209}{0.1} = 10 \\times 3.791 = 37.91 \\text{ triệu USD}</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh NPV.&#xa0;<script type=\"math/tex\">\\text{NPV} = \\text{PV} - \\text{Vốn đầu tư ban đầu} = 37.91 - 50 = -12.09 \\text{ triệu USD}</script>&#xa0;</p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:35:23.115+00:00"
+                            },
+                            "sortIndex": 37,
+                            "qaIndex": 38,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179386
+                            },
+                            "qa": {
+                                "id": 2179386,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc một bộ chuyên ngành (ví dụ: Bộ Nông nghiệp) xây dựng các quy hoạch phát triển cho ngành mình, đồng thời một tỉnh (ví dụ: tỉnh Lâm Đồng) cũng xây dựng quy hoạch phát triển kinh tế-xã hội của tỉnh, trong đó có lĩnh vực nông nghiệp công nghệ cao. Điều này đòi hỏi sự phối hợp chặt chẽ để đảm bảo sự thống nhất, tránh mâu thuẫn, là sự thể hiện của nguyên tắc quản lý nào?",
+                                    "options": [
+                                        {
+                                            "content": "Quản lý theo ngành kết hợp với quản lý theo địa phương và vùng lãnh thổ"
+                                        },
+                                        {
+                                            "content": "Tập trung dân chủ"
+                                        },
+                                        {
+                                            "content": "Kết hợp hài hòa các loại lợi ích"
+                                        },
+                                        {
+                                            "content": "Tiết kiệm và hiệu quả"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Tình huống này mô tả điển hình sự cần thiết của nguyên tắc kết hợp quản lý theo ngành và theo lãnh thổ. Quy hoạch của ngành nông nghiệp (ngành) phải được cụ thể hóa và hài hòa với quy hoạch của tỉnh Lâm Đồng (lãnh thổ) để đảm bảo tính đồng bộ và khả thi."
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:28:23.365+00:00"
+                            },
+                            "sortIndex": 38,
+                            "qaIndex": 39,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70102,
+                                "qaId": 2179387
+                            },
+                            "qa": {
+                                "id": 2179387,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một nền kinh tế có tỷ lệ đầu tư trên GDP là 35%. Tốc độ tăng trưởng GDP thực tế đạt được là 7%. Nếu năm tới, tỷ lệ đầu tư giảm xuống còn 32% nhưng chính phủ thực hiện các biện pháp cải thiện môi trường kinh doanh giúp hiệu quả sử dụng vốn tăng 10% (tức là ICOR giảm 10%), thì tốc độ tăng trưởng GDP dự kiến sẽ là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "7.11%"
+                                        },
+                                        {
+                                            "content": "6.4%"
+                                        },
+                                        {
+                                            "content": "7.0%"
+                                        },
+                                        {
+                                            "content": "7.7%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh h&#x1ec7; s&#x1ed1; ICOR c&#x1ee7;a n&#x103;m hi&#x1ec7;n t&#x1ea1;i.&#xa0;<script type=\"math/tex\">\\text{ICOR}_{\\text{hiện tại}} = \\frac{\\text{Tỷ lệ đầu tư}}{\\text{Tốc độ tăng trưởng}} = \\frac{35\\%}{7\\%} = 5.0</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh h&#x1ec7; s&#x1ed1; ICOR c&#x1ee7;a n&#x103;m t&#x1edb;i. Hi&#x1ec7;u qu&#x1ea3; t&#x103;ng 10% ngh&#x129;a l&#xe0; ICOR gi&#x1ea3;m 10%.&#xa0;<script type=\"math/tex\">\\text{ICOR}_{\\text{năm tới}} = 5.0 \\times (1 - 10\\%) = 5.0 \\times 0.9 = 4.5</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: T&#xed;nh t&#x1ed1;c &#x111;&#x1ed9; t&#x103;ng tr&#x1b0;&#x1edf;ng d&#x1ef1; ki&#x1ebf;n c&#x1ee7;a n&#x103;m t&#x1edb;i.&#xa0;<script type=\"math/tex\">\\text{Tốc độ tăng trưởng}_{\\text{dự kiến}} = \\frac{\\text{Tỷ lệ đầu tư}_{\\text{năm tới}}}{\\text{ICOR}_{\\text{năm tới}}} = \\frac{32\\%}{4.5} \\approx 7.11\\%</script></p>"
+                                },
+                                "createTime": "2025-07-07T02:28:23.365+00:00",
+                                "updateTime": "2025-07-07T02:35:29.155+00:00"
+                            },
+                            "sortIndex": 39,
+                            "qaIndex": 40,
+                            "score": 1.00,
+                            "refQAIds": []
+                        }
+                    ]
+                }
+            ]
+        },
+        "testTemplate": {
+            "clazz": "TestTemplate$HibernateProxy$fSYDxadZ",
+            "id": 29265,
+            "createTime": "2025-07-07T02:22:38.850+00:00",
+            "updateTime": "2025-10-16T08:27:18.322+00:00",
+            "attemptCount": 5,
+            "meta": {
+                "name": "Trắc nghiệm ôn tập kiến thức chương 4 - Kinh tế đầu tư NEU",
+                "slug": "trac-nghiem-on-tap-kien-thuc-chuong-4-kinh-te-da",
+                "description": "Ôn tập và kiểm tra kiến thức Chương 4 môn Kinh tế Đầu tư NEU: Quản lý và Kế hoạch hóa Đầu tư. Đề thi gồm 40 câu hỏi trắc nghiệm đa dạng, bao gồm lý thuyết, bài tập tình huống và tính toán nâng cao (hệ số ICOR, kế hoạch vốn doanh nghiệp). Luyện tập ngay để nắm vững các khái niệm về quản lý đầu tư, phương pháp &amp; công cụ quản lý, lập kế hoạch, chuyển dịch cơ cấu và phân cấp quản lý nhà nước. Full đáp án và giải thích chi tiết giúp bạn tự tin chinh phục điểm cao!",
+                "timeInSecond": 3600,
+                "totalQAVariants": [
+                    40
+                ],
+                "totalQA": 80,
+                "totalVariant": 2,
+                "userLabels": [
+                    "kinh tế đầu tư",
+                    " trắc nghiệm kinh tế đầu tư",
+                    " neu",
+                    " đại học kinh tế quốc dân",
+                    " quản lý đầu tư",
+                    " kế hoạch hóa đầu tư",
+                    " câu hỏi ôn tập kinh tế đầu tư",
+                    " chương 4 kinh tế đầu tư",
+                    " bài tập kinh tế đầu tư",
+                    " hệ số icor",
+                    " cơ cấu đầu tư",
+                    " phân cấp quản lý đầu tư"
+                ],
+                "unlockPoint": 80
+            },
+            "variantType": "FIXED",
+            "thumbnailPath": "/api/public/file/course/100/427ad446fb9a588c458c0659f996aece.png",
+            "labels": [
+                {
+                    "id": 30,
+                    "slug": "grade_neu",
+                    "title": "Đại học Kinh tế Quốc dân NEU"
+                },
+                {
+                    "id": 260,
+                    "slug": "subject_kinh-te-dau-tu",
+                    "title": "Kinh tế đầu tư"
+                }
+            ],
+            "labelIds": [
+                30,
+                260
+            ],
+            "viewCount": 63,
+            "attemptCount7Day": 1,
+            "conquestCount": 1,
+            "verified": true,
+            "explained": true,
+            "evaluateType": "SCORE",
+            "variants": [
+                {
+                    "clazz": "TestVariant",
+                    "id": 59656,
+                    "createTime": "2025-07-07T02:22:38.908+00:00",
+                    "updateTime": "2025-10-31T22:38:13.562+00:00",
+                    "attemptCount": 2,
+                    "meta": {
+                        "name": "Đề 1",
+                        "totalScore": 40.00,
+                        "totalQA": 40,
+                        "unlockPoint": 40
+                    }
+                },
+                {
+                    "clazz": "TestVariant$HibernateProxy$V8uiberP",
+                    "id": 59657,
+                    "createTime": "2025-07-07T02:28:13.234+00:00",
+                    "updateTime": "2025-10-31T22:55:17.263+00:00",
+                    "attemptCount": 3,
+                    "meta": {
+                        "name": "Đề 2",
+                        "totalScore": 40.00,
+                        "totalQA": 40,
+                        "unlockPoint": 40
+                    },
+                    "sortIndex": 1
+                }
+            ],
+            "personalizeData": {
+                "conquering": false,
+                "percentage": 0,
+                "totalQA": 0,
+                "totalCorrectQA": 0,
+                "totalIncorrectQA": 0,
+                "totalPendingQA": 0,
+                "unlockVariantIds": [
+                    59656,
+                    59657
+                ],
+                "testAttemptResult": {
+                    "59656": {
+                        "classificationFactorScores": "",
+                        "attemptCount": 1,
+                        "scorePercent": 0,
+                        "lastAttempt": "2025-11-24T09:54:14.822+00:00",
+                        "testTemplateId": 29265,
+                        "testVariantId": 59656,
+                        "score": 0.00
+                    },
+                    "59657": {
+                        "classificationFactorScores": "",
+                        "attemptCount": 1,
+                        "scorePercent": 0,
+                        "lastAttempt": "2025-11-24T09:54:53.333+00:00",
+                        "testTemplateId": 29265,
+                        "testVariantId": 59657,
+                        "score": 0.00
+                    }
+                }
+            }
+        },
+        "score": 0.00,
+        "scorePercent": 0,
+        "startTime": "2025-11-24T09:54:53.331+00:00",
+        "submitTime": "2025-11-24T09:54:58.727+00:00",
+        "endTime": "2025-11-24T10:54:53.331+00:00",
+        "status": "FINISHED",
+        "createTime": "2025-11-24T09:54:53.333+00:00",
+        "updateTime": "2025-11-24T09:54:58.729+00:00",
+        "progress": {
+            "mapQAAnswer": {}
+        },
+        "similarTests": [
+            {
+                "clazz": "TestTemplate",
+                "id": 29285,
+                "createTime": "2025-07-11T09:49:41.033+00:00",
+                "updateTime": "2025-07-11T10:36:18.044+00:00",
+                "attemptCount": 16,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức chương 4 - Kinh tế vi mô UEB",
+                    "slug": "trac-nghiem-on-tap-kien-thuc-chuong-4-kinh-te-vi",
+                    "description": "Thực hành trắc nghiệm ôn tập Chương 4 “Tổ chức và hành vi cung ứng đầu ra của doanh nghiệp” để nắm vững khái niệm doanh nghiệp, mục tiêu tối đa hóa lợi nhuận, phân biệt chi phí kế toán và chi phí kinh tế, các thước đo chi phí (TC, ATC, MC), doanh thu biên, cũng như điều kiện tối đa hóa lợi nhuận và đóng cửa trong ngắn hạn và dài hạn. Phù hợp cho sinh viên và người tự học kinh tế vi mô.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "trắc nghiệm ôn tập",
+                        " chương 4",
+                        " kinh tế vi mô",
+                        " tổ chức doanh nghiệp",
+                        " chi phí kinh tế",
+                        " chi phí biên",
+                        " doanh thu biên",
+                        " lợi nhuận",
+                        " cung ứng đầu ra"
+                    ]
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/102/bf3a11d6c622a99a036b7383143658a3.png",
+                "labels": [],
+                "labelIds": [
+                    42,
+                    163
+                ],
+                "viewCount": 219,
+                "attemptCount7Day": 1,
+                "conquestCount": 5,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29041,
+                "createTime": "2025-05-23T04:49:11.152+00:00",
+                "updateTime": "2025-11-01T11:11:31.081+00:00",
+                "attemptCount": 5,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức chương 4 - Kinh tế vĩ mô FTU",
+                    "slug": "trac-nghiem-on-tap-chuong-4",
+                    "description": "Củng cố kiến thức và tự tin chinh phục điểm cao môn Kinh tế Vĩ mô với bộ câu hỏi trắc nghiệm đa dạng về tiền tệ, cung cầu tiền, chính sách tiền tệ, và vai trò của Ngân hàng Trung ương. Ôn tập hiệu quả theo giáo trình ĐH Ngoại thương.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "Trắc nghiệm Kinh tế vĩ mô",
+                        " Chương 4 Vĩ mô",
+                        " Tiền tệ",
+                        " Chính sách tiền tệ",
+                        " Ôn tập Vĩ mô FTU",
+                        " Cung tiền",
+                        " Cầu tiền",
+                        " Lãi suất",
+                        " Ngân hàng Trung ương",
+                        " Đề thi Vĩ mô",
+                        " Tự luận Vĩ mô",
+                        " Câu hỏi Vĩ mô"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/75/5de73cd36638bdb6c861d517144fe75b.png",
+                "labels": [],
+                "labelIds": [
+                    43,
+                    158
+                ],
+                "viewCount": 123,
+                "attemptCount7Day": 1,
+                "conquestCount": 0,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29026,
+                "createTime": "2025-05-22T04:31:32.928+00:00",
+                "updateTime": "2025-06-16T02:14:35.741+00:00",
+                "attemptCount": 10,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 4 - Pháp luật đại cương NEU",
+                    "slug": "trac-nghiem-on-tap-chuong-4-phap-luat-dai-cuong-",
+                    "description": "Bài trắc nghiệm online ôn tập kiến thức chương 4 môn Pháp luật đại cương, Đại học Kinh tế Quốc dân (NEU). Kiểm tra các khái niệm về hệ thống pháp luật, ngành luật, các ngành luật cụ thể (Hiến pháp, Hành chính, Dân sự, Hình sự...), luật quốc tế và hệ thống khoa học pháp lý.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "Trắc nghiệm pháp luật đại cương",
+                        " ôn tập chương 4",
+                        " hệ thống pháp luật",
+                        " ngành luật",
+                        " luật hiến pháp",
+                        " luật hành chính",
+                        " luật dân sự",
+                        " luật hình sự",
+                        " luật lao động",
+                        " luật kinh tế",
+                        " luật quốc tế",
+                        " NEU",
+                        " Đại học Kinh tế Quốc dân"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/72/f0f66456c586f212e22b24123a9ed67d.png",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    63
+                ],
+                "viewCount": 152,
+                "attemptCount7Day": 1,
+                "conquestCount": 0,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 32062,
+                "createTime": "2025-10-14T04:18:33.475+00:00",
+                "updateTime": "2025-10-15T08:38:06.433+00:00",
+                "attemptCount": 0,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 4 - Văn hóa kinh doanh NEU",
+                    "slug": "trac-nghiem-on-tap-chuong-4-van-hoa-kinh-doanh-n",
+                    "description": "Cùng ôn tập và củng cố kiến thức chương 4 môn Văn hóa Kinh doanh NEU với bộ 40 câu hỏi trắc nghiệm chuyên sâu. Đề thi bao gồm các dạng bài lý thuyết và tình huống thực tế về văn hóa kinh doanh quốc tế, giúp bạn nắm vững các khái niệm quan trọng như sốc văn hóa, giao tiếp và đàm phán đa văn hóa. Đặc biệt, đề thi đi sâu vào văn hóa kinh doanh của các quốc gia trọng điểm như Mỹ, Đức, Nhật Bản, Trung Quốc, Hàn Quốc. Tất cả câu hỏi đều có đáp án và giải thích chi tiết, là tài liệu không thể bỏ lỡ để chuẩn bị cho kỳ thi cuối kỳ và đạt điểm cao.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 120,
+                    "totalVariant": 3,
+                    "userLabels": [
+                        "trắc nghiệm văn hóa kinh doanh",
+                        " văn hóa kinh doanh",
+                        " văn hóa kinh doanh quốc tế",
+                        " VHKD",
+                        " trắc nghiệm VHKD NEU",
+                        " ôn thi văn hóa kinh doanh",
+                        " đề thi cuối kỳ VHKD",
+                        " sốc văn hóa",
+                        " giao tiếp đa văn hóa",
+                        " đàm phán đa văn hóa",
+                        " marketing đa văn hóa",
+                        " văn hóa kinh doanh Nhật Bản",
+                        " văn hóa kinh doanh Mỹ",
+                        " văn hóa kinh doanh Trung Quốc",
+                        " văn hóa kinh doanh Hàn Quốc",
+                        " câu hỏi ôn tập VHKD"
+                    ]
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/test-template/32061/da887dc5879cf1d4ccb3929f141080f1.png",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    407
+                ],
+                "viewCount": 46,
+                "attemptCount7Day": 0,
+                "conquestCount": 0,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 28971,
+                "createTime": "2025-05-13T07:52:12.444+00:00",
+                "updateTime": "2025-10-14T08:23:00.662+00:00",
+                "attemptCount": 24,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 4 - Kinh tế chính trị Mác - Lênin",
+                    "slug": "trac-nghiem-on-tap-chuong-4-kinh-te-chinh-tri-ma",
+                    "description": "Trắc nghiệm ôn tập chương 4 môn Kinh tế chính trị Mác - Lênin giúp bạn củng cố kiến thức và chuẩn bị tốt cho kỳ thi. Bài tập trắc nghiệm bao gồm các câu hỏi từ cơ bản đến nâng cao về các vấn đề trong chương 4, giúp sinh viên nắm vững lý thuyết và ứng dụng trong thực tế.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "trắc nghiệm",
+                        " ôn tập",
+                        " kinh tế chính trị Mác - Lênin",
+                        " chương 4",
+                        " bài tập trắc nghiệm",
+                        " thi môn Kinh tế chính trị",
+                        " ôn thi"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/66/64da0635438ba186056f06bc13bbf930.png",
+                "labels": [],
+                "labelIds": [
+                    40
+                ],
+                "viewCount": 327,
+                "attemptCount7Day": 3,
+                "conquestCount": 1,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            }
+        ],
+        "relateCourseList": [
+            {
+                "id": 100,
+                "meta": {
+                    "name": "Kinh tế đầu tư - Giáo trình Đại học Kinh tế Quốc dân NEU",
+                    "slug": "kinh-te-dau-tu-giao-trinh-dai-hoc-kinh-te-quoc-dan-neu",
+                    "description": "<p>N&#x1eaf;m v&#x1eef;ng to&#xe0;n b&#x1ed9; ki&#x1ebf;n th&#x1ee9;c v&#x1ec1; kinh t&#x1ebf; &#x111;&#x1ea7;u t&#x1b0; t&#x1eeb; c&#x1a1; b&#x1ea3;n &#x111;&#x1ebf;n chuy&#xea;n s&#xe2;u v&#x1edb;i kh&#xf3;a h&#x1ecd;c online &#x111;&#x1b0;&#x1ee3;c x&#xe2;y d&#x1ef1;ng b&#xe1;m s&#xe1;t theo gi&#xe1;o tr&#xec;nh chu&#x1ea9;n c&#x1ee7;a &#x110;&#x1ea1;i h&#x1ecd;c Kinh t&#x1ebf; Qu&#x1ed1;c d&#xe2;n. Kh&#xf3;a h&#x1ecd;c s&#x1ebd; trang b&#x1ecb; cho b&#x1ea1;n h&#x1ec7; th&#x1ed1;ng ki&#x1ebf;n th&#x1ee9;c to&#xe0;n di&#x1ec7;n, bao g&#x1ed3;m: nh&#x1eef;ng v&#x1ea5;n &#x111;&#x1ec1; l&#xfd; lu&#x1ead;n chung v&#x1ec1; &#x111;&#x1ea7;u t&#x1b0; v&#xe0; &#x111;&#x1ea7;u t&#x1b0; ph&#xe1;t tri&#x1ec3;n, c&#xe1;c ngu&#x1ed3;n v&#x1ed1;n v&#xe0; c&#xe1;ch huy &#x111;&#x1ed9;ng v&#x1ed1;n, t&#x1ed5; ch&#x1ee9;c qu&#x1ea3;n l&#xfd; v&#xe0; k&#x1ebf; ho&#x1ea1;ch h&#xf3;a ho&#x1ea1;t &#x111;&#x1ed9;ng &#x111;&#x1ea7;u t&#x1b0;, ph&#x1b0;&#x1a1;ng ph&#xe1;p &#x111;&#xe1;nh gi&#xe1; hi&#x1ec7;u qu&#x1ea3;, c&#xe1;ch l&#x1ead;p v&#xe0; th&#x1ea9;m &#x111;&#x1ecb;nh d&#x1ef1; &#xe1;n &#x111;&#x1ea7;u t&#x1b0; chuy&#xea;n nghi&#x1ec7;p, c&#xe1;c v&#x1ea5;n &#x111;&#x1ec1; v&#x1ec1; &#x111;&#x1ea5;u th&#x1ea7;u v&#xe0; quan h&#x1ec7; qu&#x1ed1;c t&#x1ebf; trong &#x111;&#x1ea7;u t&#x1b0;.&#xa0;</p>",
+                    "thumbnailPath": "/api/public/file/course/100/427ad446fb9a588c458c0659f996aece.png",
+                    "keywords": [
+                        "Kinh tế đầu tư",
+                        " Đầu tư phát triển",
+                        " NEU",
+                        " Đại học Kinh tế Quốc dân",
+                        " Quản lý đầu tư",
+                        " Lập dự án đầu tư",
+                        " Thẩm định dự án",
+                        " Hiệu quả đầu tư",
+                        " Phân tích đầu tư",
+                        " Đấu thầu",
+                        " Giáo trình kinh tế đầu tư",
+                        " Khóa học đầu tư",
+                        " Đầu tư tài chính",
+                        " Đầu tư là gì"
+                    ],
+                    "totalSection": 10,
+                    "totalItem": 10,
+                    "totalTest": 10,
+                    "totalKnowledge": 9,
+                    "totalPresentation": 9,
+                    "totalQA": 770,
+                    "totalMaterial": 28
+                },
+                "publishStatus": "PUBLISHED",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    260
+                ],
+                "createTime": "2025-07-04T03:33:00.754+00:00",
+                "updateTime": "2025-11-24T04:58:26.495+00:00",
+                "attemptCount": 0,
+                "viewCount": 371,
+                "verified": false
+            }
+        ]
+    }
+}

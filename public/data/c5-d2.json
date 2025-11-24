@@ -1,0 +1,2032 @@
+{
+    "code": "SUCCESS",
+    "data": {
+        "id": 53862,
+        "testVariant": {
+            "clazz": "TestVariant$HibernateProxy$V8uiberP",
+            "id": 59659,
+            "createTime": "2025-07-07T03:00:22.969+00:00",
+            "updateTime": "2025-11-01T01:20:42.654+00:00",
+            "attemptCount": 0,
+            "meta": {
+                "name": "Đề 2",
+                "totalScore": 40.00,
+                "totalQA": 40,
+                "unlockPoint": 40
+            },
+            "sortIndex": 1,
+            "sections": [
+                {
+                    "id": 70104,
+                    "sortIndex": 0,
+                    "meta": {
+                        "name": ""
+                    },
+                    "qaList": [
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179461
+                            },
+                            "qa": {
+                                "id": 2179461,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có NPV là -50 tỷ đồng. Tuy nhiên, dự án này tạo ra giá trị gia tăng thuần túy quốc gia (NNVA) là 200 tỷ đồng và chỉ sử dụng các nguồn lực sẵn có trong nước. Từ góc độ kinh tế - xã hội, dự án này có thể được xem xét như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Chắc chắn bị loại bỏ vì không có hiệu quả tài chính."
+                                        },
+                                        {
+                                            "content": "Có thể được chấp nhận nếu các lợi ích xã hội (như tạo việc làm, phát triển vùng...) được đánh giá là quan trọng và lớn hơn khoản lỗ tài chính."
+                                        },
+                                        {
+                                            "content": "Phải được chấp nhận vì có NNVA dương."
+                                        },
+                                        {
+                                            "content": "Không thể đánh giá được vì thiếu thông tin về IRR."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Một dự án có thể không hiệu quả về mặt tài chính (NPV < 0) nhưng lại mang lại hiệu quả kinh tế - xã hội đáng kể (NNVA dương, tạo việc làm, sử dụng tài nguyên địa phương...). Trong những trường hợp này, các nhà hoạch định chính sách vĩ mô có thể quyết định chấp nhận dự án nếu họ cho rằng những lợi ích xã hội mà dự án tạo ra là đủ lớn để bù đắp cho sự thiếu hiệu quả về mặt tài chính."
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:00:28.285+00:00"
+                            },
+                            "sortIndex": 33,
+                            "qaIndex": 34,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179462
+                            },
+                            "qa": {
+                                "id": 2179462,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Trong hệ thống các chỉ tiêu đánh giá hiệu quả kinh tế - xã hội, chỉ tiêu nào thể hiện sự đóng góp của dự án đối với nền kinh tế của đất nước khi có yếu tố nước ngoài tham gia?",
+                                    "options": [
+                                        {
+                                            "content": "Tổng doanh thu của dự án."
+                                        },
+                                        {
+                                            "content": "Giá trị gia tăng thuần túy (NVA)."
+                                        },
+                                        {
+                                            "content": "Thặng dư xã hội (SS)."
+                                        },
+                                        {
+                                            "content": "Giá trị gia tăng thuần túy quốc gia (NNVA)."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Khi có yếu tố nước ngoài (vay vốn, góp vốn, thuê chuyên gia...), một phần giá trị gia tăng tạo ra sẽ bị chuyển ra nước ngoài (trả lãi, lợi nhuận, lương...). Giá trị gia tăng thuần túy quốc gia (NNVA) là phần giá trị gia tăng còn lại, được giữ lại và sử dụng trong nước, do đó nó phản ánh chính xác nhất sự đóng góp thực sự của dự án cho nền kinh tế quốc gia."
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:00:28.285+00:00"
+                            },
+                            "sortIndex": 34,
+                            "qaIndex": 35,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179463
+                            },
+                            "qa": {
+                                "id": 2179463,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Công ty Z có lề an toàn là 30%. Doanh thu dự kiến của công ty là 200 tỷ đồng. Doanh thu tại điểm hòa vốn của công ty là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "140 tỷ đồng."
+                                        },
+                                        {
+                                            "content": "60 tỷ đồng."
+                                        },
+                                        {
+                                            "content": "260 tỷ đồng."
+                                        },
+                                        {
+                                            "content": "170 tỷ đồng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>L&#x1ec1; an to&#xe0;n &#x111;&#x1b0;&#x1ee3;c t&#xed;nh b&#x1eb1;ng ph&#x1ea7;n tr&#x103;m s&#x1ee5;t gi&#x1ea3;m doanh thu so v&#x1edb;i doanh thu d&#x1ef1; ki&#x1ebf;n tr&#x1b0;&#x1edb;c khi b&#x1ecb; l&#x1ed7;.&#xa0;<br>L&#x1ec1; an to&#xe0;n =&#xa0;<script type=\"math/tex\">\\frac{\\text{Doanh thu dự kiến} - \\text{Doanh thu hòa vốn}}{\\text{Doanh thu dự kiến}} \\cdot 100\\%</script>&#xa0;</p><p><script type=\"math/tex\">30\\% = \\frac{200 - \\text{Doanh thu hòa vốn}}{200}</script>&#xa0;</p><p><script type=\"math/tex\">0,3 \\cdot 200 = 200 - \\text{Doanh thu hòa vốn}</script>&#xa0;</p><p><script type=\"math/tex\">60 = 200 - \\text{Doanh thu hòa vốn}</script>&#xa0;</p><p><script type=\"math/tex\">\\text{Doanh thu hòa vốn} = 200 - 60 = 140</script>&#xa0;t&#x1ef7; &#x111;&#x1ed3;ng.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:40:12.738+00:00"
+                            },
+                            "sortIndex": 35,
+                            "qaIndex": 36,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179464
+                            },
+                            "qa": {
+                                "id": 2179464,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Chỉ tiêu ICOR của một quốc gia tăng từ 3,5 lên 4,2. Điều này có thể được diễn giải như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Hiệu quả sử dụng vốn đầu tư để tạo ra tăng trưởng kinh tế đã giảm xuống."
+                                        },
+                                        {
+                                            "content": "Quốc gia đang tăng trưởng nhanh hơn."
+                                        },
+                                        {
+                                            "content": "Hiệu quả sử dụng vốn đầu tư để tạo ra tăng trưởng kinh tế đã tăng lên."
+                                        },
+                                        {
+                                            "content": "Tỷ lệ đầu tư so với GDP đã giảm."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "ICOR cho biết cần bao nhiêu đơn vị vốn để tạo ra một đơn vị tăng trưởng. Chỉ số này tăng lên (từ 3,5 lên 4,2) có nghĩa là bây giờ cần nhiều vốn hơn để tạo ra cùng một mức tăng trưởng. Điều này cho thấy hiệu quả sử dụng vốn đầu tư của toàn nền kinh tế đã giảm xuống."
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:00:28.285+00:00"
+                            },
+                            "sortIndex": 36,
+                            "qaIndex": 37,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179465
+                            },
+                            "qa": {
+                                "id": 2179465,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "<p>M&#x1ed9;t d&#x1ef1; &#xe1;n c&#xf3; d&#xf2;ng ti&#x1ec1;n c&#xe1;c n&#x103;m nh&#x1b0; sau: N&#x103;m 0: -1.000; N&#x103;m 1: 500; N&#x103;m 2: 700. Bi&#x1ebf;t r&#x1eb1;ng t&#x1ea1;i t&#x1ef7; su&#x1ea5;t chi&#x1ebf;t kh&#x1ea5;u 10%, NPV c&#x1ee7;a d&#x1ef1; &#xe1;n l&#xe0; 33,06 v&#xe0; t&#x1ea1;i 15%, NPV l&#xe0; -35,39. H&#xe3;y s&#x1eed; d&#x1ee5;ng ph&#x1b0;&#x1a1;ng ph&#xe1;p n&#x1ed9;i suy tuy&#x1ebf;n t&#xed;nh &#x111;&#x1ec3; &#x1b0;&#x1edb;c t&#xed;nh T&#x1ef7; su&#x1ea5;t ho&#xe0;n v&#x1ed1;n n&#x1ed9;i b&#x1ed9; (IRR) c&#x1ee7;a d&#x1ef1; &#xe1;n.</p>",
+                                    "options": [
+                                        {
+                                            "content": "<p>11,96%</p>"
+                                        },
+                                        {
+                                            "content": "<p>12,42%</p>"
+                                        },
+                                        {
+                                            "content": "<p>12,98%</p>"
+                                        },
+                                        {
+                                            "content": "<p>13,15%</p>"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>&#xc1;p d&#x1ee5;ng c&#xf4;ng th&#x1ee9;c n&#x1ed9;i suy IRR khi &#x111;&#xe3; bi&#x1ebf;t m&#x1ed9;t NPV d&#x1b0;&#x1a1;ng v&#xe0; m&#x1ed9;t NPV &#xe2;m:</p><p>Trong &#x111;&#xf3;:</p><ul><li>r&#x2081; (t&#x1ef7; su&#x1ea5;t chi&#x1ebf;t kh&#x1ea5;u th&#x1ea5;p h&#x1a1;n) = 10%</li><li>NPV&#x2081; (NPV t&#x1ea1;i r&#x2081;) = 33,06</li><li>r&#x2082; (t&#x1ef7; su&#x1ea5;t chi&#x1ebf;t kh&#x1ea5;u cao h&#x1a1;n) = 15%</li><li>NPV&#x2082; (NPV t&#x1ea1;i r&#x2082;) = -35,39 Thay s&#x1ed1; v&#xe0;o c&#xf4;ng th&#x1ee9;c:</li></ul><p>L&#xe0;m tr&#xf2;n k&#x1ebf;t qu&#x1ea3; ta &#x111;&#x1b0;&#x1ee3;c 12,42%.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:41:14.170+00:00"
+                            },
+                            "sortIndex": 37,
+                            "qaIndex": 38,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179466
+                            },
+                            "qa": {
+                                "id": 2179466,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi sử dụng phương pháp hiệu quả tổng hợp để lựa chọn dự án, các trọng số của mục tiêu (<script type=\"math/tex\">a^i</script>) và trọng số của nguồn lực (<script type=\"math/tex\">b^j</script>) được xác định dựa trên cơ sở nào?",
+                                    "options": [
+                                        {
+                                            "content": "Dựa trên tính toán từ các báo cáo tài chính."
+                                        },
+                                        {
+                                            "content": "Dựa trên các quy định cố định của nhà nước."
+                                        },
+                                        {
+                                            "content": "Dựa trên sự ưu tiên và quan điểm của người ra quyết định (nhà hoạch định chính sách)."
+                                        },
+                                        {
+                                            "content": "Dựa trên kết quả khảo sát thị trường."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Các trọng số này phản ánh mức độ quan trọng tương đối của các mục tiêu (ví dụ: tăng trưởng và tạo việc làm, mục tiêu nào quan trọng hơn?) và mức độ khan hiếm tương đối của các nguồn lực (ví dụ: vốn và ngoại tệ, nguồn lực nào khan hiếm hơn?). Việc xác định các trọng số này mang tính chủ quan, thể hiện chiến lược và sự ưu tiên của người ra quyết định đầu tư."
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:00:28.285+00:00"
+                            },
+                            "sortIndex": 38,
+                            "qaIndex": 39,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179467
+                            },
+                            "qa": {
+                                "id": 2179467,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Giá trị tài sản cố định huy động của một dự án có thể khác với tổng vốn đầu tư thực hiện của dự án đó không?",
+                                    "options": [
+                                        {
+                                            "content": "Không, hai giá trị này luôn bằng nhau."
+                                        },
+                                        {
+                                            "content": "Có, vì giá trị TSCĐ huy động không bao gồm các chi phí không làm tăng giá trị tài sản như thiệt hại do thiên tai được duyệt bỏ."
+                                        },
+                                        {
+                                            "content": "Không, vì mọi chi phí đầu tư đều phải được vốn hóa vào tài sản."
+                                        },
+                                        {
+                                            "content": "Có, vì giá trị TSCĐ huy động luôn lớn hơn vốn đầu tư thực hiện."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Giá trị tài sản cố định huy động (F) có thể khác với tổng vốn đầu tư thực hiện (<script type=\"math/tex\">Iv_0</script>). Cụ thể, <script type=\"math/tex\">F = Iv_0 - C</script>, trong đó C là các chi phí không làm tăng giá trị tài sản cố định, ví dụ như các khoản chi phí do thiệt hại khách quan (bão, lụt) làm hỏng công trình và được cấp có thẩm quyền cho phép duyệt bỏ. Do đó, giá trị TSCĐ huy động thường nhỏ hơn hoặc bằng tổng vốn đầu tư thực hiện."
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:00:28.285+00:00"
+                            },
+                            "sortIndex": 39,
+                            "qaIndex": 40,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179428
+                            },
+                            "qa": {
+                                "id": 2179428,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "<p>M&#x1ed9;t d&#x1ef1; &#xe1;n c&#xf3; chi ph&#xed; mua s&#x1eaf;m thi&#x1ebf;t b&#x1ecb; l&#xe0; 4.000 tri&#x1ec7;u &#x111;&#x1ed3;ng. Chi ph&#xed; v&#x1ead;n chuy&#x1ec3;n v&#xe0; l&#x1eaf;p &#x111;&#x1eb7;t l&#xe0; 800 tri&#x1ec7;u &#x111;&#x1ed3;ng. Chi ph&#xed; &#x111;&#xe0;o t&#x1ea1;o chuy&#x1ec3;n giao c&#xf4;ng ngh&#x1ec7; l&#xe0; 200 tri&#x1ec7;u &#x111;&#x1ed3;ng. C&#xe1;c chi ph&#xed; qu&#x1ea3;n l&#xfd; v&#xe0; t&#x1b0; v&#x1ea5;n kh&#xe1;c &#x111;&#x1b0;&#x1ee3;c t&#xed;nh b&#x1eb1;ng 15% t&#x1ed5;ng c&#x1ee7;a ba kho&#x1ea3;n chi ph&#xed; tr&#xea;n. T&#x1ed5;ng kh&#x1ed1;i l&#x1b0;&#x1ee3;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; th&#x1ef1;c hi&#x1ec7;n c&#x1ee7;a d&#x1ef1; &#xe1;n n&#xe0;y (ch&#x1b0;a t&#xed;nh VAT) l&#xe0; bao nhi&#xea;u?</p>",
+                                    "options": [
+                                        {
+                                            "content": "<p>5.750 triệu đồng</p>"
+                                        },
+                                        {
+                                            "content": "<p>5.000 triệu đồng</p>"
+                                        },
+                                        {
+                                            "content": "<p>5.200 triệu đồng</p>"
+                                        },
+                                        {
+                                            "content": "<p>6.000 triệu đồng</p>"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh t&#x1ed5;ng chi ph&#xed; c&#x1a1; b&#x1ea3;n (ch&#x1b0;a bao g&#x1ed3;m chi ph&#xed; qu&#x1ea3;n l&#xfd;). <strong>T&#x1ed5;ng chi ph&#xed; c&#x1a1; b&#x1ea3;n</strong> = Chi ph&#xed; mua s&#x1eaf;m + Chi ph&#xed; l&#x1eaf;p &#x111;&#x1eb7;t + Chi ph&#xed; &#x111;&#xe0;o t&#x1ea1;o&#xa0;</p><p>T&#x1ed5;ng chi ph&#xed; c&#x1a1; b&#x1ea3;n = 4.000 + 800 + 200 = 5.000 tri&#x1ec7;u &#x111;&#x1ed3;ng.&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: T&#xed;nh chi ph&#xed; qu&#x1ea3;n l&#xfd; v&#xe0; t&#x1b0; v&#x1ea5;n. Chi ph&#xed; qu&#x1ea3;n l&#xfd; = 15% x T&#x1ed5;ng chi ph&#xed; c&#x1a1; b&#x1ea3;n = 0,15 x 5.000 = 750 tri&#x1ec7;u &#x111;&#x1ed3;ng.&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: T&#xed;nh t&#x1ed5;ng kh&#x1ed1;i l&#x1b0;&#x1ee3;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; th&#x1ef1;c hi&#x1ec7;n. <strong>T&#x1ed5;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; th&#x1ef1;c hi&#x1ec7;n</strong> = T&#x1ed5;ng chi ph&#xed; c&#x1a1; b&#x1ea3;n + Chi ph&#xed; qu&#x1ea3;n l&#xfd;&#xa0;</p><p>T&#x1ed5;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; th&#x1ef1;c hi&#x1ec7;n = 5.000 + 750 = 5.750 tri&#x1ec7;u &#x111;&#x1ed3;ng.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:25:18.149+00:00"
+                            },
+                            "sortIndex": 0,
+                            "qaIndex": 1,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179429
+                            },
+                            "qa": {
+                                "id": 2179429,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có vốn đầu tư dở dang đầu kỳ là 500 tỷ đồng, vốn đầu tư thực hiện trong kỳ là 1.200 tỷ đồng. Cuối kỳ, giá trị tài sản cố định được huy động là 1.300 tỷ đồng và có một khoản chi phí do thiệt hại khách quan được duyệt bỏ là 50 tỷ đồng. Vốn đầu tư thực hiện chưa được huy động chuyển sang kỳ sau (xây dựng dở dang cuối kỳ) của dự án là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "350 tỷ đồng."
+                                        },
+                                        {
+                                            "content": "450 tỷ đồng."
+                                        },
+                                        {
+                                            "content": "400 tỷ đồng."
+                                        },
+                                        {
+                                            "content": "300 tỷ đồng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>&#xc1;p d&#x1ee5;ng ph&#x1b0;&#x1a1;ng tr&#xec;nh c&#xe2;n &#x111;&#x1ed1;i v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0;:&#xa0;<script type=\"math/tex\">Iv_{b} + Iv_{r} = F + C + Iv_{c}</script><br>Trong &#x111;&#xf3;: -&#xa0;<script type=\"math/tex\">Iv_{b}</script>&#xa0;(XD d&#x1edf; dang &#x111;&#x1ea7;u k&#x1ef3;) = 500. -&#xa0;<script type=\"math/tex\">Iv_{r}</script>&#xa0;(V&#x1ed1;n th&#x1ef1;c hi&#x1ec7;n trong k&#x1ef3;) = 1.200.&#xa0;<br>-&#xa0;<script type=\"math/tex\">F</script>&#xa0;(TSC&#x110; huy &#x111;&#x1ed9;ng) = 1.300. -&#xa0;<script type=\"math/tex\">C</script>&#xa0;(Chi ph&#xed; duy&#x1ec7;t b&#x1ecf;) = 50. -&#xa0;<script type=\"math/tex\">Iv_{c}</script>&#xa0;(XD d&#x1edf; dang cu&#x1ed1;i k&#x1ef3;) = ?&#xa0;<br>Thay s&#x1ed1; v&#xe0;o ph&#x1b0;&#x1a1;ng tr&#xec;nh:&#xa0;<script type=\"math/tex\">500 + 1.200 = 1.300 + 50 + Iv_{c}</script>&#xa0;<script type=\"math/tex\">1.700 = 1.350 + Iv_{c}</script>&#xa0;<script type=\"math/tex\">Iv_{c} = 1.700 - 1.350 = 350</script>&#xa0;t&#x1ef7; &#x111;&#x1ed3;ng.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:24:47.158+00:00"
+                            },
+                            "sortIndex": 1,
+                            "qaIndex": 2,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179430
+                            },
+                            "qa": {
+                                "id": 2179430,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Dự án A có NPV = 50 tỷ đồng và IRR = 20%. Dự án B có NPV = 80 tỷ đồng và IRR = 15%. Hai dự án này là loại trừ lẫn nhau và có cùng quy mô vốn đầu tư. Nếu chi phí sử dụng vốn của doanh nghiệp là 12%, doanh nghiệp nên lựa chọn dự án nào?",
+                                    "options": [
+                                        {
+                                            "content": "Không chọn dự án nào vì các chỉ tiêu mâu thuẫn."
+                                        },
+                                        {
+                                            "content": "Chọn dự án A vì có IRR cao hơn, phản ánh hiệu suất sử dụng vốn tốt hơn."
+                                        },
+                                        {
+                                            "content": "Chọn dự án B vì có NPV cao hơn, đóng góp nhiều hơn vào giá trị của doanh nghiệp."
+                                        },
+                                        {
+                                            "content": "Chọn dự án nào cũng được vì cả hai đều có IRR lớn hơn chi phí vốn."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<p>Khi c&#xe1;c d&#x1ef1; &#xe1;n l&#xe0; lo&#x1ea1;i tr&#x1eeb; l&#x1eab;n nhau, ti&#xea;u chu&#x1ea9;n &#x1b0;u ti&#xea;n h&#xe0;ng &#x111;&#x1ea7;u &#x111;&#x1ec3; l&#x1ef1;a ch&#x1ecd;n l&#xe0; Gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i r&#xf2;ng (NPV).&#xa0;<br>D&#x1ef1; &#xe1;n c&#xf3; NPV d&#x1b0;&#x1a1;ng v&#xe0; cao h&#x1a1;n s&#x1ebd; &#x111;&#x1b0;&#x1ee3;c &#x1b0;u ti&#xea;n v&#xec; n&#xf3; t&#x1ed1;i &#x111;a h&#xf3;a s&#x1ef1; gia t&#x103;ng gi&#xe1; tr&#x1ecb; cho ch&#x1ee7; s&#x1edf; h&#x1eef;u. M&#x1eb7;c d&#xf9; d&#x1ef1; &#xe1;n A c&#xf3; IRR cao h&#x1a1;n, nh&#x1b0;ng d&#x1ef1; &#xe1;n B t&#x1ea1;o ra gi&#xe1; tr&#x1ecb; tuy&#x1ec7;t &#x111;&#x1ed1;i l&#x1edb;n h&#x1a1;n (80 t&#x1ef7; &gt; 50 t&#x1ef7;).</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:25:14.042+00:00"
+                            },
+                            "sortIndex": 2,
+                            "qaIndex": 3,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179431
+                            },
+                            "qa": {
+                                "id": 2179431,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án sản xuất sản phẩm X có tổng định phí (bao gồm 200 triệu đồng khấu hao) là 1.000 triệu đồng mỗi năm. Giá bán đơn vị là 500.000 đồng, biến phí đơn vị là 300.000 đồng. Sản lượng tại điểm hòa vốn tiền tệ của dự án trong năm là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "5.000 sản phẩm."
+                                        },
+                                        {
+                                            "content": "4.000 sản phẩm."
+                                        },
+                                        {
+                                            "content": "6.000 sản phẩm."
+                                        },
+                                        {
+                                            "content": "2.500 sản phẩm."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>&#x110;i&#x1ec3;m h&#xf2;a v&#x1ed1;n ti&#x1ec1;n t&#x1ec7; l&#xe0; &#x111;i&#x1ec3;m m&#xe0; doanh thu &#x111;&#x1ee7; b&#xf9; &#x111;&#x1eaf;p c&#xe1;c chi ph&#xed; b&#x1eb1;ng ti&#x1ec1;n (kh&#xf4;ng t&#xed;nh kh&#x1ea5;u hao).&#xa0;<br>C&#xf4;ng th&#x1ee9;c t&#xed;nh s&#x1ea3;n l&#x1b0;&#x1ee3;ng t&#x1ea1;i &#x111;i&#x1ec3;m h&#xf2;a v&#x1ed1;n ti&#x1ec1;n t&#x1ec7;:&#xa0;<script type=\"math/tex\">x_{t} = \\frac{f - D}{p - v}</script>&#xa0;<br>Trong &#x111;&#xf3;: f (T&#x1ed5;ng &#x111;&#x1ecb;nh ph&#xed;) = 1.000 tri&#x1ec7;u.&#xa0;<br>D (Kh&#x1ea5;u hao) = 200 tri&#x1ec7;u.&#xa0;<br>p (Gi&#xe1; b&#xe1;n) = 0,5 tri&#x1ec7;u.&#xa0;<br>v (Bi&#x1ebf;n ph&#xed;) = 0,3 tri&#x1ec7;u.&#xa0;<br>Thay s&#x1ed1; v&#xe0;o c&#xf4;ng th&#x1ee9;c:&#xa0;<script type=\"math/tex\">x_{t} = \\frac{1.000 - 200}{0,5 - 0,3} = \\frac{800}{0,2} = 4.000</script>&#xa0;s&#x1ea3;n ph&#x1ea9;m.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:25:55.768+00:00"
+                            },
+                            "sortIndex": 3,
+                            "qaIndex": 4,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179432
+                            },
+                            "qa": {
+                                "id": 2179432,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Doanh nghiệp vay vốn ngân hàng theo quý với lãi suất 3%/quý. Lãi suất hiệu dụng theo năm (lãi suất tương đương theo năm) của khoản vay này là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "12,00%"
+                                        },
+                                        {
+                                            "content": "12,55%"
+                                        },
+                                        {
+                                            "content": "12,36%"
+                                        },
+                                        {
+                                            "content": "12,68%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>C&#xf4;ng th&#x1ee9;c chuy&#x1ec3;n &#x111;&#x1ed5;i l&#xe3;i su&#x1ea5;t theo k&#x1ef3; h&#x1ea1;n t sang k&#x1ef3; h&#x1ea1;n n&#x103;m:&#xa0;<script type=\"math/tex\">r_{n} = (1 + r_{t})^{m} - 1</script>&#xa0;<br>Trong &#x111;&#xf3;: -&#xa0;<script type=\"math/tex\">r_{t}</script>&#xa0;(l&#xe3;i su&#x1ea5;t theo qu&#xfd;) = 3% = 0,03. - m (s&#x1ed1; qu&#xfd; trong m&#x1ed9;t n&#x103;m) = 4.<br>Thay s&#x1ed1; v&#xe0;o c&#xf4;ng th&#x1ee9;c:&#xa0;<script type=\"math/tex\">r_{n} = (1 + 0,03)^{4} - 1 = (1,03)^{4} - 1 = 1,12550881 - 1 = 0,12550881 \\approx 12,55\\%</script></p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:26:06.105+00:00"
+                            },
+                            "sortIndex": 4,
+                            "qaIndex": 5,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179433
+                            },
+                            "qa": {
+                                "id": 2179433,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có vốn đầu tư 3.000. Dòng tiền thuần hàng năm là 1.000 trong 5 năm. Chi phí sử dụng vốn là 12%. Tỷ số lợi ích - chi phí (B/C) của dự án này là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "1,20"
+                                        },
+                                        {
+                                            "content": "1,67"
+                                        },
+                                        {
+                                            "content": "0,83"
+                                        },
+                                        {
+                                            "content": "1,15"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh t&#x1ed5;ng gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i c&#x1ee7;a c&#xe1;c kho&#x1ea3;n thu (PV(B)). &#x110;&#xe2;y l&#xe0; m&#x1ed9;t chu&#x1ed7;i ti&#x1ec1;n &#x111;&#x1ec1;u, ta d&#xf9;ng c&#xf4;ng th&#x1ee9;c:&#xa0;<script type=\"math/tex\">PV(B) = A \\cdot \\frac{(1+r)^n - 1}{r(1+r)^n}</script>&#xa0;<script type=\"math/tex\">PV(B) = 1.000 \\cdot \\frac{(1+0,12)^5 - 1}{0,12 \\cdot (1+0,12)^5} = 1.000 \\cdot \\frac{1,7623 - 1}{0,12 \\cdot 1,7623} = 1.000 \\cdot 3,6047 \\approx 3.604,7</script>&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: X&#xe1;c &#x111;&#x1ecb;nh t&#x1ed5;ng gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i c&#x1ee7;a chi ph&#xed; (PV(C)). PV(C) = V&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; ban &#x111;&#x1ea7;u = 3.000.&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: T&#xed;nh t&#x1ef7; s&#x1ed1; B/C.&#xa0;<script type=\"math/tex\">\\frac{B}{C} = \\frac{PV(B)}{PV(C)} = \\frac{3.604,7}{3.000} \\approx 1,20</script></p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:26:24.366+00:00"
+                            },
+                            "sortIndex": 5,
+                            "qaIndex": 6,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179434
+                            },
+                            "qa": {
+                                "id": 2179434,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi một quốc gia thiếu hụt lao động kỹ thuật, tiêu chí nào nên được ưu tiên sử dụng để xếp hạng các dự án đầu tư từ góc độ hiệu quả kinh tế - xã hội?",
+                                    "options": [
+                                        {
+                                            "content": "<script type=\"math/tex\">E_{c}=\\frac{NNVA_{pv}}{I_{v0}} \\rightarrow max</script>"
+                                        },
+                                        {
+                                            "content": "<script type=\"math/tex\">E_{FE}=\\frac{NNVA_{pv}}{FE_{pv}} \\rightarrow max</script>"
+                                        },
+                                        {
+                                            "content": "<script type=\"math/tex\">E_{L}=\\frac{NNVA_{pv}}{L_{spv}} \\rightarrow max</script>"
+                                        },
+                                        {
+                                            "content": "<script type=\"math/tex\">NPV \\rightarrow max</script>"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Khi một nguồn lực nào đó khan hiếm, mục tiêu là tối đa hóa giá trị gia tăng tạo ra trên một đơn vị nguồn lực khan hiếm đó. Trong trường hợp thiếu hụt lao động kỹ thuật, chỉ tiêu <script type=\"math/tex\">E_{L}</script> (hiệu quả tương đối của giá trị gia tăng so với lao động kỹ thuật) sẽ được ưu tiên để lựa chọn dự án sử dụng hiệu quả nhất nguồn lực này."
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:00:28.284+00:00"
+                            },
+                            "sortIndex": 6,
+                            "qaIndex": 7,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179435
+                            },
+                            "qa": {
+                                "id": 2179435,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "<p>M&#x1ed9;t d&#x1ef1; &#xe1;n y&#xea;u c&#x1ea7;u v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; ban &#x111;&#x1ea7;u l&#xe0; 5.000 tri&#x1ec7;u &#x111;&#x1ed3;ng. D&#xf2;ng ti&#x1ec1;n thu&#x1ea7;n sau thu&#x1ebf; c&#x1ee7;a d&#x1ef1; &#xe1;n qua c&#xe1;c n&#x103;m nh&#x1b0; sau: N&#x103;m 1: 2.750 tri&#x1ec7;u, N&#x103;m 2: 3.025 tri&#x1ec7;u. N&#x1ebf;u t&#x1ef7; su&#x1ea5;t chi&#x1ebf;t kh&#x1ea5;u l&#xe0; 10%, th&#x1edd;i gian thu h&#x1ed3;i v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; c&#xf3; chi&#x1ebf;t kh&#x1ea5;u c&#x1ee7;a d&#x1ef1; &#xe1;n l&#xe0; bao nhi&#xea;u n&#x103;m?</p>",
+                                    "options": [
+                                        {
+                                            "content": "<p>1,82 năm</p>"
+                                        },
+                                        {
+                                            "content": "<p>2,0 năm</p>"
+                                        },
+                                        {
+                                            "content": "<p>2,5 năm</p>"
+                                        },
+                                        {
+                                            "content": "<p>1,5 năm</p>"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i (PV) c&#x1ee7;a d&#xf2;ng ti&#x1ec1;n thu&#x1ea7;n t&#x1eeb;ng n&#x103;m v&#xe0; t&#xed;nh PV l&#x169;y k&#x1ebf;.</p><p>PV D&#xf2;ng ti&#x1ec1;n n&#x103;m 1: &#xa0;tri&#x1ec7;u &#x111;&#x1ed3;ng.</p><p>PV L&#x169;y k&#x1ebf; cu&#x1ed1;i n&#x103;m 1 = 2.500 tri&#x1ec7;u &#x111;&#x1ed3;ng.</p><p>PV D&#xf2;ng ti&#x1ec1;n n&#x103;m 2: &#xa0;tri&#x1ec7;u &#x111;&#x1ed3;ng.</p><p>PV L&#x169;y k&#x1ebf; cu&#x1ed1;i n&#x103;m 2 = 2.500 (n&#x103;m 1) + 2.500 (n&#x103;m 2) = 5.000 tri&#x1ec7;u &#x111;&#x1ed3;ng.<br>B&#x1b0;&#x1edb;c 2: So s&#xe1;nh PV l&#x169;y k&#x1ebf; v&#x1edb;i v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; ban &#x111;&#x1ea7;u.<br>T&#x1ea1;i th&#x1edd;i &#x111;i&#x1ec3;m cu&#x1ed1;i n&#x103;m th&#x1ee9; 2, t&#x1ed5;ng gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i c&#x1ee7;a c&#xe1;c d&#xf2;ng ti&#x1ec1;n thu v&#x1ec1; (5.000 tri&#x1ec7;u) &#x111;&#xfa;ng b&#x1eb1;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; ban &#x111;&#x1ea7;u (5.000 tri&#x1ec7;u). Do &#x111;&#xf3;, th&#x1edd;i gian thu h&#x1ed3;i v&#x1ed1;n c&#xf3; chi&#x1ebf;t kh&#x1ea5;u ch&#xed;nh x&#xe1;c l&#xe0; 2 n&#x103;m.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:27:09.609+00:00"
+                            },
+                            "sortIndex": 7,
+                            "qaIndex": 8,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179436
+                            },
+                            "qa": {
+                                "id": 2179436,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Trong phân tích hiệu quả kinh tế - xã hội, các khoản chi phí đào tạo lao động trong nước để phục vụ dự án được xem xét như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Là một khoản chi phí xã hội, đồng thời là một khoản đầu tư vào vốn con người, tạo ra lợi ích lâu dài cho xã hội."
+                                        },
+                                        {
+                                            "content": "Chỉ là một khoản chi phí làm giảm giá trị gia tăng của dự án."
+                                        },
+                                        {
+                                            "content": "Là một khoản chuyển giao và không ảnh hưởng đến hiệu quả kinh tế - xã hội."
+                                        },
+                                        {
+                                            "content": "Chỉ được xem xét nếu dự án sử dụng vốn ODA."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Chi phí đào tạo lao động vừa là một khoản chi phí xã hội phải bỏ ra để thực hiện dự án, vừa tạo ra một lợi ích xã hội quan trọng là nâng cao trình độ, kỹ năng cho người lao động (đầu tư vào vốn con người), có tác động tích cực và lâu dài đến năng suất của nền kinh tế."
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:00:28.284+00:00"
+                            },
+                            "sortIndex": 8,
+                            "qaIndex": 9,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179437
+                            },
+                            "qa": {
+                                "id": 2179437,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có chi phí sử dụng vốn là 10%. Tại mức tỷ suất chiết khấu 15%, NPV của dự án là 1.000. Tại mức tỷ suất chiết khấu 25%, NPV của dự án là -500. Dựa vào các thông tin này, có thể đưa ra kết luận gì về IRR của dự án?",
+                                    "options": [
+                                        {
+                                            "content": "IRR của dự án nhỏ hơn 15%."
+                                        },
+                                        {
+                                            "content": "IRR của dự án nằm trong khoảng từ 15% đến 25%."
+                                        },
+                                        {
+                                            "content": "IRR của dự án lớn hơn 25%."
+                                        },
+                                        {
+                                            "content": "Không thể xác định được mối quan hệ giữa IRR và các tỷ suất chiết khấu đã cho."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "IRR là tỷ suất chiết khấu làm cho NPV = 0. Vì tại r = 15%, NPV dương (1.000 > 0) và tại r = 25%, NPV âm (-500 < 0), nên điểm NPV = 0 (tức là IRR) phải nằm giữa hai mức tỷ suất chiết khấu này."
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:00:28.284+00:00"
+                            },
+                            "sortIndex": 9,
+                            "qaIndex": 10,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179438
+                            },
+                            "qa": {
+                                "id": 2179438,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một công ty xem xét dự án hiện đại hóa dây chuyền sản xuất. Trước khi hiện đại hóa, giá trị gia tăng thuần túy quốc gia (NNVA) hàng năm là 80 tỷ đồng, chi phí trả lương (Wg) là 60 tỷ đồng. Sau khi hiện đại hóa, NNVA dự kiến là 100 tỷ đồng, Wg là 65 tỷ đồng. Việc hiện đại hóa này có làm tăng thặng dư xã hội cho nền kinh tế không?",
+                                    "options": [
+                                        {
+                                            "content": "Có, vì thặng dư xã hội tăng từ 20 tỷ lên 35 tỷ đồng."
+                                        },
+                                        {
+                                            "content": "Không, vì chi phí trả lương tăng lên."
+                                        },
+                                        {
+                                            "content": "Có, vì NNVA sau hiện đại hóa tăng lên."
+                                        },
+                                        {
+                                            "content": "Không, vì thặng dư xã hội không thay đổi."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>Th&#x1eb7;ng d&#x1b0; x&#xe3; h&#x1ed9;i (SS) &#x111;&#x1b0;&#x1ee3;c t&#xed;nh b&#x1eb1;ng NNVA - Wg. - Tr&#x1b0;&#x1edb;c hi&#x1ec7;n &#x111;&#x1ea1;i h&#xf3;a: SS = 80 - 60 = 20 t&#x1ef7; &#x111;&#x1ed3;ng.&#xa0;<br>- Sau hi&#x1ec7;n &#x111;&#x1ea1;i h&#xf3;a: SS = 100 - 65 = 35 t&#x1ef7; &#x111;&#x1ed3;ng. V&#xec; th&#x1eb7;ng d&#x1b0; x&#xe3; h&#x1ed9;i sau hi&#x1ec7;n &#x111;&#x1ea1;i h&#xf3;a (35 t&#x1ef7;) l&#x1edb;n h&#x1a1;n tr&#x1b0;&#x1edb;c khi hi&#x1ec7;n &#x111;&#x1ea1;i h&#xf3;a (20 t&#x1ef7;), n&#xea;n d&#x1ef1; &#xe1;n n&#xe0;y c&#xf3; t&#xe1;c &#x111;&#x1ed9;ng t&#xed;ch c&#x1ef1;c, l&#xe0;m t&#x103;ng th&#x1eb7;ng d&#x1b0; x&#xe3; h&#x1ed9;i cho n&#x1ec1;n kinh t&#x1ebf;.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:27:32.987+00:00"
+                            },
+                            "sortIndex": 10,
+                            "qaIndex": 11,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179439
+                            },
+                            "qa": {
+                                "id": 2179439,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Chỉ tiêu \"Hệ số huy động tài sản cố định\" của một doanh nghiệp trong kỳ được tính bằng cách nào?",
+                                    "options": [
+                                        {
+                                            "content": "(Giá trị TSCĐ mới tăng trong kỳ) / (Tổng vốn đầu tư xây dựng cơ bản thực hiện trong kỳ)."
+                                        },
+                                        {
+                                            "content": "(Tổng vốn đầu tư thực hiện trong kỳ) / (Giá trị TSCĐ mới tăng trong kỳ)."
+                                        },
+                                        {
+                                            "content": "(Giá trị TSCĐ mới tăng trong kỳ) / (Tổng tài sản của doanh nghiệp)."
+                                        },
+                                        {
+                                            "content": "(Lợi nhuận sau thuế) / (Giá trị TSCĐ mới tăng trong kỳ)."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Hệ số huy động tài sản cố định phản ánh mức độ đạt được kết quả cuối cùng của hoạt động đầu tư. Nó được tính bằng cách so sánh giá trị tài sản cố định mới được đưa vào sử dụng trong kỳ với tổng số vốn đầu tư đã thực hiện trong kỳ đó."
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:00:28.284+00:00"
+                            },
+                            "sortIndex": 11,
+                            "qaIndex": 12,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179440
+                            },
+                            "qa": {
+                                "id": 2179440,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có tổng vốn đầu tư thực hiện trong kỳ nghiên cứu là 5.000 tỷ đồng và giá trị TSCĐ huy động trong cùng kỳ là 4.000 tỷ đồng. Chỉ tiêu \"Vốn đầu tư thực hiện của một đơn vị tài sản cố định huy động\" (<script type=\"math/tex\">i_V</script>) là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "0.8"
+                                        },
+                                        {
+                                            "content": "1.0"
+                                        },
+                                        {
+                                            "content": "1.25"
+                                        },
+                                        {
+                                            "content": "1.5"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<p>C&#xf4;ng th&#x1ee9;c t&#xed;nh:&#xa0;<script type=\"math/tex\">i_V = \\frac{I_{V_0}}{F}</script>&#xa0;Trong &#x111;&#xf3;: -&#xa0;<script type=\"math/tex\">I_{V_0}</script>&#xa0;(V&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; th&#x1ef1;c hi&#x1ec7;n) = 5.000 t&#x1ef7;.&#xa0;</p><p><script type=\"math/tex\">F</script>&#xa0;(Gi&#xe1; tr&#x1ecb; TSC&#x110; huy &#x111;&#x1ed9;ng) = 4.000 t&#x1ef7;. Thay s&#x1ed1;:&#xa0;<script type=\"math/tex\">i_V = \\frac{5.000}{4.000} = 1,25</script>&#xa0;</p><p>Ch&#x1ec9; ti&#xea;u n&#xe0;y cho bi&#x1ebf;t &#x111;&#x1ec3; c&#xf3; 1 &#x111;&#x1ed3;ng TSC&#x110; huy &#x111;&#x1ed9;ng, c&#x1ea7;n ph&#x1ea3;i b&#x1ecf; ra 1,25 &#x111;&#x1ed3;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; th&#x1ef1;c hi&#x1ec7;n.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:27:50.766+00:00"
+                            },
+                            "sortIndex": 12,
+                            "qaIndex": 13,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179441
+                            },
+                            "qa": {
+                                "id": 2179441,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án sản xuất một loại sản phẩm. Khi giá bán sản phẩm tăng lên, trong khi các yếu tố khác không đổi, điểm hòa vốn của dự án sẽ thay đổi như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Giảm xuống."
+                                        },
+                                        {
+                                            "content": "Tăng lên."
+                                        },
+                                        {
+                                            "content": "Không thay đổi."
+                                        },
+                                        {
+                                            "content": "Có thể tăng hoặc giảm tùy thuộc vào định phí."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>C&#xf4;ng th&#x1ee9;c s&#x1ea3;n l&#x1b0;&#x1ee3;ng h&#xf2;a v&#x1ed1;n:&#xa0;<script type=\"math/tex\">x = \\frac{f}{p - v}</script>.&#xa0;</p><p>Khi gi&#xe1; b&#xe1;n (p) t&#x103;ng, hi&#x1ec7;u s&#x1ed1; (p - v) &#x1edf; m&#x1eab;u s&#x1ed1; s&#x1ebd; t&#x103;ng l&#xea;n. V&#xec; t&#x1eed; s&#x1ed1; (f) kh&#xf4;ng &#x111;&#x1ed5;i, n&#xea;n k&#x1ebf;t qu&#x1ea3; c&#x1ee7;a ph&#xe9;p chia (x) s&#x1ebd; gi&#x1ea3;m xu&#x1ed1;ng.&#xa0;</p><p>&#x110;i&#x1ec1;u n&#xe0;y c&#xf3; ngh&#x129;a l&#xe0; doanh nghi&#x1ec7;p c&#x1ea7;n b&#xe1;n &#xed;t s&#x1ea3;n ph&#x1ea9;m h&#x1a1;n &#x111;&#x1ec3; &#x111;&#x1ea1;t &#x111;&#x1b0;&#x1ee3;c &#x111;i&#x1ec3;m h&#xf2;a v&#x1ed1;n.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:28:05.162+00:00"
+                            },
+                            "sortIndex": 13,
+                            "qaIndex": 14,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179442
+                            },
+                            "qa": {
+                                "id": 2179442,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi đánh giá hiệu quả đầu tư ở cấp ngành, chỉ tiêu nào thường được sử dụng để phản ánh mức tăng sản lượng so với vốn đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Mức tăng của Tổng sản phẩm quốc nội (GDP)."
+                                        },
+                                        {
+                                            "content": "Mức tăng của Doanh thu thuần."
+                                        },
+                                        {
+                                            "content": "Mức tăng của Giá trị tăng thêm (VA)."
+                                        },
+                                        {
+                                            "content": "Mức tăng của Giá trị sản xuất (GO)."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Ở cấp độ ngành, chỉ tiêu Giá trị tăng thêm (Value Added - VA) phản ánh chính xác nhất phần giá trị do chính ngành đó tạo ra, sau khi đã trừ đi các chi phí trung gian từ các ngành khác. Do đó, người ta thường so sánh mức tăng của VA với vốn đầu tư để đánh giá hiệu quả."
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:00:28.284+00:00"
+                            },
+                            "sortIndex": 14,
+                            "qaIndex": 15,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179443
+                            },
+                            "qa": {
+                                "id": 2179443,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "<p>M&#x1ed9;t c&#xf4;ng ty s&#x1ea3;n xu&#x1ea5;t hai lo&#x1ea1;i s&#x1ea3;n ph&#x1ea9;m X v&#xe0; Y v&#x1edb;i t&#x1ed5;ng &#x111;&#x1ecb;nh ph&#xed; l&#xe0; 900 tri&#x1ec7;u &#x111;&#x1ed3;ng. Th&#xf4;ng tin v&#x1ec1; k&#x1ebf; ho&#x1ea1;ch kinh doanh trong n&#x103;m nh&#x1b0; sau:</p><ul><li>S&#x1ea3;n ph&#x1ea9;m X: Doanh thu 1.000 tri&#x1ec7;u, Bi&#x1ebf;n ph&#xed; 600 tri&#x1ec7;u.</li><li>S&#x1ea3;n ph&#x1ea9;m Y: Doanh thu 1.000 tri&#x1ec7;u, Bi&#x1ebf;n ph&#xed; 500 tri&#x1ec7;u. T&#x1ed5;ng doanh thu h&#xf2;a v&#x1ed1;n c&#x1ee7;a to&#xe0;n c&#xf4;ng ty l&#xe0; bao nhi&#xea;u?</li></ul>",
+                                    "options": [
+                                        {
+                                            "content": "<p>1.800 triệu đồng</p>"
+                                        },
+                                        {
+                                            "content": "<p>2.250 triệu đồng</p>"
+                                        },
+                                        {
+                                            "content": "<p>2.000 triệu đồng</p>"
+                                        },
+                                        {
+                                            "content": "<p>1.956,5 triệu đồng</p>"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<ul><li>B&#x1b0;&#x1edb;c 1: T&#xed;nh t&#x1ef7; l&#x1ec7; l&#x1ee3;i nhu&#x1ead;n g&#xf3;p (ho&#x1eb7;c l&#xe3;i tr&#xea;n bi&#x1ebf;n ph&#xed;) v&#xe0; c&#x1a1; c&#x1ea5;u doanh thu.</li><li>T&#x1ed5;ng doanh thu = 1.000 + 1.000 = 2.000 tri&#x1ec7;u &#x111;&#x1ed3;ng.</li><li>S&#x1ea3;n ph&#x1ea9;m X:<ul><li>T&#x1ef7; l&#x1ec7; l&#x1ee3;i nhu&#x1ead;n g&#xf3;p (X) = (1.000 - 600) / 1.000 = 0,4 (hay 40%).</li><li>C&#x1a1; c&#x1ea5;u doanh thu (X) = 1.000 / 2.000 = 0,5 (hay 50%).</li></ul></li><li>S&#x1ea3;n ph&#x1ea9;m Y:<ul><li>T&#x1ef7; l&#x1ec7; l&#x1ee3;i nhu&#x1ead;n g&#xf3;p (Y) = (1.000 - 500) / 1.000 = 0,5 (hay 50%).</li><li>C&#x1a1; c&#x1ea5;u doanh thu (Y) = 1.000 / 2.000 = 0,5 (hay 50%). B&#x1b0;&#x1edb;c 2: T&#xed;nh t&#x1ef7; l&#x1ec7; l&#x1ee3;i nhu&#x1ead;n g&#xf3;p b&#xec;nh qu&#xe2;n gia quy&#x1ec1;n. T&#x1ef7; l&#x1ec7; BQGQ = (T&#x1ef7; l&#x1ec7; X * C&#x1a1; c&#x1ea5;u X) + (T&#x1ef7; l&#x1ec7; Y * C&#x1a1; c&#x1ea5;u Y) T&#x1ef7; l&#x1ec7; BQGQ = (0,4 * 0,5) + (0,5 * 0,5) = 0,20 + 0,25 = 0,45. B&#x1b0;&#x1edb;c 3: T&#xed;nh doanh thu h&#xf2;a v&#x1ed1;n. Doanh thu h&#xf2;a v&#x1ed1;n = T&#x1ed5;ng &#x111;&#x1ecb;nh ph&#xed; / T&#x1ef7; l&#x1ec7; l&#x1ee3;i nhu&#x1ead;n g&#xf3;p BQGQ Doanh thu h&#xf2;a v&#x1ed1;n = 900 / 0,45 = 2.000 tri&#x1ec7;u &#x111;&#x1ed3;ng.</li></ul></li></ul>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:30:08.558+00:00"
+                            },
+                            "sortIndex": 15,
+                            "qaIndex": 16,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179444
+                            },
+                            "qa": {
+                                "id": 2179444,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có tỷ suất hoàn vốn nội bộ (IRR) bằng đúng với tỷ suất chiết khấu xã hội (<script type=\"math/tex\">r_s</script>). Hiệu quả kinh tế của dự án này sẽ như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Dự án không có hiệu quả kinh tế."
+                                        },
+                                        {
+                                            "content": "Dự án có hiệu quả kinh tế cao."
+                                        },
+                                        {
+                                            "content": "Giá trị hiện tại thuần kinh tế (ENPV) của dự án bằng không, dự án ở ngưỡng hòa vốn kinh tế."
+                                        },
+                                        {
+                                            "content": "Giá trị hiện tại thuần kinh tế (ENPV) của dự án đạt giá trị dương."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<p>T&#x1b0;&#x1a1;ng t&#x1ef1; nh&#x1b0; trong ph&#xe2;n t&#xed;ch t&#xe0;i ch&#xed;nh, IRR l&#xe0; t&#x1ef7; su&#x1ea5;t chi&#x1ebf;t kh&#x1ea5;u l&#xe0;m cho NPV b&#x1eb1;ng 0.&#xa0;</p><p>Trong ph&#xe2;n t&#xed;ch kinh t&#x1ebf; - x&#xe3; h&#x1ed9;i, T&#x1ef7; su&#x1ea5;t ho&#xe0;n v&#x1ed1;n kinh t&#x1ebf; (EIRR) l&#xe0; t&#x1ef7; su&#x1ea5;t chi&#x1ebf;t kh&#x1ea5;u l&#xe0;m cho Gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i thu&#x1ea7;n kinh t&#x1ebf; (ENPV) b&#x1eb1;ng 0. N&#x1ebf;u EIRR b&#x1eb1;ng &#x111;&#xfa;ng v&#x1edb;i t&#x1ef7; su&#x1ea5;t chi&#x1ebf;t kh&#x1ea5;u x&#xe3; h&#x1ed9;i (l&#xe0; chi ph&#xed; c&#x1a1; h&#x1ed9;i c&#x1ee7;a v&#x1ed1;n &#x111;&#x1ed1;i v&#x1edb;i x&#xe3; h&#x1ed9;i), th&#xec; ENPV c&#x1ee7;a d&#x1ef1; &#xe1;n s&#x1ebd; b&#x1eb1;ng 0, t&#x1ee9;c l&#xe0; d&#x1ef1; &#xe1;n ch&#x1ec9; v&#x1eeb;a &#x111;&#x1ee7; b&#xf9; &#x111;&#x1eaf;p chi ph&#xed; c&#x1a1; h&#x1ed9;i x&#xe3; h&#x1ed9;i, &#x1edf; ng&#x1b0;&#x1ee1;ng h&#xf2;a v&#x1ed1;n v&#x1ec1; m&#x1eb7;t kinh t&#x1ebf;.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:30:02.240+00:00"
+                            },
+                            "sortIndex": 16,
+                            "qaIndex": 17,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179445
+                            },
+                            "qa": {
+                                "id": 2179445,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Doanh nghiệp A đang xem xét 3 dự án độc lập với nhau.\n- Dự án X: Vốn 1000, NPV 200.\n- Dự án Y: Vốn 1500, NPV 250.\n- Dự án Z: Vốn 800, NPV 180.\nDoanh nghiệp chỉ có ngân sách vốn là 2000. Doanh nghiệp nên chọn tổ hợp dự án nào để tối đa hóa NPV?",
+                                    "options": [
+                                        {
+                                            "content": "Chọn dự án X và Z."
+                                        },
+                                        {
+                                            "content": "Chỉ chọn dự án Y."
+                                        },
+                                        {
+                                            "content": "Chỉ chọn dự án X."
+                                        },
+                                        {
+                                            "content": "Chọn dự án Y và Z."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>Doanh nghi&#x1ec7;p ph&#x1ea3;i l&#x1ef1;a ch&#x1ecd;n t&#x1ed5; h&#x1ee3;p d&#x1ef1; &#xe1;n sao cho t&#x1ed5;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; kh&#xf4;ng v&#x1b0;&#x1ee3;t qu&#xe1; 2000 v&#xe0; t&#x1ed5;ng NPV l&#xe0; l&#x1edb;n nh&#x1ea5;t.&#xa0;</p><p>T&#x1ed5; h&#x1ee3;p (X, Z): T&#x1ed5;ng v&#x1ed1;n = 1000 + 800 = 1800 (&lt; 2000). T&#x1ed5;ng NPV = 200 + 180 = 380.</p><p>T&#x1ed5; h&#x1ee3;p (Y): T&#x1ed5;ng v&#x1ed1;n = 1500 (&lt; 2000). T&#x1ed5;ng NPV = 250.&#xa0;</p><p>T&#x1ed5; h&#x1ee3;p (X): T&#x1ed5;ng v&#x1ed1;n = 1000 (&lt; 2000). T&#x1ed5;ng NPV = 200.&#xa0;</p><p>T&#x1ed5; h&#x1ee3;p (Y, Z) c&#xf3; t&#x1ed5;ng v&#x1ed1;n 2300 &gt; 2000, kh&#xf4;ng kh&#x1ea3; thi. So s&#xe1;nh c&#xe1;c t&#x1ed5; h&#x1ee3;p kh&#x1ea3; thi, t&#x1ed5; h&#x1ee3;p (X, Z) cho t&#x1ed5;ng NPV cao nh&#x1ea5;t l&#xe0; 380.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:30:44.289+00:00"
+                            },
+                            "sortIndex": 17,
+                            "qaIndex": 18,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179446
+                            },
+                            "qa": {
+                                "id": 2179446,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Yếu tố nào sau đây được coi là một khoản \"lợi ích\" trong phân tích hiệu quả kinh tế - xã hội nhưng lại là một khoản \"chi phí\" trong phân tích hiệu quả tài chính?",
+                                    "options": [
+                                        {
+                                            "content": "Chi phí nguyên vật liệu."
+                                        },
+                                        {
+                                            "content": "Khấu hao tài sản cố định."
+                                        },
+                                        {
+                                            "content": "Tiền lương và tiền công trả cho người lao động."
+                                        },
+                                        {
+                                            "content": "Giá trị thanh lý tài sản cố định."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Trong phân tích tài chính, tiền lương là một khoản chi phí sản xuất của doanh nghiệp. Tuy nhiên, trong phân tích kinh tế - xã hội, tiền lương được xem là một phần của giá trị gia tăng mà dự án tạo ra và được phân phối cho người lao động, do đó nó là một khoản lợi ích xã hội."
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:00:28.284+00:00"
+                            },
+                            "sortIndex": 18,
+                            "qaIndex": 19,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179447
+                            },
+                            "qa": {
+                                "id": 2179447,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "<p>M&#x1ed9;t d&#x1ef1; &#xe1;n y&#xea;u c&#x1ea7;u v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; ban &#x111;&#x1ea7;u l&#xe0; 5.000 tri&#x1ec7;u &#x111;&#x1ed3;ng. D&#xf2;ng ti&#x1ec1;n thu&#x1ea7;n c&#x1ee7;a d&#x1ef1; &#xe1;n qua 3 n&#x103;m ho&#x1ea1;t &#x111;&#x1ed9;ng l&#x1ea7;n l&#x1b0;&#x1ee3;t l&#xe0;: N&#x103;m 1: 2.200 tri&#x1ec7;u, N&#x103;m 2: 2.420 tri&#x1ec7;u, v&#xe0; N&#x103;m 3: 3.327,5 tri&#x1ec7;u. N&#x1ebf;u t&#x1ef7; su&#x1ea5;t chi&#x1ebf;t kh&#x1ea5;u c&#x1ee7;a d&#x1ef1; &#xe1;n l&#xe0; 10%, gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i r&#xf2;ng (NPV) c&#x1ee7;a d&#x1ef1; &#xe1;n l&#xe0; bao nhi&#xea;u?</p>",
+                                    "options": [
+                                        {
+                                            "content": "<p>1.700 triệu đồng</p>"
+                                        },
+                                        {
+                                            "content": "<p>1.250 triệu đồng</p>"
+                                        },
+                                        {
+                                            "content": "<p>2.947,5 triệu đồng</p>"
+                                        },
+                                        {
+                                            "content": "<p>1.500 triệu đồng</p>"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "<p>Gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i r&#xf2;ng (NPV) &#x111;&#x1b0;&#x1ee3;c t&#xed;nh b&#x1eb1;ng t&#x1ed5;ng gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i c&#x1ee7;a c&#xe1;c d&#xf2;ng ti&#x1ec1;n thu v&#xe0;o tr&#x1eeb; &#x111;i v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; ban &#x111;&#x1ea7;u. B&#x1b0;&#x1edb;c 1: T&#xed;nh gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i (PV) c&#x1ee7;a t&#x1eeb;ng d&#xf2;ng ti&#x1ec1;n.</p><ul><li>PV D&#xf2;ng ti&#x1ec1;n n&#x103;m 1: tri&#x1ec7;u &#x111;&#x1ed3;ng.</li><li>PV D&#xf2;ng ti&#x1ec1;n n&#x103;m 2: tri&#x1ec7;u &#x111;&#x1ed3;ng.</li><li>PV D&#xf2;ng ti&#x1ec1;n n&#x103;m 3: tri&#x1ec7;u &#x111;&#x1ed3;ng. B&#x1b0;&#x1edb;c 2: T&#xed;nh t&#x1ed5;ng gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i c&#x1ee7;a c&#xe1;c d&#xf2;ng ti&#x1ec1;n thu v&#xe0;o. T&#x1ed5;ng PV = 2.000 + 2.000 + 2.500 = 6.500 tri&#x1ec7;u &#x111;&#x1ed3;ng. B&#x1b0;&#x1edb;c 3: T&#xed;nh NPV. NPV = T&#x1ed5;ng PV - V&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; ban &#x111;&#x1ea7;u NPV = 6.500 - 5.000 = 1.500 tri&#x1ec7;u &#x111;&#x1ed3;ng.</li></ul>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:33:16.753+00:00"
+                            },
+                            "sortIndex": 19,
+                            "qaIndex": 20,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179448
+                            },
+                            "qa": {
+                                "id": 2179448,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi một dự án gây ra tác động tiêu cực đến môi trường (ví dụ: ô nhiễm), chi phí để khắc phục tác động này sẽ được xử lý như thế nào trong phân tích hiệu quả kinh tế - xã hội?",
+                                    "options": [
+                                        {
+                                            "content": "Được tính là một khoản chi phí xã hội của dự án."
+                                        },
+                                        {
+                                            "content": "Được bỏ qua vì không phải là chi phí tài chính trực tiếp."
+                                        },
+                                        {
+                                            "content": "Chỉ được tính nếu có quy định của pháp luật."
+                                        },
+                                        {
+                                            "content": "Được xem là một khoản lợi ích vì tạo ra công việc cho ngành xử lý môi trường."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Các tác động ngoại ứng tiêu cực như ô nhiễm môi trường là một chi phí thực sự mà xã hội phải gánh chịu. Do đó, trong phân tích hiệu quả kinh tế - xã hội, chi phí để ngăn chặn hoặc khắc phục những thiệt hại này phải được tính vào tổng chi phí xã hội của dự án."
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:00:28.284+00:00"
+                            },
+                            "sortIndex": 20,
+                            "qaIndex": 21,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179449
+                            },
+                            "qa": {
+                                "id": 2179449,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Giá trị của chỉ tiêu \"Mức vốn đầu tư thực hiện chưa được huy động ở cuối kỳ so với toàn bộ vốn đầu tư thực hiện\" (<script type=\"math/tex\">i_e</script>) càng nhỏ thì điều đó thể hiện điều gì?",
+                                    "options": [
+                                        {
+                                            "content": "Dự án có quy mô càng lớn."
+                                        },
+                                        {
+                                            "content": "Tình trạng thi công dứt điểm được chú ý, giảm ứ đọng vốn đầu tư."
+                                        },
+                                        {
+                                            "content": "Doanh nghiệp huy động được nhiều vốn vay."
+                                        },
+                                        {
+                                            "content": "Chất lượng công trình xây dựng không được đảm bảo."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Chỉ tiêu <script type=\"math/tex\">i_e</script> so sánh lượng vốn còn tồn đọng, dở dang so với tổng vốn đã bỏ ra. Tỷ lệ này càng nhỏ chứng tỏ phần lớn vốn đầu tư đã được chuyển hóa thành tài sản cố định hoàn thành, cho thấy việc thi công có tính dứt điểm, hiệu quả quản lý vốn tốt, giảm tình trạng vốn bị \"chôn\" trong các công trình dở dang."
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:00:28.284+00:00"
+                            },
+                            "sortIndex": 21,
+                            "qaIndex": 22,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179450
+                            },
+                            "qa": {
+                                "id": 2179450,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có tổng vốn đầu tư là 10 tỷ đồng, trong đó 40% là vốn vay với lãi suất 10%/năm, 60% là vốn chủ sở hữu với chi phí cơ hội là 15%/năm. Chi phí sử dụng vốn bình quân gia quyền (WACC) của dự án này là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "12,5%"
+                                        },
+                                        {
+                                            "content": "13,0%"
+                                        },
+                                        {
+                                            "content": "12,0%"
+                                        },
+                                        {
+                                            "content": "13,5%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>WACC &#x111;&#x1b0;&#x1ee3;c t&#xed;nh b&#x1eb1;ng c&#xf4;ng th&#x1ee9;c:&#xa0;<script type=\"math/tex\">WACC = w_d \\cdot r_d \\cdot (1-T) + w_e \\cdot r_e</script>&#xa0;</p><p>Gi&#x1ea3; s&#x1eed; thu&#x1ebf; su&#x1ea5;t T=0 &#x111;&#x1ec3; &#x111;&#x1a1;n gi&#x1ea3;n h&#xf3;a theo c&#xe1;c c&#xf4;ng th&#x1ee9;c trong gi&#xe1;o tr&#xec;nh.&#xa0;<script type=\"math/tex\">WACC = w_d \\cdot r_d + w_e \\cdot r_e</script>&#xa0;</p><p>Trong &#x111;&#xf3;: -&#xa0;<script type=\"math/tex\">w_d</script>&#xa0;(t&#x1ef7; tr&#x1ecd;ng v&#x1ed1;n vay) = 40% = 0,4. -&#xa0;<script type=\"math/tex\">r_d</script>&#xa0;(l&#xe3;i su&#x1ea5;t vay) = 10% = 0,1. -&#xa0;<script type=\"math/tex\">w_e</script>&#xa0;(t&#x1ef7; tr&#x1ecd;ng v&#x1ed1;n CSH) = 60% = 0,6. -&#xa0;<script type=\"math/tex\">r_e</script>&#xa0;(chi ph&#xed; v&#x1ed1;n CSH) = 15% = 0,15.&#xa0;</p><p>Thay s&#x1ed1;:&#xa0;<script type=\"math/tex\">WACC = (0,4 \\cdot 10\\%) + (0,6 \\cdot 15\\%) = 4\\% + 9\\% = 13,0\\%</script></p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:34:33.640+00:00"
+                            },
+                            "sortIndex": 22,
+                            "qaIndex": 23,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179451
+                            },
+                            "qa": {
+                                "id": 2179451,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Hai dự án có cùng vòng đời và vốn đầu tư. Dự án X có dòng tiền tăng dần theo thời gian. Dự án Y có dòng tiền giảm dần theo thời gian. Tổng dòng tiền của hai dự án bằng nhau. Dự án nào sẽ có NPV cao hơn, giả sử tỷ suất chiết khấu dương?",
+                                    "options": [
+                                        {
+                                            "content": "NPV của hai dự án bằng nhau."
+                                        },
+                                        {
+                                            "content": "Dự án Y sẽ có NPV cao hơn."
+                                        },
+                                        {
+                                            "content": "Dự án X sẽ có NPV cao hơn."
+                                        },
+                                        {
+                                            "content": "Không đủ thông tin để kết luận."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Do có giá trị thời gian của tiền, những khoản tiền nhận được sớm hơn sẽ có giá trị hiện tại cao hơn. Dự án Y có dòng tiền giảm dần, nghĩa là các khoản thu lớn hơn đến vào những năm đầu. Khi chiết khấu về hiện tại, những khoản thu sớm này ít bị giảm giá trị hơn so với các khoản thu muộn của dự án X. Do đó, tổng giá trị hiện tại của dòng tiền (và cả NPV) của dự án Y sẽ cao hơn."
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:00:28.284+00:00"
+                            },
+                            "sortIndex": 23,
+                            "qaIndex": 24,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179452
+                            },
+                            "qa": {
+                                "id": 2179452,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án đầu tư ở địa phương A giúp khai thác một mỏ khoáng sản mới, dẫn đến việc hình thành một khu công nghiệp phụ trợ và một thị trấn dịch vụ xung quanh. Việc hình thành khu công nghiệp và thị trấn dịch vụ này được xem là loại hiệu quả nào của dự án?",
+                                    "options": [
+                                        {
+                                            "content": "Hiệu quả tài chính trực tiếp."
+                                        },
+                                        {
+                                            "content": "Hiệu quả kinh tế - xã hội gián tiếp."
+                                        },
+                                        {
+                                            "content": "Kết quả huy động tài sản cố định."
+                                        },
+                                        {
+                                            "content": "Chi phí cơ hội của dự án."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đây là các tác động lan tỏa của dự án đầu tư ban đầu. Chúng không phải là mục tiêu hay kết quả trực tiếp của dự án khai khoáng, nhưng lại là những lợi ích kinh tế - xã hội quan trọng được tạo ra một cách gián tiếp, thúc đẩy sự phát triển của các ngành nghề và khu vực liên quan."
+                                },
+                                "createTime": "2025-07-07T03:00:28.284+00:00",
+                                "updateTime": "2025-07-07T03:00:28.284+00:00"
+                            },
+                            "sortIndex": 24,
+                            "qaIndex": 25,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179453
+                            },
+                            "qa": {
+                                "id": 2179453,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một công ty có công suất thiết kế là 100.000 sản phẩm/năm. Sản lượng hòa vốn là 60.000 sản phẩm/năm. Mức độ an toàn (lề an toàn) của dự án là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "60%"
+                                        },
+                                        {
+                                            "content": "40%"
+                                        },
+                                        {
+                                            "content": "167%"
+                                        },
+                                        {
+                                            "content": "100%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>M&#x1ee9;c &#x111;&#x1ed9; an to&#xe0;n (hay L&#x1ec1; an to&#xe0;n) ph&#x1ea3;n &#xe1;nh ph&#x1ea7;n tr&#x103;m s&#x1ee5;t gi&#x1ea3;m c&#x1ee7;a s&#x1ea3;n l&#x1b0;&#x1ee3;ng ti&#xea;u th&#x1ee5; tr&#x1b0;&#x1edb;c khi c&#xf4;ng ty b&#x1eaf;t &#x111;&#x1ea7;u b&#x1ecb; l&#x1ed7;.&#xa0;</p><p>C&#xf4;ng th&#x1ee9;c:&#xa0;<script type=\"math/tex\">L_{(\\%)} = 100\\% - \\text{Mức hoạt động hòa vốn} = 100\\% - (\\frac{\\text{Sản lượng hòa vốn}}{\\text{Sản lượng dự kiến}}) \\cdot 100\\%</script>&#xa0;<script type=\"math/tex\">L_{(\\%)} = 100\\% - (\\frac{60.000}{100.000}) \\cdot 100\\% = 100\\% - 60\\% = 40\\%</script></p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:35:19.912+00:00"
+                            },
+                            "sortIndex": 25,
+                            "qaIndex": 26,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179454
+                            },
+                            "qa": {
+                                "id": 2179454,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Việc nhà nước trợ giá cho một số sản phẩm đầu vào của dự án sẽ ảnh hưởng như thế nào đến kết quả phân tích hiệu quả tài chính và hiệu quả kinh tế - xã hội?",
+                                    "options": [
+                                        {
+                                            "content": "Làm tăng hiệu quả tài chính và không ảnh hưởng đến hiệu quả kinh tế - xã hội."
+                                        },
+                                        {
+                                            "content": "Làm tăng cả hiệu quả tài chính và hiệu quả kinh tế - xã hội."
+                                        },
+                                        {
+                                            "content": "Làm giảm hiệu quả tài chính nhưng làm tăng hiệu quả kinh tế - xã hội."
+                                        },
+                                        {
+                                            "content": "Làm tăng hiệu quả tài chính (giảm chi phí cho nhà đầu tư) nhưng được tính là một khoản chi phí xã hội trong phân tích kinh tế - xã hội."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "<p>- &#x110;&#x1ed1;i v&#x1edb;i ph&#xe2;n t&#xed;ch t&#xe0;i ch&#xed;nh: Tr&#x1ee3; gi&#xe1; l&#xe0;m gi&#x1ea3;m chi ph&#xed; &#x111;&#x1ea7;u v&#xe0;o, do &#x111;&#xf3; l&#xe0;m t&#x103;ng l&#x1ee3;i nhu&#x1ead;n v&#xe0; c&#xe1;c ch&#x1ec9; ti&#xea;u hi&#x1ec7;u qu&#x1ea3; t&#xe0;i ch&#xed;nh c&#x1ee7;a nh&#xe0; &#x111;&#x1ea7;u t&#x1b0;.&#xa0;</p><p>- &#x110;&#x1ed1;i v&#x1edb;i ph&#xe2;n t&#xed;ch kinh t&#x1ebf; - x&#xe3; h&#x1ed9;i: Kho&#x1ea3;n tr&#x1ee3; gi&#xe1; n&#xe0;y l&#xe0; m&#x1ed9;t chi ph&#xed; m&#xe0; x&#xe3; h&#x1ed9;i (ng&#xe2;n s&#xe1;ch nh&#xe0; n&#x1b0;&#x1edb;c) ph&#x1ea3;i b&#x1ecf; ra.&#xa0;</p><p>Do &#x111;&#xf3;, n&#xf3; ph&#x1ea3;i &#x111;&#x1b0;&#x1ee3;c t&#xed;nh l&#xe0; m&#x1ed9;t kho&#x1ea3;n chi ph&#xed; x&#xe3; h&#x1ed9;i khi &#x111;&#xe1;nh gi&#xe1; hi&#x1ec7;u qu&#x1ea3; t&#x1ed5;ng th&#x1ec3; c&#x1ee7;a d&#x1ef1; &#xe1;n &#x111;&#x1ed1;i v&#x1edb;i n&#x1ec1;n kinh t&#x1ebf;.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:35:32.372+00:00"
+                            },
+                            "sortIndex": 26,
+                            "qaIndex": 27,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179455
+                            },
+                            "qa": {
+                                "id": 2179455,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có tổng vốn đầu tư thực hiện là 2.500 tỷ đồng, trong đó vốn đầu tư thực hiện trong các kỳ trước nhưng chưa được huy động là 500 tỷ. Hệ số huy động TSCĐ trong kỳ của toàn bộ hoạt động đầu tư này là 0.8. Giá trị TSCĐ được huy động trong kỳ là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "2.000 tỷ đồng."
+                                        },
+                                        {
+                                            "content": "1.600 tỷ đồng."
+                                        },
+                                        {
+                                            "content": "2.400 tỷ đồng."
+                                        },
+                                        {
+                                            "content": "3.125 tỷ đồng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<p>H&#x1ec7; s&#x1ed1; huy &#x111;&#x1ed9;ng TSC&#x110; c&#x1ee7;a to&#xe0;n b&#x1ed9; ho&#x1ea1;t &#x111;&#x1ed9;ng &#x111;&#x1ea7;u t&#x1b0; &#x111;&#x1b0;&#x1ee3;c t&#xed;nh theo c&#xf4;ng th&#x1ee9;c:&#xa0;<script type=\"math/tex\">\\text{Hệ số huy động TSCĐ} = \\frac{\\text{Giá trị TSCĐ được huy động trong kỳ}}{\\text{Vốn đầu tư thực hiện các kỳ trước chưa huy động} + \\text{Vốn đầu tư thực hiện trong kỳ}}</script>&#xa0;</p><p>T&#x1ed5;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; &#x111;&#xe3; th&#x1ef1;c hi&#x1ec7;n (m&#x1eab;u s&#x1ed1;) = 500 + (2.500 - 500) = 2.500 t&#x1ef7;. <i><strong>(L&#x1b0;u &#xfd;: &quot;T&#x1ed5;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; th&#x1ef1;c hi&#x1ec7;n l&#xe0; 2.500&quot; bao g&#x1ed3;m c&#x1ea3; ph&#x1ea7;n d&#x1edf; dang k&#x1ef3; tr&#x1b0;&#x1edb;c).&#xa0;</strong></i></p><p>Gi&#xe1; tr&#x1ecb; TSC&#x110; &#x111;&#x1b0;&#x1ee3;c huy &#x111;&#x1ed9;ng trong k&#x1ef3; = H&#x1ec7; s&#x1ed1; huy &#x111;&#x1ed9;ng TSC&#x110; x T&#x1ed5;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; &#x111;&#xe3; th&#x1ef1;c hi&#x1ec7;n&#xa0;</p><p>Gi&#xe1; tr&#x1ecb; TSC&#x110; &#x111;&#x1b0;&#x1ee3;c huy &#x111;&#x1ed9;ng trong k&#x1ef3; = 0,8 x 2.500 = 2.000 t&#x1ef7; &#x111;&#x1ed3;ng.&#xa0;</p><p>N&#x1ebf;u &quot;T&#x1ed5;ng v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0; th&#x1ef1;c hi&#x1ec7;n&quot; l&#xe0; ch&#x1ec9; t&#xed;nh trong k&#x1ef3; n&#xe0;y, th&#xec; m&#x1eab;u s&#x1ed1; = 500 + 2500 = 3000. Gi&#xe1; tr&#x1ecb; TSC&#x110; = 0.8 * 3000 = 2400.&#xa0;</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:36:03.768+00:00"
+                            },
+                            "sortIndex": 27,
+                            "qaIndex": 28,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179456
+                            },
+                            "qa": {
+                                "id": 2179456,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Điều gì xảy ra với giá trị hiện tại ròng (NPV) của một dự án đầu tư thông thường khi tỷ suất chiết khấu tăng lên?",
+                                    "options": [
+                                        {
+                                            "content": "NPV sẽ tăng lên."
+                                        },
+                                        {
+                                            "content": "NPV sẽ giảm xuống."
+                                        },
+                                        {
+                                            "content": "NPV không thay đổi."
+                                        },
+                                        {
+                                            "content": "NPV sẽ trở thành số âm."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Một dự án đầu tư thông thường có dòng tiền ban đầu là số âm (chi đầu tư) và các dòng tiền sau đó là số dương (thu nhập). Tỷ suất chiết khấu nằm ở mẫu số của công thức tính giá trị hiện tại. Khi tỷ suất chiết khấu (r) tăng, mẫu số <script type=\"math/tex\">(1+r)^n</script> tăng, làm cho giá trị hiện tại của các dòng tiền thu vào trong tương lai giảm xuống. Do đó, NPV của dự án sẽ giảm."
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:00:28.285+00:00"
+                            },
+                            "sortIndex": 28,
+                            "qaIndex": 29,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179457
+                            },
+                            "qa": {
+                                "id": 2179457,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có dòng tiền ròng như sau: Năm 0: -1.000; Năm 1: 400; Năm 2: 500; Năm 3: 600. IRR của dự án được tính ra là 24%. Nếu chi phí sử dụng vốn của công ty là 20%, NPV của dự án sẽ như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "NPV < 0."
+                                        },
+                                        {
+                                            "content": "NPV = 0."
+                                        },
+                                        {
+                                            "content": "NPV > 0."
+                                        },
+                                        {
+                                            "content": "Không thể xác định được từ thông tin đã cho."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Có một mối quan hệ trực tiếp giữa IRR, chi phí vốn (r), và NPV.\n- Nếu IRR > r, thì NPV > 0.\n- Nếu IRR < r, thì NPV < 0.\n- Nếu IRR = r, thì NPV = 0.\nTrong trường hợp này, IRR (24%) lớn hơn chi phí vốn (20%), do đó có thể kết luận chắc chắn rằng NPV của dự án sẽ dương."
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:00:28.285+00:00"
+                            },
+                            "sortIndex": 29,
+                            "qaIndex": 30,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179458
+                            },
+                            "qa": {
+                                "id": 2179458,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi tính toán khối lượng vốn đầu tư thực hiện cho công tác mua sắm thiết bị nhập khẩu, giá trị của thiết bị được tính đến thời điểm nào?",
+                                    "options": [
+                                        {
+                                            "content": "Tính đến khi thiết bị được sản xuất xong tại nước ngoài."
+                                        },
+                                        {
+                                            "content": "Tính đến cảng của nước xuất khẩu."
+                                        },
+                                        {
+                                            "content": "Tính đến cảng Việt Nam (giá CIF)."
+                                        },
+                                        {
+                                            "content": "Tính đến khi thiết bị được lắp đặt và chạy thử thành công."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Theo quy định, đối với thiết bị nhập khẩu, giá mua thiết bị được tính là giá tính đến cảng Việt Nam (thường là giá CIF - Cost, Insurance, Freight), tức là đã bao gồm chi phí mua hàng, bảo hiểm và cước vận tải quốc tế. Các chi phí phát sinh sau đó (vận chuyển nội địa, lưu kho, lắp đặt...) sẽ được tính riêng."
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:00:28.285+00:00"
+                            },
+                            "sortIndex": 30,
+                            "qaIndex": 31,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179459
+                            },
+                            "qa": {
+                                "id": 2179459,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có sản lượng hòa vốn lý thuyết là 20.000 sản phẩm. Định phí hàng năm (không kể khấu hao) là 800 triệu đồng. Lãi trên biến phí đơn vị (p - v) của sản phẩm là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "40.000 đồng."
+                                        },
+                                        {
+                                            "content": "50.000 đồng."
+                                        },
+                                        {
+                                            "content": "25.000 đồng."
+                                        },
+                                        {
+                                            "content": "60.000 đồng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>T&#x1eeb; c&#xf4;ng th&#x1ee9;c s&#x1ea3;n l&#x1b0;&#x1ee3;ng h&#xf2;a v&#x1ed1;n:&#xa0;<script type=\"math/tex\">x = \\frac{f}{p - v}</script>&#xa0;</p><p>Ta c&#xf3; th&#x1ec3; suy ra c&#xf4;ng th&#x1ee9;c t&#xed;nh l&#xe3;i tr&#xea;n bi&#x1ebf;n ph&#xed; &#x111;&#x1a1;n v&#x1ecb;:&#xa0;<script type=\"math/tex\">p - v = \\frac{f}{x}</script>&#xa0;</p><p>Trong &#x111;&#xf3;: - f (&#x110;&#x1ecb;nh ph&#xed; kh&#xf4;ng k&#x1ec3; kh&#x1ea5;u hao, v&#xec; h&#xf2;a v&#x1ed1;n l&#xfd; thuy&#x1ebf;t t&#xed;nh tr&#xea;n t&#x1ed5;ng &#x111;&#x1ecb;nh ph&#xed;.&#xa0;</p><p>Gi&#x1ea3; s&#x1eed; &#x111;&#x1ec1; b&#xe0;i mu&#x1ed1;n n&#xf3;i f l&#xe0; ph&#x1ea7;n &#x111;&#x1ecb;nh ph&#xed; b&#x1eb1;ng ti&#x1ec1;n) = 800.000.000 &#x111;&#x1ed3;ng.&#xa0;</p><p>x (S&#x1ea3;n l&#x1b0;&#x1ee3;ng h&#xf2;a v&#x1ed1;n) = 20.000 s&#x1ea3;n ph&#x1ea9;m.&#xa0;</p><p>Thay s&#x1ed1;:&#xa0;<script type=\"math/tex\">p - v = \\frac{800.000.000}{20.000} = 40.000</script>&#xa0;&#x111;&#x1ed3;ng.</p>"
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:36:52.113+00:00"
+                            },
+                            "sortIndex": 31,
+                            "qaIndex": 32,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70104,
+                                "qaId": 2179460
+                            },
+                            "qa": {
+                                "id": 2179460,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Khả năng đáp ứng nhu cầu sản xuất, phục vụ của các tài sản cố định đã được huy động vào sử dụng\" là định nghĩa của khái niệm nào?",
+                                    "options": [
+                                        {
+                                            "content": "Khối lượng vốn đầu tư thực hiện."
+                                        },
+                                        {
+                                            "content": "Năng lực sản xuất phục vụ tăng thêm."
+                                        },
+                                        {
+                                            "content": "Hiệu quả tài chính."
+                                        },
+                                        {
+                                            "content": "Giá trị tài sản cố định huy động."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Đây chính là định nghĩa của năng lực sản xuất phục vụ tăng thêm. Nó là kết quả cuối cùng của hoạt động đầu tư, thể hiện ở khả năng tạo ra sản phẩm hoặc dịch vụ theo đúng công suất thiết kế của các tài sản đã được đầu tư."
+                                },
+                                "createTime": "2025-07-07T03:00:28.285+00:00",
+                                "updateTime": "2025-07-07T03:00:28.285+00:00"
+                            },
+                            "sortIndex": 32,
+                            "qaIndex": 33,
+                            "score": 1.00,
+                            "refQAIds": []
+                        }
+                    ]
+                }
+            ]
+        },
+        "testTemplate": {
+            "clazz": "TestTemplate$HibernateProxy$fSYDxadZ",
+            "id": 29266,
+            "createTime": "2025-07-07T02:51:04.049+00:00",
+            "updateTime": "2025-10-16T08:27:18.328+00:00",
+            "attemptCount": 2,
+            "meta": {
+                "name": "Trắc nghiệm ôn tập kiến thức chương 5 - Kinh tế đầu tư NEU",
+                "slug": "trac-nghiem-on-tap-kien-thuc-chuong-5-kinh-te-da",
+                "description": "Tổng hợp 40+ câu hỏi trắc nghiệm ôn tập Chương 5 môn Kinh tế đầu tư NEU. Bộ đề thi bám sát giáo trình, bao gồm các dạng bài tập lý thuyết, tình huống và tính toán nâng cao về hiệu quả tài chính (NPV, IRR, B/C, điểm hòa vốn) và hiệu quả kinh tế-xã hội của dự án đầu tư. Luyện tập ngay để nắm vững kiến thức và tự tin đạt điểm cao trong kỳ thi cuối kỳ. Có đáp án và giải thích chi tiết cho từng câu.",
+                "timeInSecond": 3600,
+                "totalQAVariants": [
+                    40
+                ],
+                "totalQA": 80,
+                "totalVariant": 2,
+                "userLabels": [
+                    "kinh tế đầu tư",
+                    " trắc nghiệm kinh tế đầu tư",
+                    " kinh tế đầu tư neu",
+                    " chương 5 kinh tế đầu tư",
+                    " hiệu quả dự án đầu tư",
+                    " hiệu quả tài chính",
+                    " hiệu quả kinh tế xã hội",
+                    " NPV",
+                    " IRR",
+                    " điểm hòa vốn",
+                    " ICOR",
+                    " ôn thi kinh tế đầu tư",
+                    " đề thi kinh tế đầu tư",
+                    " bài tập kinh tế đầu tư",
+                    " đại học kinh tế quốc dân"
+                ],
+                "unlockPoint": 80
+            },
+            "variantType": "FIXED",
+            "thumbnailPath": "/api/public/file/course/100/427ad446fb9a588c458c0659f996aece.png",
+            "labels": [
+                {
+                    "id": 30,
+                    "slug": "grade_neu",
+                    "title": "Đại học Kinh tế Quốc dân NEU"
+                },
+                {
+                    "id": 260,
+                    "slug": "subject_kinh-te-dau-tu",
+                    "title": "Kinh tế đầu tư"
+                }
+            ],
+            "labelIds": [
+                30,
+                260
+            ],
+            "viewCount": 49,
+            "attemptCount7Day": 2,
+            "conquestCount": 1,
+            "verified": true,
+            "explained": true,
+            "evaluateType": "SCORE",
+            "variants": [
+                {
+                    "clazz": "TestVariant$HibernateProxy$V8uiberP",
+                    "id": 59659,
+                    "createTime": "2025-07-07T03:00:22.969+00:00",
+                    "updateTime": "2025-11-01T01:20:42.654+00:00",
+                    "attemptCount": 0,
+                    "meta": {
+                        "name": "Đề 2",
+                        "totalScore": 40.00,
+                        "totalQA": 40,
+                        "unlockPoint": 40
+                    },
+                    "sortIndex": 1
+                },
+                {
+                    "clazz": "TestVariant",
+                    "id": 59658,
+                    "createTime": "2025-07-07T02:51:04.100+00:00",
+                    "updateTime": "2025-11-01T01:20:42.389+00:00",
+                    "attemptCount": 2,
+                    "meta": {
+                        "name": "Đề 1",
+                        "totalScore": 40.00,
+                        "totalQA": 40,
+                        "unlockPoint": 40
+                    }
+                }
+            ],
+            "personalizeData": {
+                "conquering": false,
+                "percentage": 0,
+                "totalQA": 0,
+                "totalCorrectQA": 0,
+                "totalIncorrectQA": 0,
+                "totalPendingQA": 0,
+                "unlockVariantIds": [
+                    59658,
+                    59659
+                ],
+                "testAttemptResult": {
+                    "59658": {
+                        "classificationFactorScores": "",
+                        "attemptCount": 1,
+                        "scorePercent": 0,
+                        "lastAttempt": "2025-11-24T09:55:47.069+00:00",
+                        "testTemplateId": 29266,
+                        "testVariantId": 59658,
+                        "score": 0.00
+                    },
+                    "59659": {
+                        "classificationFactorScores": "",
+                        "attemptCount": 1,
+                        "scorePercent": 0,
+                        "lastAttempt": "2025-11-24T09:56:18.806+00:00",
+                        "testTemplateId": 29266,
+                        "testVariantId": 59659,
+                        "score": 0.00
+                    }
+                }
+            }
+        },
+        "score": 0.00,
+        "scorePercent": 0,
+        "startTime": "2025-11-24T09:56:18.805+00:00",
+        "submitTime": "2025-11-24T09:56:23.404+00:00",
+        "endTime": "2025-11-24T10:56:18.805+00:00",
+        "status": "FINISHED",
+        "createTime": "2025-11-24T09:56:18.806+00:00",
+        "updateTime": "2025-11-24T09:56:23.406+00:00",
+        "progress": {
+            "mapQAAnswer": {}
+        },
+        "similarTests": [
+            {
+                "clazz": "TestTemplate",
+                "id": 29044,
+                "createTime": "2025-05-23T07:15:32.024+00:00",
+                "updateTime": "2025-07-08T01:47:54.274+00:00",
+                "attemptCount": 2,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức chương 5 - Kinh tế vĩ mô FTU",
+                    "slug": "trac-nghiem-chuong-5-kinh-te-vi-mo-dh-ngoai-thuong",
+                    "description": "Bộ câu hỏi trắc nghiệm online Chương 5 Kinh tế Vĩ mô FTU giúp bạn ôn tập và đánh giá hiểu biết về Tổng Cầu (AD), Tổng Cung (AS), mô hình AD-AS, và các biến động kinh tế.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "Trắc nghiệm Kinh tế Vĩ mô",
+                        " Câu hỏi KTVM",
+                        " Đề thi KTVM FTU",
+                        " Ôn tập KTVM",
+                        " Kiểm tra KTVM",
+                        " Chương 5 KTVM FTU",
+                        " Tổng Cầu",
+                        " Tổng Cung",
+                        " AD",
+                        " AS",
+                        " SRAS",
+                        " LRAS",
+                        " Mô hình AD-AS",
+                        " Biến động kinh tế",
+                        " Suy thoái",
+                        " Lạm phát",
+                        " Chính sách kinh tế",
+                        " FTU",
+                        " Câu hỏi trắc nghiệm AD-AS"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/75/5de73cd36638bdb6c861d517144fe75b.png",
+                "labels": [],
+                "labelIds": [
+                    43,
+                    158
+                ],
+                "viewCount": 187,
+                "attemptCount7Day": 1,
+                "conquestCount": 0,
+                "verified": true,
+                "explained": false,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29286,
+                "createTime": "2025-07-11T10:46:19.284+00:00",
+                "updateTime": "2025-07-11T10:49:36.817+00:00",
+                "attemptCount": 1,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức chương 5 - Kinh tế vi mô UEB",
+                    "slug": "trac-nghiem-on-tap-chuong-5",
+                    "description": "Thực hành trắc nghiệm ôn tập Chương 5 “Thị trường Cạnh tranh Hoàn hảo” để nắm vững khái niệm, đặc điểm và điều kiện tồn tại của thị trường cạnh tranh hoàn hảo (đường cầu nằm ngang, tính đồng nhất sản phẩm, hoàn hảo thông tin, tự do nhập – xuất ngành), cũng như quy luật cung ứng ngắn hạn và dài hạn của doanh nghiệp và ngành trong điều kiện cạnh tranh hoàn hảo. Phù hợp cho sinh viên và người tự học kinh tế vi mô. :contentReference[oaicite:0]{index=0}",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "trắc nghiệm ôn tập",
+                        " chương 5",
+                        " thị trường cạnh tranh hoàn hảo",
+                        " kinh tế vi mô",
+                        " cung ứng",
+                        " cầu",
+                        " điều kiện thị trường",
+                        " MC",
+                        " ATC",
+                        " LMC",
+                        " LAC"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/102/bf3a11d6c622a99a036b7383143658a3.png",
+                "labels": [],
+                "labelIds": [
+                    42,
+                    163
+                ],
+                "viewCount": 100,
+                "attemptCount7Day": 1,
+                "conquestCount": 3,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29027,
+                "createTime": "2025-05-22T06:47:28.593+00:00",
+                "updateTime": "2025-05-28T12:52:08.054+00:00",
+                "attemptCount": 6,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 5 - Pháp luật đại cương NEU",
+                    "slug": "trac-nghiem-on-tap-chuong-5-phap-luat-dai-cuong-",
+                    "description": "<p>B&#xe0;i tr&#x1eaf;c nghi&#x1ec7;m online &#xf4;n t&#x1ead;p ki&#x1ebf;n th&#x1ee9;c ch&#x1b0;&#x1a1;ng 5 Lu&#x1ead;t H&#xe0;nh Ch&#xed;nh Vi&#x1ec7;t Nam, gi&#xe1;o tr&#xec;nh Ph&#xe1;p lu&#x1ead;t &#x111;&#x1ea1;i c&#x1b0;&#x1a1;ng &#x110;&#x1ea1;i h&#x1ecd;c Kinh t&#x1ebf; Qu&#x1ed1;c d&#xe2;n NEU. Ki&#x1ec3;m tra v&#xe0; c&#x1ee7;ng c&#x1ed1; hi&#x1ec3;u bi&#x1ebf;t v&#x1ec1; c&#xe1;c quy &#x111;&#x1ecb;nh ph&#xe1;p lu&#x1ead;t h&#xe0;nh ch&#xed;nh, gi&#xfa;p sinh vi&#xea;n &#xf4;n thi hi&#x1ec7;u qu&#x1ea3;.</p>",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "Trắc Nghiệm Luật Hành Chính",
+                        " Ôn Tập Pháp Luật Đại Cương",
+                        " NEU",
+                        " Kiểm Tra Kiến Thức",
+                        " Chương 5",
+                        " Trắc Nghiệm Online"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/72/f0f66456c586f212e22b24123a9ed67d.png",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    63
+                ],
+                "viewCount": 244,
+                "attemptCount7Day": 1,
+                "conquestCount": 0,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29253,
+                "createTime": "2025-07-03T06:54:44.202+00:00",
+                "updateTime": "2025-07-03T07:07:22.316+00:00",
+                "attemptCount": 0,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 5 - Quan hệ công chúng (NEU)",
+                    "slug": "trac-nghiem-on-tap-chuong-5-quan-he-cong-chung-",
+                    "description": "Kiểm tra và củng cố kiến thức chương 5 môn Quan hệ Công chúng (NEU) với bộ đề trắc nghiệm online chuẩn xác, bao quát các chủ đề về dư luận, dòng chảy dư luận, thuyết phục PR và quản trị khủng hoảng. Hoàn thành quiz để nắm vững lý thuyết và tự tin trước kỳ thi.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "trắc nghiệm online",
+                        " Ôn tập Quan hệ Công chúng",
+                        " chương 5 NEU",
+                        " dư luận",
+                        " quản trị khủng hoảng",
+                        " public relations quiz",
+                        " quiz Quan hệ công chúng"
+                    ]
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/99/88efbb3fdba66bb285964a2f839c1698.png",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    381
+                ],
+                "viewCount": 76,
+                "attemptCount7Day": 0,
+                "conquestCount": 0,
+                "verified": false,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 28933,
+                "createTime": "2025-04-28T02:49:03.833+00:00",
+                "updateTime": "2025-06-19T02:26:28.941+00:00",
+                "attemptCount": 3,
+                "meta": {
+                    "name": "Trắc nghiệm Ôn Tập Chương 5: Hệ Thống Thông Tin Quản Lý HCE",
+                    "slug": "trac-nghiem-kien-thuc-chuong-5-online-mien-phi-c",
+                    "description": "<p>Thử sức ngay với bài trắc nghiệm kiến thức chương 5 hoàn toàn miễn phí, kèm đáp án chi tiết giúp bạn tự ôn tập và đánh giá mức độ hiểu bài. Nội dung bám sát chương trình học, hỗ trợ học sinh, sinh viên và người tự học củng cố kiến thức hiệu quả. Sẵn sàng chinh phục điểm cao ngay hôm nay!</p>",
+                    "timeInSecond": 6300,
+                    "totalQAVariants": [
+                        50
+                    ],
+                    "totalQA": 50,
+                    "totalVariant": 1,
+                    "userLabels": [
+                        "trắc nghiệm chương 5",
+                        "bài tập chương 5",
+                        "kiểm tra kiến thức chương 5",
+                        "ôn tập chương 5",
+                        "đề thi chương 5",
+                        "trắc nghiệm miễn phí",
+                        "học online chương 5",
+                        "luyện thi chương 5",
+                        "trắc nghiệm có đáp án",
+                        "tự học chương 5"
+                    ],
+                    "unlockPoint": 50
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/61/4232378eae2f7cb916dc2a08b9319e6e.png",
+                "labels": [],
+                "labelIds": [
+                    48,
+                    153
+                ],
+                "viewCount": 273,
+                "attemptCount7Day": 1,
+                "conquestCount": 1,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            }
+        ],
+        "relateCourseList": [
+            {
+                "id": 100,
+                "meta": {
+                    "name": "Kinh tế đầu tư - Giáo trình Đại học Kinh tế Quốc dân NEU",
+                    "slug": "kinh-te-dau-tu-giao-trinh-dai-hoc-kinh-te-quoc-dan-neu",
+                    "description": "<p>N&#x1eaf;m v&#x1eef;ng to&#xe0;n b&#x1ed9; ki&#x1ebf;n th&#x1ee9;c v&#x1ec1; kinh t&#x1ebf; &#x111;&#x1ea7;u t&#x1b0; t&#x1eeb; c&#x1a1; b&#x1ea3;n &#x111;&#x1ebf;n chuy&#xea;n s&#xe2;u v&#x1edb;i kh&#xf3;a h&#x1ecd;c online &#x111;&#x1b0;&#x1ee3;c x&#xe2;y d&#x1ef1;ng b&#xe1;m s&#xe1;t theo gi&#xe1;o tr&#xec;nh chu&#x1ea9;n c&#x1ee7;a &#x110;&#x1ea1;i h&#x1ecd;c Kinh t&#x1ebf; Qu&#x1ed1;c d&#xe2;n. Kh&#xf3;a h&#x1ecd;c s&#x1ebd; trang b&#x1ecb; cho b&#x1ea1;n h&#x1ec7; th&#x1ed1;ng ki&#x1ebf;n th&#x1ee9;c to&#xe0;n di&#x1ec7;n, bao g&#x1ed3;m: nh&#x1eef;ng v&#x1ea5;n &#x111;&#x1ec1; l&#xfd; lu&#x1ead;n chung v&#x1ec1; &#x111;&#x1ea7;u t&#x1b0; v&#xe0; &#x111;&#x1ea7;u t&#x1b0; ph&#xe1;t tri&#x1ec3;n, c&#xe1;c ngu&#x1ed3;n v&#x1ed1;n v&#xe0; c&#xe1;ch huy &#x111;&#x1ed9;ng v&#x1ed1;n, t&#x1ed5; ch&#x1ee9;c qu&#x1ea3;n l&#xfd; v&#xe0; k&#x1ebf; ho&#x1ea1;ch h&#xf3;a ho&#x1ea1;t &#x111;&#x1ed9;ng &#x111;&#x1ea7;u t&#x1b0;, ph&#x1b0;&#x1a1;ng ph&#xe1;p &#x111;&#xe1;nh gi&#xe1; hi&#x1ec7;u qu&#x1ea3;, c&#xe1;ch l&#x1ead;p v&#xe0; th&#x1ea9;m &#x111;&#x1ecb;nh d&#x1ef1; &#xe1;n &#x111;&#x1ea7;u t&#x1b0; chuy&#xea;n nghi&#x1ec7;p, c&#xe1;c v&#x1ea5;n &#x111;&#x1ec1; v&#x1ec1; &#x111;&#x1ea5;u th&#x1ea7;u v&#xe0; quan h&#x1ec7; qu&#x1ed1;c t&#x1ebf; trong &#x111;&#x1ea7;u t&#x1b0;.&#xa0;</p>",
+                    "thumbnailPath": "/api/public/file/course/100/427ad446fb9a588c458c0659f996aece.png",
+                    "keywords": [
+                        "Kinh tế đầu tư",
+                        " Đầu tư phát triển",
+                        " NEU",
+                        " Đại học Kinh tế Quốc dân",
+                        " Quản lý đầu tư",
+                        " Lập dự án đầu tư",
+                        " Thẩm định dự án",
+                        " Hiệu quả đầu tư",
+                        " Phân tích đầu tư",
+                        " Đấu thầu",
+                        " Giáo trình kinh tế đầu tư",
+                        " Khóa học đầu tư",
+                        " Đầu tư tài chính",
+                        " Đầu tư là gì"
+                    ],
+                    "totalSection": 10,
+                    "totalItem": 10,
+                    "totalTest": 10,
+                    "totalKnowledge": 9,
+                    "totalPresentation": 9,
+                    "totalQA": 770,
+                    "totalMaterial": 28
+                },
+                "publishStatus": "PUBLISHED",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    260
+                ],
+                "createTime": "2025-07-04T03:33:00.754+00:00",
+                "updateTime": "2025-11-24T04:58:26.495+00:00",
+                "attemptCount": 0,
+                "viewCount": 372,
+                "verified": false
+            }
+        ]
+    }
+}

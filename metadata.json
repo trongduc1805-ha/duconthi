@@ -1,0 +1,5 @@
+{
+  "name": "Ôn thi",
+  "description": "A comprehensive quiz and exam practice application supporting custom JSON data imports, real-time scoring, and detailed explanations.",
+  "requestFramePermissions": []
+}

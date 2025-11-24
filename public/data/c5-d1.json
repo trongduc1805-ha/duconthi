@@ -1,0 +1,2023 @@
+{
+    "code": "SUCCESS",
+    "data": {
+        "id": 53861,
+        "testVariant": {
+            "clazz": "TestVariant$HibernateProxy$V8uiberP",
+            "id": 59658,
+            "createTime": "2025-07-07T02:51:04.100+00:00",
+            "updateTime": "2025-11-01T01:20:42.389+00:00",
+            "attemptCount": 2,
+            "meta": {
+                "name": "Đề 1",
+                "totalScore": 40.00,
+                "totalQA": 40,
+                "unlockPoint": 40
+            },
+            "sections": [
+                {
+                    "id": 70103,
+                    "sortIndex": 0,
+                    "meta": {
+                        "name": "",
+                        "totalQA": 0,
+                        "totalScore": 0
+                    },
+                    "qaList": [
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179388
+                            },
+                            "qa": {
+                                "id": 2179388,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Trong công thức tính vốn đầu tư thực hiện cho công tác xây lắp, chi phí chung (C) được xác định dựa trên cơ sở nào?",
+                                    "options": [
+                                        {
+                                            "content": "Tỷ lệ phần trăm so với chi phí nhân công trong dự toán xây dựng."
+                                        },
+                                        {
+                                            "content": "Tỷ lệ phần trăm so với tổng chi phí vật liệu."
+                                        },
+                                        {
+                                            "content": "Một con số cố định do nhà thầu đề xuất."
+                                        },
+                                        {
+                                            "content": "Tỷ lệ phần trăm so với toàn bộ giá thành dự toán công tác xây lắp."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Theo phương pháp tính, chi phí chung (C) trong dự toán xây lắp được tính theo tỷ lệ phần trăm so với chi phí nhân công. Tỷ lệ này do Nhà nước quy định theo từng loại công trình cụ thể (dân dụng, công nghiệp, giao thông...)."
+                                },
+                                "createTime": "2025-07-07T02:53:52.458+00:00",
+                                "updateTime": "2025-07-07T02:53:52.459+00:00"
+                            },
+                            "sortIndex": 0,
+                            "qaIndex": 1,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179389
+                            },
+                            "qa": {
+                                "id": 2179389,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có quy mô lớn và thời gian thực hiện kéo dài nhiều năm. Việc huy động từng hạng mục công trình có khả năng hoạt động độc lập ngay sau khi hoàn thành được gọi là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Huy động bộ phận."
+                                        },
+                                        {
+                                            "content": "Huy động toàn bộ."
+                                        },
+                                        {
+                                            "content": "Huy động theo tiến độ."
+                                        },
+                                        {
+                                            "content": "Huy động tức thời."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Huy động bộ phận là việc đưa từng đối tượng, hạng mục xây dựng của công trình có khả năng phát huy tác dụng độc lập vào hoạt động ở những thời điểm khác nhau do thiết kế quy định, thường áp dụng cho các dự án lớn, phức tạp."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.501+00:00"
+                            },
+                            "sortIndex": 1,
+                            "qaIndex": 2,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179390
+                            },
+                            "qa": {
+                                "id": 2179390,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Chỉ tiêu nào phản ánh mức độ hoàn thành của từng phần việc cụ thể trong một dự án đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Hệ số huy động tài sản cố định của dự án."
+                                        },
+                                        {
+                                            "content": "Tỷ lệ vốn đầu tư thực hiện của dự án."
+                                        },
+                                        {
+                                            "content": "Tỷ lệ huy động các hạng mục công trình của dự án."
+                                        },
+                                        {
+                                            "content": "Tỷ lệ hoàn thành của hạng mục, đối tượng xây dựng của dự án."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Tỷ lệ hoàn thành của hạng mục, đối tượng xây dựng được tính bằng cách lấy vốn đầu tư đã thực hiện của hạng mục đó chia cho tổng vốn đầu tư của hạng mục, qua đó phản ánh mức độ hoàn thành của chính hạng mục đó."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.503+00:00"
+                            },
+                            "sortIndex": 2,
+                            "qaIndex": 3,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179391
+                            },
+                            "qa": {
+                                "id": 2179391,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi phân tích hiệu quả tài chính, việc quy đổi các khoản tiền phát sinh ở tương lai về thời điểm hiện tại được gọi là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Chiết khấu dòng tiền."
+                                        },
+                                        {
+                                            "content": "Tích lũy dòng tiền."
+                                        },
+                                        {
+                                            "content": "Bình quân hóa dòng tiền."
+                                        },
+                                        {
+                                            "content": "Kế toán dòng tiền."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Chiết khấu là quá trình tính toán giá trị hiện tại (PV) của một khoản tiền hoặc một dòng tiền sẽ nhận được trong tương lai. Quá trình này sử dụng một tỷ suất chiết khấu để phản ánh giá trị thời gian của tiền và rủi ro."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.505+00:00"
+                            },
+                            "sortIndex": 3,
+                            "qaIndex": 4,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179392
+                            },
+                            "qa": {
+                                "id": 2179392,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án đầu tư sử dụng vốn tự có. Khi xác định tỷ suất chiết khấu (r) để phân tích hiệu quả tài chính, yếu tố nào cần được xem xét hàng đầu?",
+                                    "options": [
+                                        {
+                                            "content": "Lãi suất cho vay của ngân hàng thương mại."
+                                        },
+                                        {
+                                            "content": "Lợi tức cổ phần của các công ty cùng ngành."
+                                        },
+                                        {
+                                            "content": "Chi phí cơ hội của vốn."
+                                        },
+                                        {
+                                            "content": "Tỷ lệ lạm phát dự kiến."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Khi sử dụng vốn tự có, nhà đầu tư đã từ bỏ cơ hội đầu tư vào một lĩnh vực khác. Do đó, tỷ suất chiết khấu (r) phải phản ánh được mức sinh lời mà nhà đầu tư có thể nhận được từ cơ hội đầu tư tốt nhất đã bị bỏ lỡ, đó chính là chi phí cơ hội của vốn."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.507+00:00"
+                            },
+                            "sortIndex": 4,
+                            "qaIndex": 5,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179393
+                            },
+                            "qa": {
+                                "id": 2179393,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có vốn đầu tư ban đầu là 2.000 triệu đồng. Thu nhập thuần (lợi nhuận sau thuế và khấu hao) dự kiến trong 4 năm đầu lần lượt là 500, 600, 700, 800 triệu đồng. Xác định thời gian thu hồi vốn đầu tư giản đơn của dự án.",
+                                    "options": [
+                                        {
+                                            "content": "3,5 năm."
+                                        },
+                                        {
+                                            "content": "3 năm."
+                                        },
+                                        {
+                                            "content": "4 năm."
+                                        },
+                                        {
+                                            "content": "3,86 năm."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>B&#x1b0;&#x1edb;c 1: T&#xed;nh thu nh&#x1ead;p thu&#x1ea7;n l&#x169;y k&#x1ebf; qua c&#xe1;c n&#x103;m. - N&#x103;m 1: 500 tri&#x1ec7;u. - N&#x103;m 2: 500 + 600 = 1.100 tri&#x1ec7;u. - N&#x103;m 3: 1.100 + 700 = 1.800 tri&#x1ec7;u.&#xa0;</p><p>B&#x1b0;&#x1edb;c 2: X&#xe1;c &#x111;&#x1ecb;nh ph&#x1ea7;n v&#x1ed1;n c&#xf2;n l&#x1ea1;i ph&#x1ea3;i thu h&#x1ed3;i sau n&#x103;m th&#x1ee9; 3. V&#x1ed1;n c&#xf2;n l&#x1ea1;i = 2.000 - 1.800 = 200 tri&#x1ec7;u.&#xa0;</p><p>B&#x1b0;&#x1edb;c 3: T&#xed;nh th&#x1edd;i gian c&#x1ea7;n thi&#x1ebf;t trong n&#x103;m th&#x1ee9; 4 &#x111;&#x1ec3; thu h&#x1ed3;i ph&#x1ea7;n v&#x1ed1;n c&#xf2;n l&#x1ea1;i. Th&#x1edd;i gian = 200 / 800 = 0,25 n&#x103;m.&#xa0;</p><p>B&#x1b0;&#x1edb;c 4: T&#xed;nh t&#x1ed5;ng th&#x1edd;i gian thu h&#x1ed3;i v&#x1ed1;n. T&#x1ed5;ng th&#x1edd;i gian = 3 n&#x103;m + 0,25 n&#x103;m = 3,25 n&#x103;m.</p>"
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:55:27.685+00:00"
+                            },
+                            "sortIndex": 5,
+                            "qaIndex": 6,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179394
+                            },
+                            "qa": {
+                                "id": 2179394,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi phân tích hiệu quả kinh tế - xã hội, các khoản thuế mà dự án nộp cho nhà nước được xem là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Một khoản chi phí chuyển giao."
+                                        },
+                                        {
+                                            "content": "Một khoản lợi ích của xã hội (thu nhập của ngân sách)."
+                                        },
+                                        {
+                                            "content": "Một khoản chi phí của xã hội."
+                                        },
+                                        {
+                                            "content": "Một khoản chi phí không liên quan."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Trong phân tích hiệu quả kinh tế - xã hội, thuế là một khoản chuyển giao từ dự án (doanh nghiệp) sang cho xã hội (thông qua ngân sách nhà nước). Do đó, nó được tính là một khoản lợi ích (thu nhập) của xã hội, chứ không phải là chi phí."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.511+00:00"
+                            },
+                            "sortIndex": 6,
+                            "qaIndex": 7,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179395
+                            },
+                            "qa": {
+                                "id": 2179395,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Chỉ tiêu Giá trị gia tăng thuần túy (NVA) trong phân tích hiệu quả kinh tế - xã hội bao gồm những thành phần nào?",
+                                    "options": [
+                                        {
+                                            "content": "Lợi nhuận của doanh nghiệp và các khoản trợ cấp của chính phủ."
+                                        },
+                                        {
+                                            "content": "Doanh thu và chi phí vật chất."
+                                        },
+                                        {
+                                            "content": "Chi phí trả cho người lao động (Wg) và thặng dư xã hội (SS)."
+                                        },
+                                        {
+                                            "content": "Toàn bộ chi phí sản xuất và khấu hao."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Giá trị gia tăng thuần túy (NVA) phản ánh phần giá trị được tạo ra thêm từ hoạt động của dự án. Nó được phân phối thành hai phần chính: chi phí trả cho người lao động (tiền lương, thưởng, phụ cấp) và thặng dư xã hội (lợi nhuận, thuế, lãi vay...)."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.512+00:00"
+                            },
+                            "sortIndex": 7,
+                            "qaIndex": 8,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179396
+                            },
+                            "qa": {
+                                "id": 2179396,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án sản xuất một loại sản phẩm có tổng định phí là 500 triệu đồng/năm. Giá bán một sản phẩm là 250.000 đồng, biến phí một sản phẩm là 150.000 đồng. Sản lượng hòa vốn của dự án là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "5.000 sản phẩm."
+                                        },
+                                        {
+                                            "content": "2.000 sản phẩm."
+                                        },
+                                        {
+                                            "content": "3.333 sản phẩm."
+                                        },
+                                        {
+                                            "content": "4.500 sản phẩm."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>C&#xf4;ng th&#x1ee9;c t&#xed;nh s&#x1ea3;n l&#x1b0;&#x1ee3;ng h&#xf2;a v&#x1ed1;n:&#xa0;<script type=\"math/tex\">x = \\frac{f}{p - v}</script>&#xa0;</p><p>Trong &#x111;&#xf3;: f: T&#x1ed5;ng &#x111;&#x1ecb;nh ph&#xed; = 500.000.000 &#x111;&#x1ed3;ng. p: Gi&#xe1; b&#xe1;n &#x111;&#x1a1;n v&#x1ecb; = 250.000 &#x111;&#x1ed3;ng. v: Bi&#x1ebf;n ph&#xed; &#x111;&#x1a1;n v&#x1ecb; = 150.000 &#x111;&#x1ed3;ng.&#xa0;</p><p>Thay s&#x1ed1; v&#xe0;o c&#xf4;ng th&#x1ee9;c:&#xa0;<script type=\"math/tex\">x = \\frac{500.000.000}{250.000 - 150.000} = \\frac{500.000.000}{100.000} = 5.000</script>&#xa0;s&#x1ea3;n ph&#x1ea9;m.</p>"
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:56:01.239+00:00"
+                            },
+                            "sortIndex": 8,
+                            "qaIndex": 9,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179397
+                            },
+                            "qa": {
+                                "id": 2179397,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Trong trường hợp các nguồn lực (vốn, ngoại tệ) không bị hạn chế, tiêu chuẩn chính để lựa chọn dự án khi phân tích hiệu quả kinh tế - xã hội là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Dự án có chi phí đầu tư thấp nhất."
+                                        },
+                                        {
+                                            "content": "Dự án thỏa mãn tiêu chuẩn hiệu quả tuyệt đối (ví dụ: NNVA > 0 và NNVA > Wg)."
+                                        },
+                                        {
+                                            "content": "Dự án có thời gian thu hồi vốn nhanh nhất."
+                                        },
+                                        {
+                                            "content": "Dự án tạo ra nhiều việc làm nhất."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Khi không có yếu tố thiếu hụt rõ ràng về nguồn lực, một dự án được xem là có hiệu quả và có thể được lựa chọn nếu nó thỏa mãn các tiêu chuẩn hiệu quả tuyệt đối, tức là tạo ra giá trị gia tăng thuần túy quốc gia dương (NNVA > 0) và giá trị này đủ lớn để trả lương cho người lao động (NNVA > Wg)."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.516+00:00"
+                            },
+                            "sortIndex": 9,
+                            "qaIndex": 10,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179398
+                            },
+                            "qa": {
+                                "id": 2179398,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Chỉ tiêu nào sau đây không được sử dụng để đánh giá hiệu quả đầu tư của doanh nghiệp hoạt động CÔNG ÍCH?",
+                                    "options": [
+                                        {
+                                            "content": "Tỷ suất sinh lời vốn đầu tư."
+                                        },
+                                        {
+                                            "content": "Hệ số huy động tài sản cố định."
+                                        },
+                                        {
+                                            "content": "Thời gian hoàn thành sớm so với dự kiến."
+                                        },
+                                        {
+                                            "content": "Mức chi phí đầu tư tiết kiệm được so với dự toán."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Doanh nghiệp công ích có mục tiêu chính không phải là lợi nhuận. Do đó, chỉ tiêu \"Tỷ suất sinh lời vốn đầu tư\" (liên quan trực tiếp đến lợi nhuận) thường không phải là thước đo chính để đánh giá hiệu quả. Thay vào đó, người ta quan tâm đến việc hoàn thành nhiệm vụ, tiết kiệm chi phí, và đưa công trình vào sử dụng đúng hạn."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.518+00:00"
+                            },
+                            "sortIndex": 10,
+                            "qaIndex": 11,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179399
+                            },
+                            "qa": {
+                                "id": 2179399,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Hệ số ICOR (Incremental Capital-Output Ratio) được sử dụng để đánh giá hiệu quả đầu tư ở cấp độ nào?",
+                                    "options": [
+                                        {
+                                            "content": "Cấp độ dự án đơn lẻ."
+                                        },
+                                        {
+                                            "content": "Cấp độ doanh nghiệp."
+                                        },
+                                        {
+                                            "content": "Cấp độ ngành, địa phương, vùng và toàn bộ nền kinh tế."
+                                        },
+                                        {
+                                            "content": "Cấp độ hộ gia đình."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "ICOR là một chỉ tiêu kinh tế vĩ mô, đo lường cần bao nhiêu đơn vị vốn đầu tư để tạo ra một đơn vị sản lượng (GDP hoặc VA) tăng thêm. Do đó, nó được sử dụng để đánh giá hiệu quả đầu tư ở quy mô lớn như ngành, địa phương, hoặc toàn bộ nền kinh tế."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.519+00:00"
+                            },
+                            "sortIndex": 11,
+                            "qaIndex": 12,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179400
+                            },
+                            "qa": {
+                                "id": 2179400,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Yếu tố nào sau đây KHÔNG thuộc chi phí mua sắm và lắp đặt thiết bị của một dự án đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Chi phí vận chuyển thiết bị từ cảng về công trình."
+                                        },
+                                        {
+                                            "content": "Chi phí đào tạo và chuyển giao công nghệ."
+                                        },
+                                        {
+                                            "content": "Chi phí san lấp mặt bằng xây dựng."
+                                        },
+                                        {
+                                            "content": "Thuế và chi phí bảo hiểm thiết bị."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Chi phí san lấp mặt bằng xây dựng thuộc nhóm chi phí xây dựng, không thuộc nhóm chi phí mua sắm và lắp đặt thiết bị. Nhóm chi phí thiết bị bao gồm giá mua, vận chuyển, bảo hiểm, lắp đặt, và đào tạo công nghệ liên quan."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.522+00:00"
+                            },
+                            "sortIndex": 12,
+                            "qaIndex": 13,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179401
+                            },
+                            "qa": {
+                                "id": 2179401,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án vay 1 tỷ đồng với lãi suất 10%/năm và 2 tỷ đồng với lãi suất 12%/năm. Tỷ suất chiết khấu (r) của dự án này, được xác định theo phương pháp lãi suất vay bình quân, là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "11,33%"
+                                        },
+                                        {
+                                            "content": "11,00%"
+                                        },
+                                        {
+                                            "content": "11,67%"
+                                        },
+                                        {
+                                            "content": "10,50%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>C&#xf4;ng th&#x1ee9;c t&#xed;nh l&#xe3;i su&#x1ea5;t vay b&#xec;nh qu&#xe2;n gia quy&#x1ec1;n:&#xa0;<script type=\"math/tex\">\\overline{r} = \\frac{\\sum_{k=1}^{m} Iv_k \\cdot r_k}{\\sum_{k=1}^{m} Iv_k}</script>&#xa0;</p><p>Thay s&#x1ed1;:&#xa0;<script type=\"math/tex\">\\overline{r} = \\frac{(1 \\text{ tỷ} \\cdot 10\\%) + (2 \\text{ tỷ} \\cdot 12\\%)}{1 \\text{ tỷ} + 2 \\text{ tỷ}} = \\frac{0,1 + 0,24}{3} = \\frac{0,34}{3} \\approx 11,33\\%</script></p>"
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:56:17.204+00:00"
+                            },
+                            "sortIndex": 13,
+                            "qaIndex": 14,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179402
+                            },
+                            "qa": {
+                                "id": 2179402,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Ý nghĩa của việc một dự án có chỉ tiêu B/C (Tỷ số lợi ích - chi phí) lớn hơn 1 là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Tổng các khoản thu của dự án (đã chiết khấu) không đủ bù đắp tổng chi phí (đã chiết khấu)."
+                                        },
+                                        {
+                                            "content": "Dự án hòa vốn về mặt tài chính."
+                                        },
+                                        {
+                                            "content": "Dự án không có khả năng sinh lợi."
+                                        },
+                                        {
+                                            "content": "Tổng các khoản lợi ích của dự án (đã chiết khấu) lớn hơn tổng chi phí bỏ ra (đã chiết khấu)."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Chỉ tiêu B/C so sánh tổng giá trị hiện tại của các khoản lợi ích (PV(B)) với tổng giá trị hiện tại của các khoản chi phí (PV(C)). Khi B/C > 1, có nghĩa là PV(B) > PV(C), cho thấy dự án có khả năng sinh lợi và hiệu quả về mặt tài chính."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.527+00:00"
+                            },
+                            "sortIndex": 14,
+                            "qaIndex": 15,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179403
+                            },
+                            "qa": {
+                                "id": 2179403,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi sử dụng phương pháp đồ thị để xác định điểm hòa vốn, điểm hòa vốn là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Giao điểm của đường biểu diễn doanh thu và trục hoành."
+                                        },
+                                        {
+                                            "content": "Giao điểm của đường biểu diễn chi phí và trục tung."
+                                        },
+                                        {
+                                            "content": "Điểm cao nhất trên đường biểu diễn doanh thu."
+                                        },
+                                        {
+                                            "content": "Giao điểm của đường biểu diễn doanh thu và đường biểu diễn tổng chi phí."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Điểm hòa vốn là điểm mà tại đó tổng doanh thu bằng tổng chi phí. Trên đồ thị, điểm này chính là giao điểm của đường biểu diễn doanh thu và đường biểu diễn tổng chi phí."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.530+00:00"
+                            },
+                            "sortIndex": 15,
+                            "qaIndex": 16,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179404
+                            },
+                            "qa": {
+                                "id": 2179404,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Trong phân tích hiệu quả kinh tế - xã hội, tại sao phải sử dụng \"giá ẩn\" (shadow price) thay vì giá thị trường?",
+                                    "options": [
+                                        {
+                                            "content": "Vì giá thị trường luôn biến động."
+                                        },
+                                        {
+                                            "content": "Vì giá thị trường không phản ánh đúng chi phí xã hội thực tế do ảnh hưởng của các chính sách nhà nước (thuế, trợ cấp, độc quyền...)."
+                                        },
+                                        {
+                                            "content": "Vì giá ẩn dễ tính toán hơn."
+                                        },
+                                        {
+                                            "content": "Vì giá thị trường chỉ áp dụng cho hàng hóa, không áp dụng cho dịch vụ."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Giá thị trường thường bị bóp méo bởi các yếu tố như thuế, trợ cấp, chính sách bảo hộ, độc quyền... nên không phản ánh đúng chi phí và lợi ích thực sự đối với toàn xã hội. Giá ẩn (giá xã hội) được sử dụng để điều chỉnh những sai lệch này, nhằm đánh giá hiệu quả kinh tế - xã hội một cách chính xác hơn."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.532+00:00"
+                            },
+                            "sortIndex": 16,
+                            "qaIndex": 17,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179405
+                            },
+                            "qa": {
+                                "id": 2179405,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "<p>M&#x1ed9;t d&#x1ef1; &#xe1;n c&#xf3; t&#x1ed5;ng &#x111;&#x1ecb;nh ph&#xed; h&#xe0;ng n&#x103;m l&#xe0; 1.500 tri&#x1ec7;u &#x111;&#x1ed3;ng, trong &#x111;&#xf3; chi ph&#xed; kh&#x1ea5;u hao l&#xe0; 400 tri&#x1ec7;u &#x111;&#x1ed3;ng. Trong n&#x103;m, c&#xf4;ng ty ph&#x1ea3;i tr&#x1ea3; n&#x1ee3; (c&#x1ea3; g&#x1ed1;c v&#xe0; l&#xe3;i) l&#xe0; 250 tri&#x1ec7;u &#x111;&#x1ed3;ng. Bi&#x1ebf;t gi&#xe1; b&#xe1;n s&#x1ea3;n ph&#x1ea9;m l&#xe0; 80.000 &#x111;&#x1ed3;ng/s&#x1ea3;n ph&#x1ea9;m v&#xe0; bi&#x1ebf;n ph&#xed; l&#xe0; 55.000 &#x111;&#x1ed3;ng/s&#x1ea3;n ph&#x1ea9;m. S&#x1ea3;n l&#x1b0;&#x1ee3;ng t&#x1ea1;i &#x111;i&#x1ec3;m h&#xf2;a v&#x1ed1;n tr&#x1ea3; n&#x1ee3; c&#x1ee7;a d&#x1ef1; &#xe1;n l&#xe0; bao nhi&#xea;u?</p>",
+                                    "options": [
+                                        {
+                                            "content": "<p>54.000 sản phẩm</p>"
+                                        },
+                                        {
+                                            "content": "<p>60.000 sản phẩm</p>"
+                                        },
+                                        {
+                                            "content": "<p>44.000 sản phẩm</p>"
+                                        },
+                                        {
+                                            "content": "<p>70.000 sản phẩm</p>"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>&#x110;i&#x1ec3;m h&#xf2;a v&#x1ed1;n tr&#x1ea3; n&#x1ee3; l&#xe0; &#x111;i&#x1ec3;m m&#xe0; d&#xf2;ng ti&#x1ec1;n t&#x1ea1;o ra &#x111;&#x1ee7; &#x111;&#x1ec3; trang tr&#x1ea3;i c&#xe1;c chi ph&#xed; c&#x1ed1; &#x111;&#x1ecb;nh b&#x1eb1;ng ti&#x1ec1;n v&#xe0; c&#xe1;c kho&#x1ea3;n n&#x1ee3; ph&#x1ea3;i tr&#x1ea3; trong k&#x1ef3;.&#xa0;<br>B&#x1b0;&#x1edb;c 1: X&#xe1;c &#x111;&#x1ecb;nh chi ph&#xed; c&#x1ed1; &#x111;&#x1ecb;nh b&#x1eb1;ng ti&#x1ec1;n. Chi ph&#xed; c&#x1ed1; &#x111;&#x1ecb;nh b&#x1eb1;ng ti&#x1ec1;n = T&#x1ed5;ng &#x111;&#x1ecb;nh ph&#xed; - Kh&#x1ea5;u hao = 1.500.000.000 - 400.000.000 = 1.100.000.000 &#x111;&#x1ed3;ng.&#xa0;<br>B&#x1b0;&#x1edb;c 2: X&#xe1;c &#x111;&#x1ecb;nh l&#xe3;i tr&#xea;n bi&#x1ebf;n ph&#xed; &#x111;&#x1a1;n v&#x1ecb; (hay c&#xf2;n g&#x1ecd;i l&#xe0; l&#x1ee3;i nhu&#x1ead;n g&#xf3;p). L&#xe3;i tr&#xea;n bi&#x1ebf;n ph&#xed; = Gi&#xe1; b&#xe1;n - Bi&#x1ebf;n ph&#xed; = 80.000 - 55.000 = 25.000 &#x111;&#x1ed3;ng/s&#x1ea3;n ph&#x1ea9;m.&#xa0;<br>B&#x1b0;&#x1edb;c 3: T&#xed;nh s&#x1ea3;n l&#x1b0;&#x1ee3;ng h&#xf2;a v&#x1ed1;n tr&#x1ea3; n&#x1ee3;.&#xa0;<br>C&#xf4;ng th&#x1ee9;c: S&#x1ea3;n l&#x1b0;&#x1ee3;ng = (Chi ph&#xed; c&#x1ed1; &#x111;&#x1ecb;nh b&#x1eb1;ng ti&#x1ec1;n + Kho&#x1ea3;n tr&#x1ea3; n&#x1ee3;) / L&#xe3;i tr&#xea;n bi&#x1ebf;n ph&#xed; &#x111;&#x1a1;n v&#x1ecb; S&#x1ea3;n l&#x1b0;&#x1ee3;ng = (1.100.000.000 + 250.000.000) / 25.000 = 1.350.000.000 / 25.000 = 54.000 s&#x1ea3;n ph&#x1ea9;m.</p>"
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T03:12:52.464+00:00"
+                            },
+                            "sortIndex": 17,
+                            "qaIndex": 18,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179406
+                            },
+                            "qa": {
+                                "id": 2179406,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi một dự án hoàn thành, các tài sản vật chất như nhà xưởng, máy móc được hình thành. Đây là loại kết quả nào của hoạt động đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Khối lượng vốn đầu tư thực hiện."
+                                        },
+                                        {
+                                            "content": "Năng lực sản xuất phục vụ tăng thêm."
+                                        },
+                                        {
+                                            "content": "Tài sản cố định huy động."
+                                        },
+                                        {
+                                            "content": "Lợi nhuận thuần của dự án."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Tài sản cố định huy động là kết quả trực tiếp của quá trình đầu tư, biểu hiện bằng các công trình, hạng mục công trình, máy móc thiết bị đã hoàn thành, được nghiệm thu và sẵn sàng đưa vào sử dụng."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.537+00:00"
+                            },
+                            "sortIndex": 18,
+                            "qaIndex": 19,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179407
+                            },
+                            "qa": {
+                                "id": 2179407,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Tỷ suất hoàn vốn nội bộ (IRR) được định nghĩa là mức lãi suất mà tại đó:",
+                                    "options": [
+                                        {
+                                            "content": "Giá trị hiện tại ròng (NPV) của dự án đạt giá trị lớn nhất."
+                                        },
+                                        {
+                                            "content": "Tổng doanh thu bằng tổng chi phí sản xuất."
+                                        },
+                                        {
+                                            "content": "Giá trị hiện tại ròng (NPV) của dự án bằng không."
+                                        },
+                                        {
+                                            "content": "Thời gian thu hồi vốn là ngắn nhất."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Theo định nghĩa, Tỷ suất hoàn vốn nội bộ (IRR) chính là tỷ suất chiết khấu làm cho giá trị hiện tại của tổng các khoản thu bằng giá trị hiện tại của tổng các khoản chi. Điều này tương đương với việc làm cho Giá trị hiện tại ròng (NPV) của dự án bằng 0."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.540+00:00"
+                            },
+                            "sortIndex": 19,
+                            "qaIndex": 20,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179408
+                            },
+                            "qa": {
+                                "id": 2179408,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Vốn đầu tư thực hiện chưa được huy động chuyển sang kỳ sau\" còn có tên gọi khác là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Vốn lưu động."
+                                        },
+                                        {
+                                            "content": "Xây dựng dở dang cuối kỳ."
+                                        },
+                                        {
+                                            "content": "Chi phí trả trước."
+                                        },
+                                        {
+                                            "content": "Vốn cố định."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Khoản vốn đầu tư đã thực hiện nhưng các công trình, hạng mục tương ứng chưa hoàn thành để huy động vào sử dụng ở cuối kỳ được gọi là chi phí sản xuất, kinh doanh dở dang hay cụ thể trong đầu tư xây dựng là xây dựng dở dang cuối kỳ."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.541+00:00"
+                            },
+                            "sortIndex": 20,
+                            "qaIndex": 21,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179409
+                            },
+                            "qa": {
+                                "id": 2179409,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi đánh giá hiệu quả kinh tế - xã hội của một dự án sản xuất hàng tiêu dùng nội địa thay thế hàng nhập khẩu, giá trị của sản phẩm đầu ra nên được xác định theo loại giá nào?",
+                                    "options": [
+                                        {
+                                            "content": "Giá FOB thực tế."
+                                        },
+                                        {
+                                            "content": "Giá thị trường trong nước."
+                                        },
+                                        {
+                                            "content": "Giá CIF thực tế."
+                                        },
+                                        {
+                                            "content": "Chi phí sản xuất cộng lợi nhuận định mức."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Đối với sản phẩm sản xuất trong nước để thay thế hàng nhập khẩu, việc sản xuất ra nó giúp xã hội tiết kiệm được một khoản ngoại tệ bằng đúng chi phí phải bỏ ra để nhập khẩu mặt hàng tương đương. Do đó, giá trị của nó đối với xã hội được tính theo giá CIF thực tế."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.543+00:00"
+                            },
+                            "sortIndex": 21,
+                            "qaIndex": 22,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179410
+                            },
+                            "qa": {
+                                "id": 2179410,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có vốn đầu tư là 5.000, tạo ra việc làm cho 100 lao động. Một dự án khác có vốn đầu tư 8.000, tạo việc làm cho 150 lao động. Nếu mục tiêu ưu tiên là tạo việc làm trên một đơn vị vốn, dự án nào hiệu quả hơn?",
+                                    "options": [
+                                        {
+                                            "content": "Dự án A (50 lao động/1 đơn vị vốn)."
+                                        },
+                                        {
+                                            "content": "Dự án B (53,3 lao động/1 đơn vị vốn)."
+                                        },
+                                        {
+                                            "content": "Hai dự án hiệu quả như nhau."
+                                        },
+                                        {
+                                            "content": "Dự án A (0.02 việc làm/1 đơn vị vốn)."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "<p>- D&#x1ef1; &#xe1;n A: S&#x1ed1; lao &#x111;&#x1ed9;ng / v&#x1ed1;n = 100 / 5.000 = 0.02 lao &#x111;&#x1ed9;ng / 1 &#x111;&#x1a1;n v&#x1ecb; v&#x1ed1;n.&#xa0;<br>- D&#x1ef1; &#xe1;n B: S&#x1ed1; lao &#x111;&#x1ed9;ng / v&#x1ed1;n = 150 / 8.000 = 0.01875 lao &#x111;&#x1ed9;ng / 1 &#x111;&#x1a1;n v&#x1ecb; v&#x1ed1;n.&#xa0;<br>V&#xec; 0.02 &gt; 0.01875, n&#xea;n d&#x1ef1; &#xe1;n A hi&#x1ec7;u qu&#x1ea3; h&#x1a1;n trong vi&#x1ec7;c t&#x1ea1;o vi&#x1ec7;c l&#xe0;m tr&#xea;n m&#x1ed9;t &#x111;&#x1a1;n v&#x1ecb; v&#x1ed1;n &#x111;&#x1ea7;u t&#x1b0;.</p>"
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T03:13:05.845+00:00"
+                            },
+                            "sortIndex": 22,
+                            "qaIndex": 23,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179411
+                            },
+                            "qa": {
+                                "id": 2179411,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Nguyên tắc nào KHÔNG phải là nguyên tắc cơ bản khi đánh giá hiệu quả của hoạt động đầu tư phát triển?",
+                                    "options": [
+                                        {
+                                            "content": "Phải đảm bảo dự án có lợi nhuận tài chính cao nhất có thể."
+                                        },
+                                        {
+                                            "content": "Phải xuất phát từ mục tiêu của hoạt động đầu tư."
+                                        },
+                                        {
+                                            "content": "Phải xác định tiêu chuẩn hiệu quả để đánh giá."
+                                        },
+                                        {
+                                            "content": "Phải chú ý đến độ trễ thời gian trong đầu tư."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Việc đảm bảo lợi nhuận tài chính cao nhất chỉ là mục tiêu của phân tích tài chính từ góc độ nhà đầu tư. Nguyên tắc chung khi đánh giá hiệu quả đầu tư là phải xem xét toàn diện, bao gồm cả mục tiêu kinh tế - xã hội, chứ không chỉ riêng lợi nhuận."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.548+00:00"
+                            },
+                            "sortIndex": 23,
+                            "qaIndex": 24,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179412
+                            },
+                            "qa": {
+                                "id": 2179412,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Điểm hoà vốn tiền tệ (điểm hoà vốn hiện kim) là điểm mà tại đó doanh thu của dự án đủ để trang trải những khoản nào?",
+                                    "options": [
+                                        {
+                                            "content": "Toàn bộ chi phí, bao gồm cả lợi nhuận định mức."
+                                        },
+                                        {
+                                            "content": "Tổng chi phí biến đổi và một phần chi phí cố định."
+                                        },
+                                        {
+                                            "content": "Tổng chi phí cố định (bao gồm khấu hao) và tổng chi phí biến đổi."
+                                        },
+                                        {
+                                            "content": "Tổng chi phí biến đổi và chi phí cố định không bao gồm khấu hao."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Điểm hòa vốn tiền tệ là điểm mà tại đó dòng tiền vào từ hoạt động kinh doanh bằng dòng tiền ra. Tại điểm này, doanh thu đủ bù đắp các chi phí bằng tiền (chi phí biến đổi và chi phí cố định bằng tiền). Khấu hao là chi phí không bằng tiền nên được loại trừ ra khỏi định phí khi tính toán."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.550+00:00"
+                            },
+                            "sortIndex": 24,
+                            "qaIndex": 25,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179413
+                            },
+                            "qa": {
+                                "id": 2179413,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một khoản tiền 100 triệu đồng được gửi ngân hàng với lãi suất kép 8%/năm. Sau 5 năm, giá trị tương lai (FV) của khoản tiền này là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "140,00 triệu đồng."
+                                        },
+                                        {
+                                            "content": "146,93 triệu đồng."
+                                        },
+                                        {
+                                            "content": "153,86 triệu đồng."
+                                        },
+                                        {
+                                            "content": "136,05 triệu đồng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "<p>C&#xf4;ng th&#x1ee9;c t&#xed;nh gi&#xe1; tr&#x1ecb; t&#x1b0;&#x1a1;ng lai:&#xa0;<script type=\"math/tex\">FV = PV \\cdot (1+r)^n</script>&#xa0;<br>Trong &#x111;&#xf3;: - PV = 100 tri&#x1ec7;u. - r = 8% = 0.08. - n = 5 n&#x103;m.&#xa0;<br>Thay s&#x1ed1;:&#xa0;<script type=\"math/tex\">FV = 100 \\cdot (1+0,08)^5 = 100 \\cdot (1,08)^5 = 100 \\cdot 1,469328 = 146,93</script>&#xa0;tri&#x1ec7;u &#x111;&#x1ed3;ng.</p>"
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T03:13:16.709+00:00"
+                            },
+                            "sortIndex": 25,
+                            "qaIndex": 26,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179414
+                            },
+                            "qa": {
+                                "id": 2179414,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Sự khác biệt cơ bản nhất giữa phân tích hiệu quả tài chính và hiệu quả kinh tế - xã hội nằm ở đâu?",
+                                    "options": [
+                                        {
+                                            "content": "Phương pháp tính toán các chỉ tiêu."
+                                        },
+                                        {
+                                            "content": "Góc độ và mục tiêu phân tích."
+                                        },
+                                        {
+                                            "content": "Thời gian phân tích dự án."
+                                        },
+                                        {
+                                            "content": "Loại dự án được phân tích."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "1"
+                                    ],
+                                    "explain": "Sự khác biệt nền tảng và cơ bản nhất là góc độ và mục tiêu. Phân tích tài chính đứng trên góc độ nhà đầu tư với mục tiêu tối đa hóa lợi nhuận. Phân tích kinh tế - xã hội đứng trên góc độ toàn xã hội với mục tiêu tối đa hóa phúc lợi chung. Từ sự khác biệt này mới dẫn đến các khác biệt khác về phương pháp, giá cả, chỉ tiêu..."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.554+00:00"
+                            },
+                            "sortIndex": 26,
+                            "qaIndex": 27,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179415
+                            },
+                            "qa": {
+                                "id": 2179415,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Chỉ tiêu nào đo lường mức độ thu hồi vốn đầu tư mà không tính đến giá trị thời gian của tiền?",
+                                    "options": [
+                                        {
+                                            "content": "Thời gian thu hồi vốn đầu tư có chiết khấu."
+                                        },
+                                        {
+                                            "content": "Giá trị hiện tại ròng (NPV)."
+                                        },
+                                        {
+                                            "content": "Tỷ suất hoàn vốn nội bộ (IRR)."
+                                        },
+                                        {
+                                            "content": "Thời gian thu hồi vốn đầu tư giản đơn."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Thời gian thu hồi vốn giản đơn được tính bằng cách cộng dồn các khoản thu nhập hàng năm cho đến khi bằng vốn đầu tư ban đầu, nó bỏ qua yếu tố giá trị thời gian của tiền (không chiết khấu các dòng tiền tương lai)."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.556+00:00"
+                            },
+                            "sortIndex": 27,
+                            "qaIndex": 28,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179416
+                            },
+                            "qa": {
+                                "id": 2179416,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có các tỷ suất chiết khấu và NPV tương ứng như sau: r1 = 15%, NPV1 = 200; r2 = 20%, NPV2 = -150. Sử dụng phương pháp nội suy, hãy ước tính Tỷ suất hoàn vốn nội bộ (IRR) của dự án.",
+                                    "options": [
+                                        {
+                                            "content": "17,86%"
+                                        },
+                                        {
+                                            "content": "18,25%"
+                                        },
+                                        {
+                                            "content": "17,14%"
+                                        },
+                                        {
+                                            "content": "16,50%"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>C&#xf4;ng th&#x1ee9;c n&#x1ed9;i suy IRR:&#xa0;<script type=\"math/tex\">IRR = r_1 + \\frac{NPV_1}{NPV_1 - NPV_2} \\cdot (r_2 - r_1)</script>&#xa0;<br>Thay s&#x1ed1;:&#xa0;<script type=\"math/tex\">IRR = 15\\% + \\frac{200}{200 - (-150)} \\cdot (20\\% - 15\\%)</script><br><script type=\"math/tex\">IRR = 15\\% + \\frac{200}{350} \\cdot 5\\% = 15\\% + 0,5714 \\cdot 5\\% = 15\\% + 2,857\\% \\approx 17,86\\%</script></p>"
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T03:13:34.920+00:00"
+                            },
+                            "sortIndex": 28,
+                            "qaIndex": 29,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179417
+                            },
+                            "qa": {
+                                "id": 2179417,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Khi phân tích một tổ hợp gồm nhiều dự án có liên quan mật thiết về công nghệ, trình tự đánh giá hiệu quả kinh tế - xã hội nên được thực hiện như thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Chỉ cần đánh giá dự án lớn nhất trong tổ hợp."
+                                        },
+                                        {
+                                            "content": "Tính toán hiệu quả của từng dự án riêng lẻ và cộng lại."
+                                        },
+                                        {
+                                            "content": "Chỉ đánh giá các dự án có lãi."
+                                        },
+                                        {
+                                            "content": "Đánh giá từng dự án để thu thập thông tin, sau đó tính toán hiệu quả của toàn bộ tổ hợp như một tổng thể."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "3"
+                                    ],
+                                    "explain": "Đối với tổ hợp dự án liên quan, cần đánh giá từng dự án riêng lẻ trước để xác định các khâu yếu, mạnh. Sau đó, phải xem xét toàn bộ tổ hợp như một dự án lớn duy nhất, tính toán tổng các đầu vào và đầu ra của cả tổ hợp để xác định hiệu quả kinh tế - xã hội chung."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.559+00:00"
+                            },
+                            "sortIndex": 29,
+                            "qaIndex": 30,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179418
+                            },
+                            "qa": {
+                                "id": 2179418,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Chi phí nào sau đây thuộc nhóm \"Chi phí quản lý dự án và chi phí khác\"?",
+                                    "options": [
+                                        {
+                                            "content": "Chi phí xây dựng nhà tạm tại hiện trường."
+                                        },
+                                        {
+                                            "content": "Chi phí lắp đặt thiết bị và thí nghiệm."
+                                        },
+                                        {
+                                            "content": "Chi phí lập hồ sơ mời thầu và phân tích đánh giá hồ sơ dự thầu."
+                                        },
+                                        {
+                                            "content": "Chi phí mua sắm thiết bị công nghệ."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Chi phí lập hồ sơ mời thầu, phân tích và đánh giá hồ sơ dự thầu là các chi phí thuộc công tác quản lý, tư vấn đầu tư, do đó được xếp vào nhóm chi phí quản lý dự án và chi phí khác."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.561+00:00"
+                            },
+                            "sortIndex": 30,
+                            "qaIndex": 31,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179419
+                            },
+                            "qa": {
+                                "id": 2179419,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một doanh nghiệp đang xem xét một dự án. Nếu tỷ suất hoàn vốn nội bộ (IRR) của dự án là 18% và chi phí sử dụng vốn của doanh nghiệp (r) là 15%, doanh nghiệp nên quyết định thế nào?",
+                                    "options": [
+                                        {
+                                            "content": "Nên thực hiện dự án vì IRR > r."
+                                        },
+                                        {
+                                            "content": "Không nên thực hiện dự án vì IRR quá cao, rủi ro lớn."
+                                        },
+                                        {
+                                            "content": "Không nên thực hiện dự án vì IRR < r."
+                                        },
+                                        {
+                                            "content": "Cần thêm thông tin về NPV để quyết định."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "Tiêu chuẩn quyết định dựa trên IRR là so sánh nó với chi phí sử dụng vốn (r). Nếu IRR > r, điều đó có nghĩa là suất sinh lời của dự án cao hơn chi phí vốn, dự án tạo ra giá trị và nên được chấp nhận. Ở đây, 18% > 15%."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.562+00:00"
+                            },
+                            "sortIndex": 31,
+                            "qaIndex": 32,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179420
+                            },
+                            "qa": {
+                                "id": 2179420,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Chỉ tiêu \"Năng lực sản xuất phục vụ tăng thêm\" được thể hiện bằng đơn vị nào?",
+                                    "options": [
+                                        {
+                                            "content": "Tỷ lệ phần trăm (%)."
+                                        },
+                                        {
+                                            "content": "Chỉ bằng đơn vị giá trị (triệu đồng, USD)."
+                                        },
+                                        {
+                                            "content": "Bằng cả đơn vị hiện vật (tấn/năm, số giường bệnh, kWh...) và đơn vị giá trị."
+                                        },
+                                        {
+                                            "content": "Bằng đơn vị thời gian (năm, tháng)."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Năng lực sản xuất phục vụ tăng thêm có thể được biểu hiện bằng hiện vật, tức là công suất hoặc khả năng phát huy tác dụng (ví dụ: số tấn than khai thác/năm) hoặc được quy ra giá trị tương ứng."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.564+00:00"
+                            },
+                            "sortIndex": 32,
+                            "qaIndex": 33,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179421
+                            },
+                            "qa": {
+                                "id": 2179421,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Mục đích chính của việc tính toán các chỉ tiêu hiệu quả kinh tế - xã hội của dự án đầu tư là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Để đảm bảo dự án có thể hoàn trả vốn vay ngân hàng."
+                                        },
+                                        {
+                                            "content": "Để xác định mức thuế mà dự án phải nộp."
+                                        },
+                                        {
+                                            "content": "Để lựa chọn những dự án tối đa hóa được phúc lợi xã hội và phù hợp với mục tiêu phát triển của đất nước."
+                                        },
+                                        {
+                                            "content": "Để tính toán lợi nhuận chính xác cho các cổ đông."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Phân tích hiệu quả kinh tế - xã hội được thực hiện từ góc độ vĩ mô, nhằm đánh giá sự đóng góp của dự án vào các mục tiêu chung của quốc gia như tăng trưởng kinh tế, tạo việc làm, cải thiện cán cân thanh toán, phát triển vùng... và từ đó lựa chọn các dự án giúp tối đa hóa phúc lợi xã hội."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.565+00:00"
+                            },
+                            "sortIndex": 33,
+                            "qaIndex": 34,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179422
+                            },
+                            "qa": {
+                                "id": 2179422,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Doanh thu tại điểm hòa vốn của một dự án sản xuất nhiều loại sản phẩm phụ thuộc vào yếu tố nào?",
+                                    "options": [
+                                        {
+                                            "content": "Chỉ phụ thuộc vào tổng định phí của dự án."
+                                        },
+                                        {
+                                            "content": "Chỉ phụ thuộc vào giá bán của sản phẩm bán chạy nhất."
+                                        },
+                                        {
+                                            "content": "Phụ thuộc vào tổng định phí và kết cấu mặt hàng (tỷ trọng doanh thu của từng loại sản phẩm)."
+                                        },
+                                        {
+                                            "content": "Chỉ phụ thuộc vào tổng chi phí biến đổi."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Công thức tính doanh thu hòa vốn cho doanh nghiệp sản xuất nhiều sản phẩm cho thấy nó phụ thuộc vào tổng định phí và tỷ lệ lãi trên biến phí bình quân gia quyền. Tỷ lệ này lại phụ thuộc vào cơ cấu, tỷ trọng doanh thu của từng mặt hàng."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.567+00:00"
+                            },
+                            "sortIndex": 34,
+                            "qaIndex": 35,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179423
+                            },
+                            "qa": {
+                                "id": 2179423,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một khoản đầu tư cần có giá trị 500 triệu đồng sau 4 năm nữa. Nếu tỷ suất chiết khấu là 12%/năm, nhà đầu tư cần bỏ ra một khoản vốn ở hiện tại (PV) là bao nhiêu?",
+                                    "options": [
+                                        {
+                                            "content": "317,76 triệu đồng."
+                                        },
+                                        {
+                                            "content": "283,45 triệu đồng."
+                                        },
+                                        {
+                                            "content": "350,00 triệu đồng."
+                                        },
+                                        {
+                                            "content": "786,76 triệu đồng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "0"
+                                    ],
+                                    "explain": "<p>C&#xf4;ng th&#x1ee9;c t&#xed;nh gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i:&#xa0;<script type=\"math/tex\">PV = \\frac{FV}{(1+r)^n}</script>&#xa0;Trong &#x111;&#xf3;: - FV = 500 tri&#x1ec7;u.&#xa0;</p><p>r = 12% = 0.12.&#xa0;</p><p>n = 4 n&#x103;m. Thay s&#x1ed1;:&#xa0;<script type=\"math/tex\">PV = \\frac{500}{(1+0,12)^4} = \\frac{500}{(1,12)^4} = \\frac{500}{1,5735} \\approx 317,76</script>&#xa0;tri&#x1ec7;u &#x111;&#x1ed3;ng.</p>"
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T03:13:48.379+00:00"
+                            },
+                            "sortIndex": 35,
+                            "qaIndex": 36,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179424
+                            },
+                            "qa": {
+                                "id": 2179424,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Yếu tố nào sau đây là một hạn chế của chỉ tiêu ICOR khi dùng để đánh giá hiệu quả đầu tư?",
+                                    "options": [
+                                        {
+                                            "content": "Chỉ tiêu quá phức tạp để tính toán."
+                                        },
+                                        {
+                                            "content": "Chỉ áp dụng được cho các doanh nghiệp tư nhân."
+                                        },
+                                        {
+                                            "content": "Chưa tính đến độ trễ của thời gian trong đầu tư và ảnh hưởng của các yếu tố đầu vào khác ngoài vốn."
+                                        },
+                                        {
+                                            "content": "Không thể hiện được mối quan hệ giữa vốn và sản lượng."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Chỉ tiêu ICOR có một số hạn chế lớn, bao gồm việc nó thường bỏ qua độ trễ thời gian (vốn đầu tư hôm nay nhưng phải một thời gian sau mới tạo ra sản lượng) và nó chỉ xét đến yếu tố vốn mà không tính đến sự đóng góp của các yếu tố sản xuất khác như lao động, công nghệ, quản lý..."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.569+00:00"
+                            },
+                            "sortIndex": 36,
+                            "qaIndex": 37,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179425
+                            },
+                            "qa": {
+                                "id": 2179425,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "\"Giá trị thanh lý tài sản cố định\" ở cuối đời dự án được xử lý như thế nào khi tính toán chỉ tiêu NPV?",
+                                    "options": [
+                                        {
+                                            "content": "Được tính như một khoản chi phí ở năm cuối cùng."
+                                        },
+                                        {
+                                            "content": "Không được tính vào dòng tiền của dự án."
+                                        },
+                                        {
+                                            "content": "Được cộng vào dòng tiền thu vào (khoản thu) của năm cuối cùng."
+                                        },
+                                        {
+                                            "content": "Được trừ khỏi vốn đầu tư ban đầu."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Giá trị thanh lý tài sản cố định là một khoản tiền thu về khi dự án kết thúc. Do đó, nó được xem là một khoản thu nhập và được cộng vào dòng tiền của năm cuối cùng trong đời dự án trước khi chiết khấu về hiện tại."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.572+00:00"
+                            },
+                            "sortIndex": 37,
+                            "qaIndex": 38,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179426
+                            },
+                            "qa": {
+                                "id": 2179426,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Trong phân tích hiệu quả tài chính, các khoản trợ cấp, bù giá của nhà nước cho doanh nghiệp được coi là gì?",
+                                    "options": [
+                                        {
+                                            "content": "Một khoản chi phí của doanh nghiệp."
+                                        },
+                                        {
+                                            "content": "Một khoản nợ phải trả."
+                                        },
+                                        {
+                                            "content": "Một khoản thu nhập của doanh nghiệp."
+                                        },
+                                        {
+                                            "content": "Một yếu tố không ảnh hưởng đến dòng tiền."
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "Từ góc độ tài chính của doanh nghiệp (nhà đầu tư), các khoản trợ cấp hay bù giá từ ngân sách nhà nước là một khoản tiền nhận được, làm tăng dòng tiền vào, do đó chúng được hạch toán là một khoản thu nhập."
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T02:53:52.574+00:00"
+                            },
+                            "sortIndex": 38,
+                            "qaIndex": 39,
+                            "score": 1.00,
+                            "refQAIds": []
+                        },
+                        {
+                            "id": {
+                                "sectionId": 70103,
+                                "qaId": 2179427
+                            },
+                            "qa": {
+                                "id": 2179427,
+                                "type": "MULTICHOICE",
+                                "question": {
+                                    "content": "Một dự án có vốn đầu tư ban đầu là 1.000, lợi nhuận thuần hàng năm là 200 và khấu hao hàng năm là 100. Thời gian thu hồi vốn có chiết khấu của dự án là bao nhiêu nếu tỷ suất chiết khấu là 10%?",
+                                    "options": [
+                                        {
+                                            "content": "3.33 năm"
+                                        },
+                                        {
+                                            "content": "5 năm"
+                                        },
+                                        {
+                                            "content": "4.25 năm"
+                                        },
+                                        {
+                                            "content": "3.85 năm"
+                                        }
+                                    ],
+                                    "multipleAnswer": false
+                                },
+                                "answer": {
+                                    "correctAnswers": [
+                                        "2"
+                                    ],
+                                    "explain": "<p>Thu nh&#x1ead;p thu&#x1ea7;n h&#xe0;ng n&#x103;m &#x111;&#x1ec3; thu h&#x1ed3;i v&#x1ed1;n (&#x111;&#xe3; chi&#x1ebf;t kh&#x1ea5;u) = L&#x1ee3;i nhu&#x1ead;n thu&#x1ea7;n + Kh&#x1ea5;u hao = 200 + 100 = 300.&#xa0;</p><p>Ta c&#x1ea7;n t&#xec;m T sao cho:&#xa0;<script type=\"math/tex\">\\sum_{t=1}^{T} \\frac{300}{(1+0,1)^t} \\ge 1.000</script>&#xa0;</p><p>T&#xed;nh gi&#xe1; tr&#x1ecb; hi&#x1ec7;n t&#x1ea1;i c&#x1ee7;a d&#xf2;ng thu nh&#x1ead;p qua c&#xe1;c n&#x103;m:&#xa0;</p><p>- N&#x103;m 1:&#xa0;<script type=\"math/tex\">\\frac{300}{1,1} = 272,73</script>. L&#x169;y k&#x1ebf;: 272,73.&#xa0;</p><p>- N&#x103;m 2:&#xa0;<script type=\"math/tex\">\\frac{300}{1,21} = 247,93</script>. L&#x169;y k&#x1ebf;: 520,66.&#xa0;</p><p>- N&#x103;m 3:&#xa0;<script type=\"math/tex\">\\frac{300}{1,331} = 225,39</script>. L&#x169;y k&#x1ebf;: 746,05. - N&#x103;m 4:&#xa0;<script type=\"math/tex\">\\frac{300}{1,4641} = 204,90</script>.&#xa0;</p><p>L&#x169;y k&#x1ebf;: 950,95. Sau n&#x103;m 4, v&#x1ed1;n c&#xf2;n ph&#x1ea3;i thu h&#x1ed3;i l&#xe0;: 1.000 - 950,95 = 49,05.&#xa0;</p><p>Thu nh&#x1ead;p n&#x103;m 5 (&#x111;&#xe3; chi&#x1ebf;t kh&#x1ea5;u) l&#xe0;:&#xa0;<script type=\"math/tex\">\\frac{300}{1,61051} = 186,28</script>.&#xa0;</p><p>Th&#x1edd;i gian c&#x1ea7;n thi&#x1ebf;t trong n&#x103;m 5 l&#xe0;:&#xa0;<script type=\"math/tex\">\\frac{49,05}{186,28} \\approx 0,26</script>&#xa0;n&#x103;m.&#xa0;</p><p>T&#x1ed5;ng th&#x1edd;i gian thu h&#x1ed3;i v&#x1ed1;n c&#xf3; chi&#x1ebf;t kh&#x1ea5;u l&#xe0;: 4 n&#x103;m + 0,26 n&#x103;m = 4,26 n&#x103;m. &#x110;&#xe1;p &#xe1;n g&#x1ea7;n nh&#x1ea5;t l&#xe0; 4.25 n&#x103;m.</p>"
+                                },
+                                "createTime": "2025-07-07T02:53:52.459+00:00",
+                                "updateTime": "2025-07-07T03:14:24.298+00:00"
+                            },
+                            "sortIndex": 39,
+                            "qaIndex": 40,
+                            "score": 1.00,
+                            "refQAIds": []
+                        }
+                    ]
+                }
+            ]
+        },
+        "testTemplate": {
+            "clazz": "TestTemplate$HibernateProxy$fSYDxadZ",
+            "id": 29266,
+            "createTime": "2025-07-07T02:51:04.049+00:00",
+            "updateTime": "2025-10-16T08:27:18.328+00:00",
+            "attemptCount": 2,
+            "meta": {
+                "name": "Trắc nghiệm ôn tập kiến thức chương 5 - Kinh tế đầu tư NEU",
+                "slug": "trac-nghiem-on-tap-kien-thuc-chuong-5-kinh-te-da",
+                "description": "Tổng hợp 40+ câu hỏi trắc nghiệm ôn tập Chương 5 môn Kinh tế đầu tư NEU. Bộ đề thi bám sát giáo trình, bao gồm các dạng bài tập lý thuyết, tình huống và tính toán nâng cao về hiệu quả tài chính (NPV, IRR, B/C, điểm hòa vốn) và hiệu quả kinh tế-xã hội của dự án đầu tư. Luyện tập ngay để nắm vững kiến thức và tự tin đạt điểm cao trong kỳ thi cuối kỳ. Có đáp án và giải thích chi tiết cho từng câu.",
+                "timeInSecond": 3600,
+                "totalQAVariants": [
+                    40
+                ],
+                "totalQA": 80,
+                "totalVariant": 2,
+                "userLabels": [
+                    "kinh tế đầu tư",
+                    " trắc nghiệm kinh tế đầu tư",
+                    " kinh tế đầu tư neu",
+                    " chương 5 kinh tế đầu tư",
+                    " hiệu quả dự án đầu tư",
+                    " hiệu quả tài chính",
+                    " hiệu quả kinh tế xã hội",
+                    " NPV",
+                    " IRR",
+                    " điểm hòa vốn",
+                    " ICOR",
+                    " ôn thi kinh tế đầu tư",
+                    " đề thi kinh tế đầu tư",
+                    " bài tập kinh tế đầu tư",
+                    " đại học kinh tế quốc dân"
+                ],
+                "unlockPoint": 80
+            },
+            "variantType": "FIXED",
+            "thumbnailPath": "/api/public/file/course/100/427ad446fb9a588c458c0659f996aece.png",
+            "labels": [
+                {
+                    "id": 30,
+                    "slug": "grade_neu",
+                    "title": "Đại học Kinh tế Quốc dân NEU"
+                },
+                {
+                    "id": 260,
+                    "slug": "subject_kinh-te-dau-tu",
+                    "title": "Kinh tế đầu tư"
+                }
+            ],
+            "labelIds": [
+                30,
+                260
+            ],
+            "viewCount": 49,
+            "attemptCount7Day": 2,
+            "conquestCount": 1,
+            "verified": true,
+            "explained": true,
+            "evaluateType": "SCORE",
+            "variants": [
+                {
+                    "clazz": "TestVariant",
+                    "id": 59659,
+                    "createTime": "2025-07-07T03:00:22.969+00:00",
+                    "updateTime": "2025-11-01T01:20:42.654+00:00",
+                    "attemptCount": 0,
+                    "meta": {
+                        "name": "Đề 2",
+                        "totalScore": 40.00,
+                        "totalQA": 40,
+                        "unlockPoint": 40
+                    },
+                    "sortIndex": 1
+                },
+                {
+                    "clazz": "TestVariant$HibernateProxy$V8uiberP",
+                    "id": 59658,
+                    "createTime": "2025-07-07T02:51:04.100+00:00",
+                    "updateTime": "2025-11-01T01:20:42.389+00:00",
+                    "attemptCount": 2,
+                    "meta": {
+                        "name": "Đề 1",
+                        "totalScore": 40.00,
+                        "totalQA": 40,
+                        "unlockPoint": 40
+                    }
+                }
+            ],
+            "personalizeData": {
+                "conquering": false,
+                "percentage": 0,
+                "totalQA": 0,
+                "totalCorrectQA": 0,
+                "totalIncorrectQA": 0,
+                "totalPendingQA": 0,
+                "unlockVariantIds": [
+                    59658
+                ],
+                "testAttemptResult": {
+                    "59658": {
+                        "classificationFactorScores": "",
+                        "attemptCount": 1,
+                        "scorePercent": 0,
+                        "lastAttempt": "2025-11-24T09:55:47.069+00:00",
+                        "testTemplateId": 29266,
+                        "testVariantId": 59658,
+                        "score": 0.00
+                    }
+                }
+            }
+        },
+        "score": 0.00,
+        "scorePercent": 0,
+        "startTime": "2025-11-24T09:55:47.066+00:00",
+        "submitTime": "2025-11-24T09:55:54.162+00:00",
+        "endTime": "2025-11-24T10:55:47.066+00:00",
+        "status": "FINISHED",
+        "createTime": "2025-11-24T09:55:47.069+00:00",
+        "updateTime": "2025-11-24T09:55:54.163+00:00",
+        "progress": {
+            "mapQAAnswer": {}
+        },
+        "similarTests": [
+            {
+                "clazz": "TestTemplate",
+                "id": 29044,
+                "createTime": "2025-05-23T07:15:32.024+00:00",
+                "updateTime": "2025-07-08T01:47:54.274+00:00",
+                "attemptCount": 2,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức chương 5 - Kinh tế vĩ mô FTU",
+                    "slug": "trac-nghiem-chuong-5-kinh-te-vi-mo-dh-ngoai-thuong",
+                    "description": "Bộ câu hỏi trắc nghiệm online Chương 5 Kinh tế Vĩ mô FTU giúp bạn ôn tập và đánh giá hiểu biết về Tổng Cầu (AD), Tổng Cung (AS), mô hình AD-AS, và các biến động kinh tế.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "Trắc nghiệm Kinh tế Vĩ mô",
+                        " Câu hỏi KTVM",
+                        " Đề thi KTVM FTU",
+                        " Ôn tập KTVM",
+                        " Kiểm tra KTVM",
+                        " Chương 5 KTVM FTU",
+                        " Tổng Cầu",
+                        " Tổng Cung",
+                        " AD",
+                        " AS",
+                        " SRAS",
+                        " LRAS",
+                        " Mô hình AD-AS",
+                        " Biến động kinh tế",
+                        " Suy thoái",
+                        " Lạm phát",
+                        " Chính sách kinh tế",
+                        " FTU",
+                        " Câu hỏi trắc nghiệm AD-AS"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/75/5de73cd36638bdb6c861d517144fe75b.png",
+                "labels": [],
+                "labelIds": [
+                    43,
+                    158
+                ],
+                "viewCount": 187,
+                "attemptCount7Day": 1,
+                "conquestCount": 0,
+                "verified": true,
+                "explained": false,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29286,
+                "createTime": "2025-07-11T10:46:19.284+00:00",
+                "updateTime": "2025-07-11T10:49:36.817+00:00",
+                "attemptCount": 1,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập kiến thức chương 5 - Kinh tế vi mô UEB",
+                    "slug": "trac-nghiem-on-tap-chuong-5",
+                    "description": "Thực hành trắc nghiệm ôn tập Chương 5 “Thị trường Cạnh tranh Hoàn hảo” để nắm vững khái niệm, đặc điểm và điều kiện tồn tại của thị trường cạnh tranh hoàn hảo (đường cầu nằm ngang, tính đồng nhất sản phẩm, hoàn hảo thông tin, tự do nhập – xuất ngành), cũng như quy luật cung ứng ngắn hạn và dài hạn của doanh nghiệp và ngành trong điều kiện cạnh tranh hoàn hảo. Phù hợp cho sinh viên và người tự học kinh tế vi mô. :contentReference[oaicite:0]{index=0}",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "trắc nghiệm ôn tập",
+                        " chương 5",
+                        " thị trường cạnh tranh hoàn hảo",
+                        " kinh tế vi mô",
+                        " cung ứng",
+                        " cầu",
+                        " điều kiện thị trường",
+                        " MC",
+                        " ATC",
+                        " LMC",
+                        " LAC"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/102/bf3a11d6c622a99a036b7383143658a3.png",
+                "labels": [],
+                "labelIds": [
+                    42,
+                    163
+                ],
+                "viewCount": 100,
+                "attemptCount7Day": 1,
+                "conquestCount": 3,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29027,
+                "createTime": "2025-05-22T06:47:28.593+00:00",
+                "updateTime": "2025-05-28T12:52:08.054+00:00",
+                "attemptCount": 6,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 5 - Pháp luật đại cương NEU",
+                    "slug": "trac-nghiem-on-tap-chuong-5-phap-luat-dai-cuong-",
+                    "description": "<p>B&#xe0;i tr&#x1eaf;c nghi&#x1ec7;m online &#xf4;n t&#x1ead;p ki&#x1ebf;n th&#x1ee9;c ch&#x1b0;&#x1a1;ng 5 Lu&#x1ead;t H&#xe0;nh Ch&#xed;nh Vi&#x1ec7;t Nam, gi&#xe1;o tr&#xec;nh Ph&#xe1;p lu&#x1ead;t &#x111;&#x1ea1;i c&#x1b0;&#x1a1;ng &#x110;&#x1ea1;i h&#x1ecd;c Kinh t&#x1ebf; Qu&#x1ed1;c d&#xe2;n NEU. Ki&#x1ec3;m tra v&#xe0; c&#x1ee7;ng c&#x1ed1; hi&#x1ec3;u bi&#x1ebf;t v&#x1ec1; c&#xe1;c quy &#x111;&#x1ecb;nh ph&#xe1;p lu&#x1ead;t h&#xe0;nh ch&#xed;nh, gi&#xfa;p sinh vi&#xea;n &#xf4;n thi hi&#x1ec7;u qu&#x1ea3;.</p>",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "Trắc Nghiệm Luật Hành Chính",
+                        " Ôn Tập Pháp Luật Đại Cương",
+                        " NEU",
+                        " Kiểm Tra Kiến Thức",
+                        " Chương 5",
+                        " Trắc Nghiệm Online"
+                    ],
+                    "unlockPoint": 80
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/72/f0f66456c586f212e22b24123a9ed67d.png",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    63
+                ],
+                "viewCount": 244,
+                "attemptCount7Day": 1,
+                "conquestCount": 0,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 29253,
+                "createTime": "2025-07-03T06:54:44.202+00:00",
+                "updateTime": "2025-07-03T07:07:22.316+00:00",
+                "attemptCount": 0,
+                "meta": {
+                    "name": "Trắc nghiệm ôn tập chương 5 - Quan hệ công chúng (NEU)",
+                    "slug": "trac-nghiem-on-tap-chuong-5-quan-he-cong-chung-",
+                    "description": "Kiểm tra và củng cố kiến thức chương 5 môn Quan hệ Công chúng (NEU) với bộ đề trắc nghiệm online chuẩn xác, bao quát các chủ đề về dư luận, dòng chảy dư luận, thuyết phục PR và quản trị khủng hoảng. Hoàn thành quiz để nắm vững lý thuyết và tự tin trước kỳ thi.",
+                    "timeInSecond": 3600,
+                    "totalQAVariants": [
+                        40
+                    ],
+                    "totalQA": 80,
+                    "totalVariant": 2,
+                    "userLabels": [
+                        "trắc nghiệm online",
+                        " Ôn tập Quan hệ Công chúng",
+                        " chương 5 NEU",
+                        " dư luận",
+                        " quản trị khủng hoảng",
+                        " public relations quiz",
+                        " quiz Quan hệ công chúng"
+                    ]
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/99/88efbb3fdba66bb285964a2f839c1698.png",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    381
+                ],
+                "viewCount": 76,
+                "attemptCount7Day": 0,
+                "conquestCount": 0,
+                "verified": false,
+                "explained": true,
+                "evaluateType": "SCORE"
+            },
+            {
+                "clazz": "TestTemplate",
+                "id": 28933,
+                "createTime": "2025-04-28T02:49:03.833+00:00",
+                "updateTime": "2025-06-19T02:26:28.941+00:00",
+                "attemptCount": 3,
+                "meta": {
+                    "name": "Trắc nghiệm Ôn Tập Chương 5: Hệ Thống Thông Tin Quản Lý HCE",
+                    "slug": "trac-nghiem-kien-thuc-chuong-5-online-mien-phi-c",
+                    "description": "<p>Thử sức ngay với bài trắc nghiệm kiến thức chương 5 hoàn toàn miễn phí, kèm đáp án chi tiết giúp bạn tự ôn tập và đánh giá mức độ hiểu bài. Nội dung bám sát chương trình học, hỗ trợ học sinh, sinh viên và người tự học củng cố kiến thức hiệu quả. Sẵn sàng chinh phục điểm cao ngay hôm nay!</p>",
+                    "timeInSecond": 6300,
+                    "totalQAVariants": [
+                        50
+                    ],
+                    "totalQA": 50,
+                    "totalVariant": 1,
+                    "userLabels": [
+                        "trắc nghiệm chương 5",
+                        "bài tập chương 5",
+                        "kiểm tra kiến thức chương 5",
+                        "ôn tập chương 5",
+                        "đề thi chương 5",
+                        "trắc nghiệm miễn phí",
+                        "học online chương 5",
+                        "luyện thi chương 5",
+                        "trắc nghiệm có đáp án",
+                        "tự học chương 5"
+                    ],
+                    "unlockPoint": 50
+                },
+                "variantType": "FIXED",
+                "thumbnailPath": "/api/public/file/course/61/4232378eae2f7cb916dc2a08b9319e6e.png",
+                "labels": [],
+                "labelIds": [
+                    48,
+                    153
+                ],
+                "viewCount": 273,
+                "attemptCount7Day": 1,
+                "conquestCount": 1,
+                "verified": true,
+                "explained": true,
+                "evaluateType": "SCORE"
+            }
+        ],
+        "relateCourseList": [
+            {
+                "id": 100,
+                "meta": {
+                    "name": "Kinh tế đầu tư - Giáo trình Đại học Kinh tế Quốc dân NEU",
+                    "slug": "kinh-te-dau-tu-giao-trinh-dai-hoc-kinh-te-quoc-dan-neu",
+                    "description": "<p>N&#x1eaf;m v&#x1eef;ng to&#xe0;n b&#x1ed9; ki&#x1ebf;n th&#x1ee9;c v&#x1ec1; kinh t&#x1ebf; &#x111;&#x1ea7;u t&#x1b0; t&#x1eeb; c&#x1a1; b&#x1ea3;n &#x111;&#x1ebf;n chuy&#xea;n s&#xe2;u v&#x1edb;i kh&#xf3;a h&#x1ecd;c online &#x111;&#x1b0;&#x1ee3;c x&#xe2;y d&#x1ef1;ng b&#xe1;m s&#xe1;t theo gi&#xe1;o tr&#xec;nh chu&#x1ea9;n c&#x1ee7;a &#x110;&#x1ea1;i h&#x1ecd;c Kinh t&#x1ebf; Qu&#x1ed1;c d&#xe2;n. Kh&#xf3;a h&#x1ecd;c s&#x1ebd; trang b&#x1ecb; cho b&#x1ea1;n h&#x1ec7; th&#x1ed1;ng ki&#x1ebf;n th&#x1ee9;c to&#xe0;n di&#x1ec7;n, bao g&#x1ed3;m: nh&#x1eef;ng v&#x1ea5;n &#x111;&#x1ec1; l&#xfd; lu&#x1ead;n chung v&#x1ec1; &#x111;&#x1ea7;u t&#x1b0; v&#xe0; &#x111;&#x1ea7;u t&#x1b0; ph&#xe1;t tri&#x1ec3;n, c&#xe1;c ngu&#x1ed3;n v&#x1ed1;n v&#xe0; c&#xe1;ch huy &#x111;&#x1ed9;ng v&#x1ed1;n, t&#x1ed5; ch&#x1ee9;c qu&#x1ea3;n l&#xfd; v&#xe0; k&#x1ebf; ho&#x1ea1;ch h&#xf3;a ho&#x1ea1;t &#x111;&#x1ed9;ng &#x111;&#x1ea7;u t&#x1b0;, ph&#x1b0;&#x1a1;ng ph&#xe1;p &#x111;&#xe1;nh gi&#xe1; hi&#x1ec7;u qu&#x1ea3;, c&#xe1;ch l&#x1ead;p v&#xe0; th&#x1ea9;m &#x111;&#x1ecb;nh d&#x1ef1; &#xe1;n &#x111;&#x1ea7;u t&#x1b0; chuy&#xea;n nghi&#x1ec7;p, c&#xe1;c v&#x1ea5;n &#x111;&#x1ec1; v&#x1ec1; &#x111;&#x1ea5;u th&#x1ea7;u v&#xe0; quan h&#x1ec7; qu&#x1ed1;c t&#x1ebf; trong &#x111;&#x1ea7;u t&#x1b0;.&#xa0;</p>",
+                    "thumbnailPath": "/api/public/file/course/100/427ad446fb9a588c458c0659f996aece.png",
+                    "keywords": [
+                        "Kinh tế đầu tư",
+                        " Đầu tư phát triển",
+                        " NEU",
+                        " Đại học Kinh tế Quốc dân",
+                        " Quản lý đầu tư",
+                        " Lập dự án đầu tư",
+                        " Thẩm định dự án",
+                        " Hiệu quả đầu tư",
+                        " Phân tích đầu tư",
+                        " Đấu thầu",
+                        " Giáo trình kinh tế đầu tư",
+                        " Khóa học đầu tư",
+                        " Đầu tư tài chính",
+                        " Đầu tư là gì"
+                    ],
+                    "totalSection": 10,
+                    "totalItem": 10,
+                    "totalTest": 10,
+                    "totalKnowledge": 9,
+                    "totalPresentation": 9,
+                    "totalQA": 770,
+                    "totalMaterial": 28
+                },
+                "publishStatus": "PUBLISHED",
+                "labels": [],
+                "labelIds": [
+                    30,
+                    260
+                ],
+                "createTime": "2025-07-04T03:33:00.754+00:00",
+                "updateTime": "2025-11-24T04:58:26.495+00:00",
+                "attemptCount": 0,
+                "viewCount": 372,
+                "verified": false
+            }
+        ]
+    }
+}
